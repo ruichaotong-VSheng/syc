@@ -208,6 +208,8 @@ def main(argv: list[str] | None = None) -> int:
             f"🧠 分析完成：共处理 {res['total_processed']} 条 "
             f"(AI混合 {res['llm_hybrid_count']} 条 / 本地规则 {res['rule_only_count']} 条)"
         )
+        if res.get("llm_errors"):
+            print(f"   ⚠ AI 引擎暂不可用，已自动降级为本地规则引擎：{res['llm_errors'][0]}")
         return 0
 
     if args.command == "build":
@@ -245,6 +247,8 @@ def main(argv: list[str] | None = None) -> int:
             f"🧠 双引擎分析完成：处理 {an_res['total_processed']} 条 "
             f"(AI混合 {an_res['llm_hybrid_count']} 条 / 本地规则 {an_res['rule_only_count']} 条)"
         )
+        if an_res.get("llm_errors"):
+            print(f"   ⚠ AI 引擎暂不可用，已自动降级为本地规则引擎：{an_res['llm_errors'][0]}")
         brief = run_build(settings, storage, http, limit=args.limit)
         storage.log_run(utc_now_iso(), col_res, col_res["total_new"], an_res["total_processed"])
         send_webhook_if_configured(settings, http, brief)
