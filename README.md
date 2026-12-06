@@ -69,8 +69,8 @@ sunpulse/
 ### 1. 安装（核心零第三方依赖，Python 3.10+ 直接跑）
 
 ```bash
-git clone https://github.com/<your-username>/sunpulse.git
-cd sunpulse
+git clone https://github.com/ruichaotong-VSheng/syc.git
+cd syc
 python3 -m venv .venv
 source .venv/bin/activate
 
