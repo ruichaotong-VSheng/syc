@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-06T12:41:55Z",
+    "generated_at": "2026-12-06T16:33:38Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 3,
-    "recent_7d_count": 40,
+    "recent_24h_count": 1,
+    "recent_7d_count": 39,
     "top_assets": [
       {
         "name": "BTC",
@@ -27,7 +27,7 @@
       },
       {
         "name": "BNB",
-        "count": 3
+        "count": 2
       },
       {
         "name": "USD1",
@@ -74,54 +74,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46885.8,
-        "change_24h_pct": 10.93,
+        "price_usd": 46869.8,
+        "change_24h_pct": 10.97,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T12:41:51Z"
+        "updated_at": "2026-12-06T16:33:34Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1443.84,
-        "change_24h_pct": 8.57,
+        "price_usd": 1455.65,
+        "change_24h_pct": 14.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T12:41:51Z"
+        "updated_at": "2026-12-06T16:33:34Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2611e-06,
-        "change_24h_pct": 0.13,
+        "price_usd": 1.2748e-06,
+        "change_24h_pct": 1.81,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T12:41:52Z"
+        "updated_at": "2026-12-06T16:33:35Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2611,
-        "change_24h_pct": 0.92,
+        "price_usd": 0.2634,
+        "change_24h_pct": 3.01,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T12:41:52Z"
+        "updated_at": "2026-12-06T16:33:35Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-06T12:41:55Z",
+      "generated_at": "2026-12-06T16:33:38Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 245,
-      "matured_7d_count": 210,
-      "verdict": "已完成 245 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 38.5%（均值 -1.09%），BTC 7d 胜率 42.3%（均值 -1.95%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 247,
+      "matured_7d_count": 211,
+      "verdict": "已完成 247 条 24h 样本与 211 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 28.0%（均值 -1.68%），BTC 7d 胜率 40.0%（均值 -2.21%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 29,
-          "sample_7d": 26,
-          "trx_win_rate_24h": 34.5,
-          "trx_avg_ret_24h": -0.19,
-          "trx_win_rate_7d": 38.5,
-          "trx_avg_ret_7d": -1.09,
-          "btc_win_rate_24h": 37.9,
-          "btc_avg_ret_24h": -0.53,
-          "btc_win_rate_7d": 42.3,
-          "btc_avg_ret_7d": -1.95
+          "sample_7d": 25,
+          "trx_win_rate_24h": 27.6,
+          "trx_avg_ret_24h": -0.13,
+          "trx_win_rate_7d": 28.0,
+          "trx_avg_ret_7d": -1.68,
+          "btc_win_rate_24h": 44.8,
+          "btc_avg_ret_24h": -0.26,
+          "btc_win_rate_7d": 40.0,
+          "btc_avg_ret_7d": -2.21
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -140,30 +140,30 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 197,
-          "sample_7d": 167,
-          "trx_win_rate_24h": 32.5,
-          "trx_avg_ret_24h": -0.72,
-          "trx_win_rate_7d": 30.5,
-          "trx_avg_ret_7d": -1.41,
-          "btc_win_rate_24h": 39.6,
+          "sample_24h": 200,
+          "sample_7d": 170,
+          "trx_win_rate_24h": 33.0,
+          "trx_avg_ret_24h": -0.7,
+          "trx_win_rate_7d": 29.4,
+          "trx_avg_ret_7d": -1.56,
+          "btc_win_rate_24h": 40.5,
           "btc_avg_ret_24h": -1.53,
-          "btc_win_rate_7d": 49.1,
-          "btc_avg_ret_7d": -1.55
+          "btc_win_rate_7d": 50.6,
+          "btc_avg_ret_7d": -1.62
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 18,
-          "sample_7d": 16,
-          "trx_win_rate_24h": 22.2,
+          "sample_24h": 17,
+          "sample_7d": 15,
+          "trx_win_rate_24h": 23.5,
           "trx_avg_ret_24h": -0.39,
-          "trx_win_rate_7d": 12.5,
-          "trx_avg_ret_7d": -8.74,
-          "btc_win_rate_24h": 66.7,
-          "btc_avg_ret_24h": -0.19,
-          "btc_win_rate_7d": 18.8,
-          "btc_avg_ret_7d": -15.86
+          "trx_win_rate_7d": 13.3,
+          "trx_avg_ret_7d": -9.19,
+          "btc_win_rate_24h": 64.7,
+          "btc_avg_ret_24h": -0.21,
+          "btc_win_rate_7d": 20.0,
+          "btc_avg_ret_7d": -16.71
         }
       ]
     }
@@ -240,10 +240,10 @@
       },
       "backtest": {
         "btc_entry": 43209.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 8.46,
         "btc_ret_7d": null,
         "trx_entry": 0.2551,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 3.21,
         "trx_ret_7d": null
       }
     },
@@ -280,10 +280,10 @@
       },
       "backtest": {
         "btc_entry": 43209.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 8.46,
         "btc_ret_7d": null,
         "trx_entry": 0.2551,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 3.21,
         "trx_ret_7d": null
       }
     },
@@ -1025,6 +1025,42 @@
       }
     },
     {
+      "id": 782,
+      "fingerprint": "2cae29b4a068ed9275233cc2",
+      "title": "巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」",
+      "content": "巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOV1Z1eXBiSHhVNFhWMTVZdDlpYmYzSWtJUDB2MHk0RUNUdVlnYUk4TWVfSmtra2NnMFd6QlN0OGNMQzFzSHM1RWxEZ2VHNXRnMWY2QjA0Ui1zc0kxMVV6MjljejhSM2g5bzJPNGlicGpKWUlHbmpHQlpURERTVG1wOUZCcUViSFR1eFBWbTAzV3JrNHl6NFpRaVJPdWZlUHRybmJGWWFVd0xvUERRazhUYXF0RkdpVmduUFJTM2NLLVNWZ2N6cXpuX3FjdklISGdrZUFtT3dFVTRPdjEza0pib2EtN0lnQi1XNUZMeFdMd3h5S013YUMxazJSNFo5NE1fT3pyaU41ZG5sWmJCaHdRMWs5dTI2ZmpOXzdlM2tBUExjRWlKRVU3S2VlOVN6aF9ERFUzSy1kWmhtR3hsZE90OFMwRkZBdTlGQ2gyUHlramFUQmJIWmRGOEw1Wndlb09hZ3pwOWdTRklBNGZBSzJLcFpCdlk3RG8xQS1BZWljVllYSU1PeTdYLUR0RmJBRUdGSUhkMVVtZTJJdG1PelJIa0lRV1lWZ0QxTVh1TU5ucUU5NklOM2VHWVpoRkdOaEJXZmRXUFBrMWRicWU3R1ZqeXZ4eTg0NURQdWZFalhUWjZuMnVyWXZkWDZrRzNhT29EeWZmS2VwZGFQRXM?oc=5",
+      "source_name": "星島頭條",
+      "source_type": "news",
+      "published_at": "2026-12-02T09:17:14Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T16:33:21Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-06T16:33:35Z"
+      },
+      "backtest": {
+        "btc_entry": 60024.8,
+        "btc_ret_24h": -12.51,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2941,
+        "trx_ret_24h": -3.33,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 206,
       "fingerprint": "81878ca4b815c944b16c9b79",
       "title": "Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner",
@@ -1660,10 +1696,10 @@
       "backtest": {
         "btc_entry": 60460.6,
         "btc_ret_24h": -3.9,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -22.49,
         "trx_entry": 0.2991,
         "trx_ret_24h": -1.17,
-        "trx_ret_7d": null
+        "trx_ret_7d": -11.97
       }
     },
     {
@@ -1698,10 +1734,10 @@
       "backtest": {
         "btc_entry": 60460.6,
         "btc_ret_24h": -3.9,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -22.49,
         "trx_entry": 0.2991,
         "trx_ret_24h": -1.17,
-        "trx_ret_7d": null
+        "trx_ret_7d": -11.97
       }
     },
     {
@@ -1736,10 +1772,10 @@
       "backtest": {
         "btc_entry": 59983.9,
         "btc_ret_24h": -1.81,
-        "btc_ret_7d": -21.86,
+        "btc_ret_7d": -22.63,
         "trx_entry": 0.2993,
         "trx_ret_24h": -1.04,
-        "trx_ret_7d": -12.73
+        "trx_ret_7d": -12.16
       }
     },
     {
@@ -1775,10 +1811,10 @@
       "backtest": {
         "btc_entry": 59983.9,
         "btc_ret_24h": -1.81,
-        "btc_ret_7d": -21.86,
+        "btc_ret_7d": -22.63,
         "trx_entry": 0.2993,
         "trx_ret_24h": -1.04,
-        "trx_ret_7d": -12.73
+        "trx_ret_7d": -12.16
       }
     },
     {
@@ -4915,6 +4951,84 @@
       }
     },
     {
+      "id": 979,
+      "fingerprint": "eb513707382ef02c4de69d1c",
+      "title": "Justin Sun Announces Tron Will Launch Tokenized Shares in the Fourth Quarter! Here Are the Details",
+      "content": "Justin Sun Announces Tron Will Launch Tokenized Shares in the Fourth Quarter! Here Are the Details Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VMVpIbXY1RTlpcUtwYnVkd1FUSGRiUDhMdXNWOGptTWM2OW5PamxLbmUtbVZVVDlodzdIb2FweUZaTjh5cGI5MVY1SDB2WlBzNE1DczcySld6UnMt?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-10-08T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T16:33:22Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 60,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "RWA/美股合规"
+        ],
+        "summary": "[宏观观点] 围绕 TRX（RWA/美股合规）：Justin Sun Announces Tron Will Launch Tokenized Shares in the Fourth Quarter! Here Are the…",
+        "market_hint": "偏多催化信号：聚焦 RWA/美股合规，留意 TRX 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-06T16:33:35Z"
+      },
+      "backtest": {
+        "btc_entry": 82502.5,
+        "btc_ret_24h": 0.9,
+        "btc_ret_7d": -1.85,
+        "trx_entry": 0.3357,
+        "trx_ret_24h": -0.8,
+        "trx_ret_7d": -1.4
+      }
+    },
+    {
+      "id": 773,
+      "fingerprint": "13a54273f5ad4a03dbdb5e6b",
+      "title": "孙宇晨视频亮相HTX DAO「未来之夜」：AI与数字金融融合，推动价值在数字世界自由流动",
+      "content": "孙宇晨视频亮相HTX DAO「未来之夜」：AI与数字金融融合，推动价值在数字世界自由流动 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IaXNWazlaVVd0UGFfRHBGQ2dQOXlaQ3JPejlUZFFzdHg1Qm9ndlB0VjdKLTlScGZTS1E3ZW84ZFlvcHQ1d0RpM0s3X1c0TTNaeGN6R1JqeUxVVUhFY0Q2V05ybDF3QQ?oc=5",
+      "source_name": "TradingView",
+      "source_type": "news",
+      "published_at": "2026-10-06T07:00:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T16:33:21Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场预判",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场预判] 围绕 加密市场整体（AI/智能体）：孙宇晨视频亮相HTX DAO「未来之夜」：AI与数字金融融合，推动价值在数字世界自由流动",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T16:33:35Z"
+      },
+      "backtest": {
+        "btc_entry": 86242.3,
+        "btc_ret_24h": -2.9,
+        "btc_ret_7d": -3.35,
+        "trx_entry": 0.3355,
+        "trx_ret_24h": -0.42,
+        "trx_ret_7d": -2.0
+      }
+    },
+    {
       "id": 233,
       "fingerprint": "91161d62e2c802ee33380fa1",
       "title": "Did Justin Sun just admit to wash trading?",
@@ -5130,6 +5244,78 @@
         "trx_entry": 0.3395,
         "trx_ret_24h": -0.65,
         "trx_ret_7d": -2.0
+      }
+    },
+    {
+      "id": 797,
+      "fingerprint": "40c169471936d6f5a36d7c18",
+      "title": "景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计",
+      "content": "景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5TWhMdVA2T3pwc296eVlwWTZMbnFlUzExODhFc1NCcV9DQ3lHTVA2WTZtTG05ME5xTS1POG4yYklyemNvX0hpQTNSWGNwbmM1SUJlQnprdG5kaEJVdlBNY0x3Y3NlVG9BXzFmTF9n?oc=5",
+      "source_name": "联合早报",
+      "source_type": "news",
+      "published_at": "2026-09-19T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T16:33:21Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-06T16:33:35Z"
+      },
+      "backtest": {
+        "btc_entry": 81309.6,
+        "btc_ret_24h": -1.01,
+        "btc_ret_7d": 3.53,
+        "trx_entry": 0.338,
+        "trx_ret_24h": 1.33,
+        "trx_ret_7d": -0.36
+      }
+    },
+    {
+      "id": 784,
+      "fingerprint": "444ee319ded095aa38b5a6b8",
+      "title": "孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单",
+      "content": "孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyV0xGb3pzZ25HWVRNRndId2lRY0xPTUdreFJnVjgxcjE1Nk9qMnlJQ2F4bUVIeFZScUc1UjFQODVxdFRVVGVHQ3pKRURiQQ?oc=5",
+      "source_name": "36氪",
+      "source_type": "news",
+      "published_at": "2026-09-16T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T16:33:21Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 56,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-06T16:33:35Z"
+      },
+      "backtest": {
+        "btc_entry": 76248.1,
+        "btc_ret_24h": 0.31,
+        "btc_ret_7d": 12.34,
+        "trx_entry": 0.3354,
+        "trx_ret_24h": -0.24,
+        "trx_ret_7d": 2.27
       }
     },
     {
@@ -5738,190 +5924,6 @@
         "assets": [],
         "narratives": [],
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨的85亿美元，到底是怎么赚的？全部靠割普通人的韭菜",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 147,
-      "fingerprint": "7ea9fa5d5828a57548b84239",
-      "title": "黑客攻击HTX 平台喊话孙宇晨_新浪新闻",
-      "content": "黑客攻击HTX 平台喊话孙宇晨_新浪新闻 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPSWVOLXV6WTV4RV9Ca2ZLMHZoa0tOZmRCMXdseEJUdVhULUFHbkRqYUlXcHZTSFV6azFVLWtlbG9iN3pKdXh6MHc3d21MdlRBYzdxcTgwVnpxbWVlYkJjWks0TQ?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 39,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：黑客攻击HTX 平台喊话孙宇晨_新浪新闻",
-        "market_hint": "偏空/风险暴露信号：与 TRX 与主流币 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 144,
-      "fingerprint": "ae0ed08ae0a7776027e6361a",
-      "title": "孙宇晨四面楚歌，欧盟英国禁HTX，币安切断充提",
-      "content": "孙宇晨四面楚歌，欧盟英国禁HTX，币安切断充提 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EanhCaUFrZVU4SFN5QWVQUW1TZ2tnZHMxSUU3R2dhSGQ2U1Ytd01PSTRfZnk2dkY0dVpsSGRpaFRBVkRuemtsVGJ6blZYV2IySllj?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "BNB"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 BNB（综合行业动态）：孙宇晨四面楚歌，欧盟英国禁HTX，币安切断充提",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 127,
-      "fingerprint": "4e442d0e73b4184f16892e4f",
-      "title": "孙宇晨背后的币圈：比特币到底是什么？",
-      "content": "孙宇晨背后的币圈：比特币到底是什么？ Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkaGtHbjdMX3FoSHgzUUtEQ3RTRlo1Z0kzamk1ODREcmY0aW13SFlob0haOUZkUGdvSVhlNF9jVW9xNHRjN2Nvd1dod3p2X3QyTVRr?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 BTC（综合行业动态）：孙宇晨背后的币圈：比特币到底是什么？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 92,
-      "fingerprint": "966089456d6ed0368d6126a5",
-      "title": "孙宇晨回怼胡锡进：文件写在纸上，彩礼谈在饭桌上",
-      "content": "孙宇晨回怼胡锡进：文件写在纸上，彩礼谈在饭桌上 鞭牛士",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LMjIyQ2k0ZEZfU19Mc1FjeXhYb2Q1a1NwT2ktUjM4a1RURm56aFR2TWFFRHlHSUdFSHRDR3FVZkFOMzV2ZUFxX2MzekMtbVo3ekNmd1k5V05fQQ?oc=5",
-      "source_name": "鞭牛士",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨回怼胡锡进：文件写在纸上，彩礼谈在饭桌上",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 90,
-      "fingerprint": "9bc1fbe5dab35a829063bc8a",
-      "title": "孙宇晨回应胡锡进：我不知道，女方离开，男方是否有权取回彩礼，是否可以走法律途径",
-      "content": "孙宇晨回应胡锡进：我不知道，女方离开，男方是否有权取回彩礼，是否可以走法律途径 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YUEV4REdlUFRKRkhiMWxFOWYwVGN1cjJLS3cxcHVtNTZjSHJvVG9aRjNrV0FrVTFCRC15dG9Gc0hyRENUa2tOb2lENkRmeG1qQ083d1lMVzhXaVRWRVQ3elkwTnljeHFNQU5JQUxGQ0dXekNHZzhvSQ?oc=5",
-      "source_name": "新浪财经",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨回应胡锡进：我不知道，女方离开，男方是否有权取回彩礼，是否可以走法律途径",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-06T09:55:27Z"

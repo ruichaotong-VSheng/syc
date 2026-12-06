@@ -1,9 +1,9 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-06 20:41 (UTC+8)
+- **更新时间**：2026-12-07 00:33 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**53 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `3` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `1` 条 · 近 7 天 `39` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
@@ -23,19 +23,19 @@
 
 ## 二、高频提及标的与叙事热度
 
-- **高频标的**：`$BTC` (6) · `$TRX` (5) · `$WLFI` (4) · `$TRUMP` (3) · `$BNB` (3) · `$USD1` (2)
+- **高频标的**：`$BTC` (6) · `$TRX` (5) · `$WLFI` (4) · `$TRUMP` (3) · `$BNB` (2) · `$USD1` (2)
 - **核心赛道**：`AI/智能体` (6) · `宏观/政经周期` (4) · `抗量子/底层安全` (4) · `Meme/情绪热点` (4) · `交易所/资金动向` (3) · `稳定币/支付` (3)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 245 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 38.5%（均值 -1.09%），BTC 7d 胜率 42.3%（均值 -1.95%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。
+> 已完成 247 条 24h 样本与 211 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 28.0%（均值 -1.68%），BTC 7d 胜率 40.0%（均值 -2.21%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
-| 先行看多 / 预判信号 | 29/26 | 34.5% (-0.19%) | 38.5% (-1.09%) | 37.9% (-0.53%) | 42.3% (-1.95%) |
+| 先行看多 / 预判信号 | 29/25 | 27.6% (-0.13%) | 28.0% (-1.68%) | 44.8% (-0.26%) | 40.0% (-2.21%) |
 | 高调造势 / 亢奋极值 | 1/1 | 100.0% (+1.19%) | 0.0% (-1.74%) | 100.0% (+1.79%) | 0.0% (-3.50%) |
-| 中性生态 / 常规动态 | 197/167 | 32.5% (-0.72%) | 30.5% (-1.41%) | 39.6% (-1.53%) | 49.1% (-1.55%) |
-| 争议辟谣 / 风险防御 | 18/16 | 22.2% (-0.39%) | 12.5% (-8.74%) | 66.7% (-0.19%) | 18.8% (-15.86%) |
+| 中性生态 / 常规动态 | 200/170 | 33.0% (-0.70%) | 29.4% (-1.56%) | 40.5% (-1.53%) | 50.6% (-1.62%) |
+| 争议辟谣 / 风险防御 | 17/15 | 23.5% (-0.39%) | 13.3% (-9.19%) | 64.7% (-0.21%) | 20.0% (-16.71%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
@@ -171,21 +171,21 @@
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 23. [Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMzJRNk1iNHp6a2E5NGdKUVlnMzRHbkZkVjE3WmhSLWZ6SEE5c2FmNUNBY1hMMTB2Q1V2aGVsV1dNZ05DNERtMV8tOGt0cmxpbW80ejVuSEZ1d3VWTV9BMzFrUkE2WmFSV2JLWHhRUnVLSUZLZi11Yg?oc=5)
+### 23. [巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」](https://news.google.com/rss/articles/CBMi-wNBVV95cUxOV1Z1eXBiSHhVNFhWMTVZdDlpYmYzSWtJUDB2MHk0RUNUdVlnYUk4TWVfSmtra2NnMFd6QlN0OGNMQzFzSHM1RWxEZ2VHNXRnMWY2QjA0Ui1zc0kxMVV6MjljejhSM2g5bzJPNGlicGpKWUlHbmpHQlpURERTVG1wOUZCcUViSFR1eFBWbTAzV3JrNHl6NFpRaVJPdWZlUHRybmJGWWFVd0xvUERRazhUYXF0RkdpVmduUFJTM2NLLVNWZ2N6cXpuX3FjdklISGdrZUFtT3dFVTRPdjEza0pib2EtN0lnQi1XNUZMeFdMd3h5S013YUMxazJSNFo5NE1fT3pyaU41ZG5sWmJCaHdRMWs5dTI2ZmpOXzdlM2tBUExjRWlKRVU3S2VlOVN6aF9ERFUzSy1kWmhtR3hsZE90OFMwRkZBdTlGQ2gyUHlramFUQmJIWmRGOEw1Wndlb09hZ3pwOWdTRklBNGZBSzJLcFpCdlk3RG8xQS1BZWljVllYSU1PeTdYLUR0RmJBRUdGSUhkMVVtZTJJdG1PelJIa0lRV1lWZ0QxTVh1TU5ucUU5NklOM2VHWVpoRkdOaEJXZmRXUFBrMWRicWU3R1ZqeXZ4eTg0NURQdWZFalhUWjZuMnVyWXZkWDZrRzNhT29EeWZmS2VwZGFQRXM?oc=5)
+- **时间**：2026-12-02 17:17 (UTC+8) | **来源**：星島頭條 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
+- **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」
+- **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：无明确单一标的
+
+### 24. [Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMzJRNk1iNHp6a2E5NGdKUVlnMzRHbkZkVjE3WmhSLWZ6SEE5c2FmNUNBY1hMMTB2Q1V2aGVsV1dNZ05DNERtMV8tOGt0cmxpbW80ejVuSEZ1d3VWTV9BMzFrUkE2WmFSV2JLWHhRUnVLSUZLZi11Yg?oc=5)
 - **时间**：2026-12-02 16:08 (UTC+8) | **来源**：Crypto News (`news`) | **类型**：市场动态 | **情绪**：`neutral` (56/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 24. [Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000](https://news.google.com/rss/articles/CBMib0FVX3lxTFBteTZVZTNSTFdfVGxZaXBVUEktWWJlOENodGpVSFdpcUIwcXNsdkt2SWxtMkEwVzBscTg2aUtoMkZjekFYTm1vVTFRcHV5QV9xZjRicEFiYWo4ZHBTRk5ISDFUUUc0NU9zOF9meDdOaw?oc=5)
+### 25. [Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000](https://news.google.com/rss/articles/CBMib0FVX3lxTFBteTZVZTNSTFdfVGxZaXBVUEktWWJlOENodGpVSFdpcUIwcXNsdkt2SWxtMkEwVzBscTg2aUtoMkZjekFYTm1vVTFRcHV5QV9xZjRicEFiYWo4ZHBTRk5ISDFUUUc0NU9zOF9meDdOaw?oc=5)
 - **时间**：2026-12-02 16:00 (UTC+8) | **来源**：深潮TechFlow (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000
-- **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
-- **关联标的**：无明确单一标的
-
-### 25. [巴菲特拒绝的加密资产：孙宇晨的 4 万美元礼物，如今价值 62 万美元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SjJBS3JHaFZqRS02V1Z1akJJU0V0Zmk1Y25lTlJPTWMtTnVLeEVhcnp5b2JnYjFNWGdvMV9JZEpIUERYelJoeHFMSmM2a3owUUZFUkxMWHRmMUxMQU15WUJ3bHdwUHc?oc=5)
-- **时间**：2026-12-02 15:24 (UTC+8) | **来源**：深潮TechFlow (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
-- **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：巴菲特拒绝的加密资产：孙宇晨的 4 万美元礼物，如今价值 62 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
