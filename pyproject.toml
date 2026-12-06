@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunpulse"
+version = "0.1.0"
+description = "全网追踪孙宇晨 (Justin Sun) 最新公开言论、自动分析情绪与叙事并生成市场风向提示的开源项目"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "SunPulse Contributors"}
+]
+keywords = ["crypto", "justin-sun", "tron", "sentiment-analysis", "market-signals", "scraper", "osint"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+scrapling = ["scrapling>=0.2.0"]
+youtube = ["youtube-transcript-api>=0.6.2"]
+all = ["scrapling>=0.2.0", "youtube-transcript-api>=0.6.2"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+sunpulse = "sunpulse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sunpulse*"]

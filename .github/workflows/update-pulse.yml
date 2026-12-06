@@ -1,0 +1,49 @@
+name: Update SunPulse Dashboard
+
+on:
+  schedule:
+    # 每 4 小时自动全网采集、分析并刷新看板
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install SunPulse (with optional YouTube transcript support)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[youtube]"
+
+      - name: Run SunPulse full pipeline
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || 'https://api.openai.com/v1' }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || 'gpt-4o-mini' }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: |
+          sunpulse run --limit 150
+
+      - name: Commit updated database and dashboard
+        run: |
+          git config user.name "sunpulse-bot"
+          git config user.email "sunpulse-bot@users.noreply.github.com"
+          git add data/ docs/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(pulse): auto-update Justin Sun timeline & market signals"
+            git push
+          fi
