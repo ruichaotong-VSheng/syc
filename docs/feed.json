@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-06T10:06:14Z",
+    "generated_at": "2026-12-06T12:41:55Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
-    "total_analyzed": 180,
-    "recent_24h_count": 2,
-    "recent_7d_count": 39,
+    "total_analyzed": 150,
+    "recent_24h_count": 3,
+    "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "BTC",
@@ -40,8 +40,8 @@
         "count": 6
       },
       {
-        "name": "交易所/资金动向",
-        "count": 5
+        "name": "宏观/政经周期",
+        "count": 4
       },
       {
         "name": "抗量子/底层安全",
@@ -52,15 +52,15 @@
         "count": 4
       },
       {
-        "name": "宏观/政经周期",
-        "count": 4
+        "name": "交易所/资金动向",
+        "count": 3
       },
       {
         "name": "稳定币/支付",
         "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、TRX、WLFI 及「AI/智能体、交易所/资金动向」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、TRX、WLFI 及「AI/智能体、宏观/政经周期」主线。",
     "bullish_signals": [
       "[2026-12-05] Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollo → 先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-05] Tron price dips after Justin Sun announces new quantum-resistant  → 偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。",
@@ -74,101 +74,139 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 44701.2,
-        "change_24h_pct": -0.1,
+        "price_usd": 46885.8,
+        "change_24h_pct": 10.93,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T10:06:10Z"
+        "updated_at": "2026-12-06T12:41:51Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1411.84,
-        "change_24h_pct": 0.63,
+        "price_usd": 1443.84,
+        "change_24h_pct": 8.57,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T10:06:11Z"
+        "updated_at": "2026-12-06T12:41:51Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2584e-06,
-        "change_24h_pct": -0.3,
+        "price_usd": 1.2611e-06,
+        "change_24h_pct": 0.13,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T10:06:14Z"
+        "updated_at": "2026-12-06T12:41:52Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2591,
-        "change_24h_pct": 0.19,
+        "price_usd": 0.2611,
+        "change_24h_pct": 0.92,
         "source": "Gate.io",
-        "updated_at": "2026-12-06T10:06:13Z"
+        "updated_at": "2026-12-06T12:41:52Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-06T10:06:08Z",
+      "generated_at": "2026-12-06T12:41:55Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 244,
-      "matured_7d_count": 209,
-      "verdict": "已完成 244 条 24h 样本与 209 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 42.3%（均值 -0.70%），BTC 7d 胜率 38.5%（均值 -2.06%）； 「高调造势」组 24h TRX 均值 +2.12%（样本 2 条）。",
+      "matured_24h_count": 245,
+      "matured_7d_count": 210,
+      "verdict": "已完成 245 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 38.5%（均值 -1.09%），BTC 7d 胜率 42.3%（均值 -1.95%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 29,
           "sample_7d": 26,
-          "trx_win_rate_24h": 37.9,
-          "trx_avg_ret_24h": -0.08,
-          "trx_win_rate_7d": 42.3,
-          "trx_avg_ret_7d": -0.7,
+          "trx_win_rate_24h": 34.5,
+          "trx_avg_ret_24h": -0.19,
+          "trx_win_rate_7d": 38.5,
+          "trx_avg_ret_7d": -1.09,
           "btc_win_rate_24h": 37.9,
-          "btc_avg_ret_24h": -0.64,
-          "btc_win_rate_7d": 38.5,
-          "btc_avg_ret_7d": -2.06
+          "btc_avg_ret_24h": -0.53,
+          "btc_win_rate_7d": 42.3,
+          "btc_avg_ret_7d": -1.95
         },
         {
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
-          "sample_24h": 2,
-          "sample_7d": 2,
+          "sample_24h": 1,
+          "sample_7d": 1,
           "trx_win_rate_24h": 100.0,
-          "trx_avg_ret_24h": 2.12,
-          "trx_win_rate_7d": 50.0,
-          "trx_avg_ret_7d": 0.3,
+          "trx_avg_ret_24h": 1.19,
+          "trx_win_rate_7d": 0.0,
+          "trx_avg_ret_7d": -1.74,
           "btc_win_rate_24h": 100.0,
-          "btc_avg_ret_24h": 1.18,
+          "btc_avg_ret_24h": 1.79,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -3.12
+          "btc_avg_ret_7d": -3.5
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 196,
-          "sample_7d": 166,
-          "trx_win_rate_24h": 33.7,
-          "trx_avg_ret_24h": -0.64,
-          "trx_win_rate_7d": 32.5,
-          "trx_avg_ret_7d": -1.17,
-          "btc_win_rate_24h": 40.3,
-          "btc_avg_ret_24h": -1.45,
-          "btc_win_rate_7d": 52.4,
-          "btc_avg_ret_7d": -1.18
+          "sample_24h": 197,
+          "sample_7d": 167,
+          "trx_win_rate_24h": 32.5,
+          "trx_avg_ret_24h": -0.72,
+          "trx_win_rate_7d": 30.5,
+          "trx_avg_ret_7d": -1.41,
+          "btc_win_rate_24h": 39.6,
+          "btc_avg_ret_24h": -1.53,
+          "btc_win_rate_7d": 49.1,
+          "btc_avg_ret_7d": -1.55
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 17,
-          "sample_7d": 15,
-          "trx_win_rate_24h": 23.5,
-          "trx_avg_ret_24h": -0.38,
-          "trx_win_rate_7d": 13.3,
-          "trx_avg_ret_7d": -7.47,
-          "btc_win_rate_24h": 64.7,
-          "btc_avg_ret_24h": -0.33,
-          "btc_win_rate_7d": 20.0,
-          "btc_avg_ret_7d": -13.46
+          "sample_24h": 18,
+          "sample_7d": 16,
+          "trx_win_rate_24h": 22.2,
+          "trx_avg_ret_24h": -0.39,
+          "trx_win_rate_7d": 12.5,
+          "trx_avg_ret_7d": -8.74,
+          "btc_win_rate_24h": 66.7,
+          "btc_avg_ret_24h": -0.19,
+          "btc_win_rate_7d": 18.8,
+          "btc_avg_ret_7d": -15.86
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 457,
+      "fingerprint": "18ff8e0b701dad8b856a58c0",
+      "title": "这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”",
+      "content": "这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见” TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWpuNkZDMEc5UFFFT1hqTHFCcjVBTC15UnlmYWNmM0JHV3cycGlaQWQyUC1zTWtlai1NdUR1a1BfVlpyODVfS0ppTmxXTkhRbVZBQU1FV1I1UmZXN3FDNkNkUU9OendBVWlJVFJIYU55RDE4NXQ0cmVRWmgxUk14UlNpMTBqbFNfRThXTkNLblYzY056VzZpbEJxSzBuSnZ4WHZ2clc3Y014NXBrejZIZE9Kbmh5UUNhYnhha3Y2Mk1sdnlqWkVF?oc=5",
+      "source_name": "TradingKey",
+      "source_type": "news",
+      "published_at": "2026-12-06T08:58:25Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "宏观观点",
+        "assets": [],
+        "narratives": [
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 加密市场整体（宏观/政经周期）：这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”",
+        "market_hint": "中性观察信号：信息聚焦 宏观/政经周期（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 44985.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2599,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 197,
       "fingerprint": "054d63abde6da1d933b37321",
@@ -198,7 +236,7 @@
         "summary": "[市场预判] 围绕 TRX（抗量子/底层安全）：Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollout",
         "market_hint": "先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
         "confidence": 0.85,
-        "analyzed_at": "2026-12-06T09:55:27Z"
+        "analyzed_at": "2026-12-06T10:16:27Z"
       },
       "backtest": {
         "btc_entry": 43209.1,
@@ -238,7 +276,7 @@
         "summary": "[市场动态] 围绕 TRX（抗量子/底层安全）：Crypto: Justin Sun Reveals TRON's Final Schedule for Quantum Security",
         "market_hint": "中性观察信号：信息聚焦 抗量子/底层安全（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
+        "analyzed_at": "2026-12-06T10:16:28Z"
       },
       "backtest": {
         "btc_entry": 43209.1,
@@ -276,7 +314,7 @@
         "summary": "[花边/非市场] 谷爱凌回应与孙宇晨约会传闻直接否认",
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
-        "analyzed_at": "2026-12-06T09:55:27Z"
+        "analyzed_at": "2026-12-06T10:16:28Z"
       },
       "backtest": {
         "btc_entry": 44843.8,
@@ -404,6 +442,44 @@
         "btc_ret_7d": null,
         "trx_entry": 0.2603,
         "trx_ret_24h": -0.46,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 562,
+      "fingerprint": "b02fa821633f47130ee233b8",
+      "title": "Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late",
+      "content": "Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVkMWtZcU92blRYMVN4TEVneUxWVlFIa3REWEpveWxTVkExLXJpRzEtbW40bmVmUVE1aUVjVzZCVUUxT1dVdVZtaktidURzQ3RwQkJxblg3N2VwWkRrS3FxVXFROG9HdjNNNkRMVHc2THRKUVF2NFNQMEM5dVp0dEFsaWJKVmNpZWpiUDdDT3FJT0FqLXFubDZLeTU2eG1BM0pNNw?oc=5",
+      "source_name": "FinanceFeeds",
+      "source_type": "news",
+      "published_at": "2026-12-04T09:29:19Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 59,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 51123.8,
+        "btc_ret_24h": -14.98,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2814,
+        "trx_ret_24h": -8.32,
         "trx_ret_7d": null
       }
     },
@@ -632,6 +708,42 @@
         "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-06T09:55:27Z"
+      },
+      "backtest": {
+        "btc_entry": 52515.2,
+        "btc_ret_24h": -2.65,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2843,
+        "trx_ret_24h": -1.02,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 357,
+      "fingerprint": "c0996a8374703f2c29bea6ab",
+      "title": "孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局",
+      "content": "孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udlVfQm5jRHhuMzk0TWFES2VrWUwtcExLTGZZZWpfQnctY0ZwcUlMLVNkWVkzUzZrbWxlUjc1SW9Rb1BnamItQ09kN1RXeS13S2haSUdXTjFDdEtDZkxJenZrYnRKc1BTZFNUczNLSmM?oc=5",
+      "source_name": "新浪财经_金融信息服务商",
+      "source_type": "news",
+      "published_at": "2026-12-03T07:13:04Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T12:41:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-06T12:41:52Z"
       },
       "backtest": {
         "btc_entry": 52515.2,
@@ -1624,10 +1736,10 @@
       "backtest": {
         "btc_entry": 59983.9,
         "btc_ret_24h": -1.81,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -21.86,
         "trx_entry": 0.2993,
         "trx_ret_24h": -1.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": -12.73
       }
     },
     {
@@ -1663,10 +1775,10 @@
       "backtest": {
         "btc_entry": 59983.9,
         "btc_ret_24h": -1.81,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -21.86,
         "trx_entry": 0.2993,
         "trx_ret_24h": -1.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": -12.73
       }
     },
     {
@@ -1706,6 +1818,44 @@
         "trx_entry": 0.2992,
         "trx_ret_24h": -0.37,
         "trx_ret_7d": -13.87
+      }
+    },
+    {
+      "id": 591,
+      "fingerprint": "b3878f0f376f6d39e33c48e9",
+      "title": "WLFI Loses Half Its Value as Justin Sun Alleges Investor Fraud",
+      "content": "WLFI Loses Half Its Value as Justin Sun Alleges Investor Fraud Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wck1PWUxKaG5YS1NUMDZYWnN4Wnc5aWRqUWZMdDZqZ0VVVktBYUF5TWpIMGZaTHpnN1lMNFAxR1BUaWpaR0hoREs4d1U5VGFNNDFwUENlREl4XzVzQVI4Z190c0E?oc=5",
+      "source_name": "Limapagi",
+      "source_type": "news",
+      "published_at": "2026-11-28T18:22:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bearish",
+        "sentiment_score": 38,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：WLFI Loses Half Its Value as Justin Sun Alleges Investor Fraud",
+        "market_hint": "偏空/风险暴露信号：与 WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 59370.9,
+        "btc_ret_24h": 1.09,
+        "btc_ret_7d": -27.43,
+        "trx_entry": 0.2996,
+        "trx_ret_24h": -0.4,
+        "trx_ret_7d": -14.82
       }
     },
     {
@@ -1774,6 +1924,46 @@
         "market_hint": "偏空/风险暴露信号：与 WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-06T09:55:27Z"
+      },
+      "backtest": {
+        "btc_entry": 59370.9,
+        "btc_ret_24h": 1.09,
+        "btc_ret_7d": -27.43,
+        "trx_entry": 0.2996,
+        "trx_ret_24h": -0.4,
+        "trx_ret_7d": -14.82
+      }
+    },
+    {
+      "id": 620,
+      "fingerprint": "0e2d853c8d3bdcc04038564c",
+      "title": "WLFI Plunges as Justin Sun Accuses World Liberty of Fraud",
+      "content": "WLFI Plunges as Justin Sun Accuses World Liberty of Fraud Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kWUpxQzNLd3NXUnllOXduY3JoRHN6Q0RrOTlCN3dhT19IT3NrOTY0X0t4UXpNaGNQWlNKWHlIeC1NZGhUR1hWQWp3MngwOWE3RFlhLWRnMFk5RTJVc3ZMMDB3?oc=5",
+      "source_name": "Peradaban.id",
+      "source_type": "news",
+      "published_at": "2026-11-28T18:18:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bearish",
+        "sentiment_score": 14,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 WLFI（监管/法律博弈）：WLFI Plunges as Justin Sun Accuses World Liberty of Fraud",
+        "market_hint": "偏空/风险暴露信号：与 WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-06T12:41:52Z"
       },
       "backtest": {
         "btc_entry": 59370.9,
@@ -2152,6 +2342,44 @@
         "trx_entry": 0.3046,
         "trx_ret_24h": -1.31,
         "trx_ret_7d": -7.62
+      }
+    },
+    {
+      "id": 380,
+      "fingerprint": "605716008bfafc163374d37d",
+      "title": "孙宇晨近三年首次线下对谈 畅聊AI趋势与加密市场",
+      "content": "孙宇晨近三年首次线下对谈 畅聊AI趋势与加密市场 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tSWpnaUtFQjFLbGloNTZXb0tGRmNidXBJRF9NcHpZa0tLVFdORGYwalo1ZVJLTkwxdzlERUVMUjRpTjFWT2FJQ3lQSklGS2JvdU42eGhJR0R0RHY0RTExQlpISDFEMGNkV3A3X3BrSDU?oc=5",
+      "source_name": "新浪财经_金融信息服务商",
+      "source_type": "news",
+      "published_at": "2026-11-25T08:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-06T12:41:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场预判",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场预判] 围绕 加密市场整体（AI/智能体）：孙宇晨近三年首次线下对谈 畅聊AI趋势与加密市场",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 58639.4,
+        "btc_ret_24h": 3.54,
+        "btc_ret_7d": 2.36,
+        "trx_entry": 0.3079,
+        "trx_ret_24h": -1.43,
+        "trx_ret_7d": -4.48
       }
     },
     {
@@ -2963,6 +3191,50 @@
       }
     },
     {
+      "id": 587,
+      "fingerprint": "7aa67694b5489e4dc1fecb92",
+      "title": "Tron Founder Justin Sun Seeks Sanctions Against Trump-Backed World Liberty Financial",
+      "content": "Tron Founder Justin Sun Seeks Sanctions Against Trump-Backed World Liberty Financial Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUFlha2o0a0cwbTNieUlDSXFpelh2WFFneUVzQm9hUmxwbjJhU1VXWE5yanRHVGh0My0xTDB5c2wyNC1OV3FYcXRmdU4yeUR4dDlFV1RGQVVsZVloRE9pVTh3MnFSVU01WGFPSGNMSUREdXQzRVM5Wlg1NjV0SENISnFIVGhiLTluLUtNV1ZJdTlWYVpEUUJDQV9RS1Z2YW5CXzF5UkxUdW5DVlRyZnB3bmdMVWVTdTFa?oc=5",
+      "source_name": "Bitcoin News",
+      "source_type": "news",
+      "published_at": "2026-11-03T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "BTC",
+          "TRX",
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 BTC、TRX、WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Tron Founder Justin Sun Seeks Sanctions Against Trump-Backed World Liberty Financial",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（BTC/TRX/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 77107.2,
+        "btc_ret_24h": 1.77,
+        "btc_ret_7d": -3.49,
+        "trx_entry": 0.3226,
+        "trx_ret_24h": -1.15,
+        "trx_ret_7d": -1.02
+      }
+    },
+    {
       "id": 263,
       "fingerprint": "3ee06175accad349050102cb",
       "title": "Justin Sun demands court sanctions over Trump-linked World Liberty Financial's hidden UAE owners",
@@ -3438,6 +3710,44 @@
       }
     },
     {
+      "id": 611,
+      "fingerprint": "946c4a81336f5ca989348578",
+      "title": "PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply",
+      "content": "PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JV1l6cWVaakl3WWhZcktlQ3ZmYTU0MFpGQUV2LTJkbXZ1ZjRaZFRybDY1bG9HaUo3SDNudXJqSDBWdEw5eFZZNE5wNnRMMDVzQTlkS1U3VXRSNHc?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-10-28T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "Meme/情绪热点"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 81334.7,
+        "btc_ret_24h": -1.44,
+        "btc_ret_7d": -3.52,
+        "trx_entry": 0.3322,
+        "trx_ret_24h": -0.18,
+        "trx_ret_7d": -4.0
+      }
+    },
+    {
       "id": 288,
       "fingerprint": "1f5c1a8f588bf1482dbb94c9",
       "title": "PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?",
@@ -3789,6 +4099,46 @@
       }
     },
     {
+      "id": 631,
+      "fingerprint": "f0db883d50ac80ce07ec689f",
+      "title": "Justin Sun Sours on Bitcoin and Arthur Hayes Isn't Buying His Argument",
+      "content": "Justin Sun Sours on Bitcoin and Arthur Hayes Isn't Buying His Argument Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaE82OTdoNFEydkNJOGNJWmlIRkFQcFVnZEVXLVptd2NuTHlLX0s0MlJBSjdXeGxMRE40ekdILTJ2TmZfalRUZ19tcVZRVW9TX0tWZU93VnBtYXlGanpFcF8waTNKWEFmQnlnME95MGNxdmtLVVRMa18tdjJITEZZb3Yzc1BTc2VfM2hRVnltYzUtSW5SM3lR?oc=5",
+      "source_name": "Bitcoin News",
+      "source_type": "news",
+      "published_at": "2026-10-20T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 59,
+        "speech_type": "市场动态",
+        "assets": [
+          "BTC"
+        ],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 BTC（交易所/资金动向）：Justin Sun Sours on Bitcoin and Arthur Hayes Isn't Buying His Argument",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 81499.5,
+        "btc_ret_24h": 2.46,
+        "btc_ret_7d": -1.95,
+        "trx_entry": 0.3325,
+        "trx_ret_24h": -0.45,
+        "trx_ret_7d": -1.26
+      }
+    },
+    {
       "id": 337,
       "fingerprint": "c755debe127024a2acb1e266",
       "title": "金明对话孙宇晨：ai黄金时代，普通人如何下注？",
@@ -4106,6 +4456,47 @@
       }
     },
     {
+      "id": 546,
+      "fingerprint": "d880ed0d30b280191f364050",
+      "title": "孙宇晨开炮：比特币最大的黑天鹅不是监管，是密码学",
+      "content": "孙宇晨开炮：比特币最大的黑天鹅不是监管，是密码学 Binance",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Uk5aMEtEMWt3RUhQVjFtM254cUsyQXNUX3lDQjd2MmNpeGcxbUdfT0pLUUlJQ0FlTkxET2p5REtNRmdYdHBsN0luOG1Yelk3c0xxY3MtalIxYzZlQzhOSlpUNl9uQkhs?oc=5",
+      "source_name": "Binance",
+      "source_type": "news",
+      "published_at": "2026-10-17T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "BTC",
+          "BNB"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 BTC、BNB（监管/法律博弈）：孙宇晨开炮：比特币最大的黑天鹅不是监管，是密码学",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（BTC/BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 81574.0,
+        "btc_ret_24h": 0.58,
+        "btc_ret_7d": -1.2,
+        "trx_entry": 0.337,
+        "trx_ret_24h": -1.1,
+        "trx_ret_7d": -1.9
+      }
+    },
+    {
       "id": 339,
       "fingerprint": "443364ee47e1f05e350cc90a",
       "title": "播客笔记 | 对话孙宇晨：AI 黄金时代，普通人如何下注？",
@@ -4181,6 +4572,44 @@
         "trx_entry": 0.3335,
         "trx_ret_24h": -0.75,
         "trx_ret_7d": -0.75
+      }
+    },
+    {
+      "id": 637,
+      "fingerprint": "585fbf141e6431210adfacb9",
+      "title": "Arkham Reveals: Tron (TRX) Founder Justin Sun’s Crypto Fortune is Staggering! Here Are the Cryptocurrencies in His Portfolio!",
+      "content": "Arkham Reveals: Tron (TRX) Founder Justin Sun’s Crypto Fortune is Staggering! Here Are the Cryptocurrencies in His Portfolio! Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94NHRqM3NEMlZnNWJXOGpoMmNFTTRIM1czaEl6RTNydE5ReEVLS1lvTlk2VUxobmI4UVM0TUZxaXIzX1FOempsdzFwRnh3emhwMGFPZFJELTM?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-10-12T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 TRX（综合行业动态）：Arkham Reveals: Tron (TRX) Founder Justin Sun’s Crypto Fortune is Staggering! Here Are the…",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 83392.8,
+        "btc_ret_24h": -0.04,
+        "btc_ret_7d": -1.25,
+        "trx_entry": 0.3318,
+        "trx_ret_24h": -0.9,
+        "trx_ret_7d": -0.12
       }
     },
     {
@@ -5035,6 +5464,42 @@
       }
     },
     {
+      "id": 547,
+      "fingerprint": "b67612bc2a4378b72679464b",
+      "title": "孙宇晨紧急报案，事情闹大了",
+      "content": "孙宇晨紧急报案，事情闹大了 鞭牛士",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xejVwUWJtc1l4c0FsRU0zU3dWQ0tNTERmR3dnSVZQYUlOV2hhYnVBb2hIQnpFempYb3lLSG1EdHRTYnQwX3pIeG0xVnc5Vk9DZjZCUXU5Slk1Zw?oc=5",
+      "source_name": "鞭牛士",
+      "source_type": "news",
+      "published_at": "2026-09-03T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-06T12:41:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨紧急报案，事情闹大了",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-06T12:41:52Z"
+      },
+      "backtest": {
+        "btc_entry": 77947.0,
+        "btc_ret_24h": 4.21,
+        "btc_ret_7d": -0.13,
+        "trx_entry": 0.3278,
+        "trx_ret_24h": 0.55,
+        "trx_ret_7d": 3.84
+      }
+    },
+    {
       "id": 57,
       "fingerprint": "3ac3ea05face0f0bb0b86401",
       "title": "“洗白失败”的孙宇晨，痛失流量密码",
@@ -5468,1554 +5933,6 @@
         "trx_entry": 0.3287,
         "trx_ret_24h": -1.73,
         "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 88,
-      "fingerprint": "65d374b9e62bd3a62f961861",
-      "title": "罗永浩点评孙宇晨：能割这么多年，无底线吃瓜群众都有责任",
-      "content": "罗永浩点评孙宇晨：能割这么多年，无底线吃瓜群众都有责任 凤凰网科技",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4eXhTUmpMbWJuS296dW5qbVJVd0V3ck9jQXc2QTNnYmJHRkE5enNPZ0VzYWtvc01PcTFSSnRaVVRncFQxVlpXbnlraDI?oc=5",
-      "source_name": "凤凰网科技",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：罗永浩点评孙宇晨：能割这么多年，无底线吃瓜群众都有责任",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 47,
-      "fingerprint": "fd73d3e424e7845945333459",
-      "title": "孙宇晨对多个自媒体发起批量实名投诉，称文章使用了“割韭菜”等表述，已委托律师固定证据",
-      "content": "孙宇晨对多个自媒体发起批量实名投诉，称文章使用了“割韭菜”等表述，已委托律师固定证据 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lQ0RCbG1xSDVKWUhPVmVtZFpaeTBTeHpnZDZNWnRSSHVUZy14UFAxVW9xUkgzTUNtaC15aWUtSE1pY3JZbTFlT2Q4TVlVZ1ZhcHVwWl8zazVBTFhYUnB2OGV1MUMyMTVwRGJXcER1S1c1WnFJMV9qZw?oc=5",
-      "source_name": "新浪新闻_手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨对多个自媒体发起批量实名投诉，称文章使用了“割韭菜”等表述，已委托律师固定证据",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 37,
-      "fingerprint": "dfbf4011811f038dd7935113",
-      "title": "为什么孙宇晨“暂时”没有被控洗钱",
-      "content": "为什么孙宇晨“暂时”没有被控洗钱 财新",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FLXN0RVQ3eDVIR0FUNmlOMlY2NEdjOWhPZkNjeGk5bDZCRFVmeDdyWUdqQUs5QXZ1eTZ2Z3NtZFNHOE9kc0NCdXhrbEppNGFJZkIzbTVzZFMxekQ1YjFsTEJB?oc=5",
-      "source_name": "财新",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：为什么孙宇晨“暂时”没有被控洗钱",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 29,
-      "fingerprint": "e37696b5864a5869f099563f",
-      "title": "孙宇晨发文“请教”胡锡进：女方离开，男方是否有权取回彩礼",
-      "content": "孙宇晨发文“请教”胡锡进：女方离开，男方是否有权取回彩礼 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ILUVRVEZGNno3aDdOM3FwcjV5cXhnVk1fRkZQYkRnNWlZR3Yxdy1lbDlUOXlLWVhDQUkyREFFZEhCOVRISmxBX2JRN0ozcFJGUXZ4RW10Q1EyZU01TnlOX3U0dVdQbGU1SV9nY1lUdzktRkdw?oc=5",
-      "source_name": "新浪新闻_手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-09-01T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨发文“请教”胡锡进：女方离开，男方是否有权取回彩礼",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78091.1,
-        "btc_ret_24h": -1.62,
-        "btc_ret_7d": 0.42,
-        "trx_entry": 0.3287,
-        "trx_ret_24h": -1.73,
-        "trx_ret_7d": 3.01
-      }
-    },
-    {
-      "id": 276,
-      "fingerprint": "5acbd358527a231fc0eaa090",
-      "title": "‘Never sell love for money’: China actress Jing Tian hits back at crypto mogul Justin Sun",
-      "content": "‘Never sell love for money’: China actress Jing Tian hits back at crypto mogul Justin Sun South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXMtTjlsQVUwMzNpRnluNURHUkFsT2VlaG83V2t2aHAzY3k0MDF6QmFwd3I5OWNtTlZQS2Z6MU5fQV9FNlI3cm1kVzU5cE8zS2tLWGJsaTBSRnE5SmhJcjJCLXZiQU43c3lZMFBNQmVxWkVrczhRMzFDT0o3SXRPZV92QkYyZXhiMWFTdWE5Y1prVHgyd2V6alFpZmFSZ3NyQ0FrUWUxUVVreW02WC1OWHI4TnZNX3NzdEl5MzZjUQ?oc=5",
-      "source_name": "South China Morning Post",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：‘Never sell love for money’: China actress Jing Tian hits back at crypto mogul Justin Sun",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 256,
-      "fingerprint": "abb0362d4d4f8e23897bf2bf",
-      "title": "Billionaire Justin Sun’s Bride Price Stunt Prolongs Crypto Winter",
-      "content": "Billionaire Justin Sun’s Bride Price Stunt Prolongs Crypto Winter Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYW1OZWVtbnItVWtPLXFodGxtNmZmcU5SUFo1aFA1bTF4RnNnX0JfWnVBb1d0c2RzekYtdWRDN3ctVmpYRHpubjdLSUVzR1lDZUZnTzl5TVZLMC1EVFF1U2t4SWNSYXdzUFo2eW1qakdWSlZZMndKd05IaUhFUEF3UW5STUFIUlJEakRNb3E0T29aUENsNWJxVjdSRTRoaVdTMW9JcG9Ld3N3VFA3dnBtek9KSHk3eFlIOGRj?oc=5",
-      "source_name": "Bloomberg.com",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 60,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Billionaire Justin Sun’s Bride Price Stunt Prolongs Crypto Winter",
-        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 251,
-      "fingerprint": "a868e04398cdabdb5fe9d6f0",
-      "title": "TRON Founder Justin Sun Shares Outlook on Bitcoin, Stablecoins and Global Finance at Bitcoin Asia 2026",
-      "content": "TRON Founder Justin Sun Shares Outlook on Bitcoin, Stablecoins and Global Finance at Bitcoin Asia 2026 The Block",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT283ME5MZF9VQThSQkw2cHduQzE3cW1wQUstWUhWcTIybjhPWHg4Qld3QXFhZVJqQ2ZiR3VqbmgtVGR4NlA2NDRYUGdWUE5WZEZKb0hRQlM3TFA0VDRQUzZYSkdrZHIxcTBvZEh5bl9BUGlEbnpWc3RUY3hidjcwYjBCTmlUakhuM1Uwd0hhT3Z1UkhsczlnaGlieDFjdVA1LWwzR0hOTkZnLUc3dFZzUndTTG5qV2EwM3p3Y096QjZUUURFamt4N0MtWGdRcVNZM18wNDFXb0lwTDVsR215czQweFNTSlVu?oc=5",
-      "source_name": "The Block",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场预判",
-        "assets": [
-          "BTC",
-          "TRX"
-        ],
-        "narratives": [
-          "稳定币/支付"
-        ],
-        "summary": "[市场预判] 围绕 BTC、TRX（稳定币/支付）：TRON Founder Justin Sun Shares Outlook on Bitcoin, Stablecoins and Global Finance at Bitco…",
-        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（BTC/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 178,
-      "fingerprint": "b6dbc28af133143c7d4d228e",
-      "title": "孙宇晨翻车了 赵长鹏取关 王小川开骂 “孙割”割到自己？",
-      "content": "孙宇晨翻车了 赵长鹏取关 王小川开骂 “孙割”割到自己？ 文学城",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UN2xVVHZmdEF6NWtOTm92U0FpWWY4UTFLajNhTmNwR091TWhfdXRQYXFGRE1qM0w1VjdBdVBVNEp3YTlqblZXa1ZfRHFvdjhzcXBlNm4ybUxiRWZtREFoY2RlTC1LYkZZ?oc=5",
-      "source_name": "文学城",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨翻车了 赵长鹏取关 王小川开骂 “孙割”割到自己？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 174,
-      "fingerprint": "e63c331d3c627d3ec00935d2",
-      "title": "从孙宇晨“女友币”事件，看币圈“注意力经济”",
-      "content": "从孙宇晨“女友币”事件，看币圈“注意力经济” Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81OU9VaXJqRG43bWVFdVpjNnZWNXF6NnlEMFNicnJ1OGo1SmFkVFNKNlAtR19XbzhabnFtSm9VUnZ1VmtQLU54eHIwck5jSWdIRXpn?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 从孙宇晨“女友币”事件，看币圈“注意力经济”",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 95,
-      "fingerprint": "48f416c53c0570053758e1e6",
-      "title": "孙宇晨对景甜所谓“纯属虚构”却实名的爆料，到底踩了哪些法律红线？",
-      "content": "孙宇晨对景甜所谓“纯属虚构”却实名的爆料，到底踩了哪些法律红线？ 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uQ3NFWHBTN1R5NnJXMTFKSUI5WU9rZUJKZDJqRWZnV28zdHVOaUdYdTZqeXEzaDV1X2VxdFVmSXNNcHphMTdqRzJoT245cHpZVjlCWW1Ma2xVM214MDE3YlFjWGc2aElSSGp2c3V0SnZhbHBBeFBrRg?oc=5",
-      "source_name": "新浪新闻_手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨对景甜所谓“纯属虚构”却实名的爆料，到底踩了哪些法律红线？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 50,
-      "fingerprint": "7c1c59f91b05e18d26dd9b92",
-      "title": "报应来了，孙宇晨重仓资产被欧盟制裁",
-      "content": "报应来了，孙宇晨重仓资产被欧盟制裁 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UGIxaVFYT3VYbnp4X3FkLVpXQ0x3SjEyWEhDdlZUR3E3STFsTGlrNlp1Z1JWUDQySncxTHRRbk5GNkpua2JSekpDRTFOX1VmbFhaSmZ2Zi05TnJieEpJOUg3em81VnZEUnJRWU9tdnBJbHJhUmc?oc=5",
-      "source_name": "新浪财经",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：报应来了，孙宇晨重仓资产被欧盟制裁",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 46,
-      "fingerprint": "62027c60d868714ae1316f18",
-      "title": "孙宇晨锤完景甜想“关灯”，各行各业却把探照灯打开了",
-      "content": "孙宇晨锤完景甜想“关灯”，各行各业却把探照灯打开了 野马财经",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBueGF5UDJNdkxZajN0ZGlKRUI1eGpBa1c3QXFBV1F0MFhhTl9rbXBXNnRRdWp4TlVmRDhWVmVDR0Q0SHRMcnltMDB2Zy1lTGQ5aTZFd1VYaEJjd3M?oc=5",
-      "source_name": "野马财经",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨锤完景甜想“关灯”，各行各业却把探照灯打开了",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 30,
-      "fingerprint": "45ed2874b961bfb7b492f8a9",
-      "title": "与景甜风波前，孙宇晨重仓资产被欧盟、英国制裁",
-      "content": "与景甜风波前，孙宇晨重仓资产被欧盟、英国制裁 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByVGswajFXbE9kaVR3VXpPMnJPc3BwS19KUFJMZ3c1Y1NVMTcwSFdMMlYzS1UwWUE1VmNFdjdPaVVQb182Tlk3bjRmdkw1Y0haOHM4amJfQXNHa29sTVE1Y0lLdjZBbF9DYzlOTFhqQUdYQ2dhbDRCbQ?oc=5",
-      "source_name": "新浪财经",
-      "source_type": "news",
-      "published_at": "2026-08-31T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：与景甜风波前，孙宇晨重仓资产被欧盟、英国制裁",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78309.2,
-        "btc_ret_24h": -0.28,
-        "btc_ret_7d": 1.41,
-        "trx_entry": 0.3344,
-        "trx_ret_24h": -1.7,
-        "trx_ret_7d": 0.6
-      }
-    },
-    {
-      "id": 171,
-      "fingerprint": "af814ff27a541e2ebfc55daf",
-      "title": "孙宇晨重仓资产遭欧盟英国制裁，转头小作文爆了景甜",
-      "content": "孙宇晨重仓资产遭欧盟英国制裁，转头小作文爆了景甜 news.qq.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KR05WNlhYTU1sTnRyXzBhZHgwN2ZjdTlPZlhnXzJKWnYweEZwNF8yMnlDRlRKUjNPV0s0dEVQWE9POFFWdnVsVjFwaTdPY1hYQkJTbXV3?oc=5",
-      "source_name": "news.qq.com",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨重仓资产遭欧盟英国制裁，转头小作文爆了景甜",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 158,
-      "fingerprint": "78e45377d99b8429c6222370",
-      "title": "大佬下场后，孙宇晨终于消停了",
-      "content": "大佬下场后，孙宇晨终于消停了 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ldGd1MHFmT3RJRmZxWTJUNGtXbHowbVh4Wmh1MTByX2twNnB5NDdKaHUtdEdOQk93NGoyQ1hlMFhMSGRySWMzR0ROb2tGNDY5aFgw?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：大佬下场后，孙宇晨终于消停了",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 145,
-      "fingerprint": "9535cea74f698c1ae6fc4a16",
-      "title": "孙宇晨梭哈特斯拉比特币，23岁身价千万",
-      "content": "孙宇晨梭哈特斯拉比特币，23岁身价千万 新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xaVlWeFl5SXZfbDJBNFVCMm5mSjJ6ZFd3b0lWcWV2blhXelJOdG94OFNrandKei1QaVdqdjZSMGdPb2xMelZ6WE01Mk9nN1dBYzVhVVRzdEliS2hlVW5BeERPSUhwZzRzTG5JNzZLRl8?oc=5",
-      "source_name": "新浪财经_金融信息服务商",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 BTC（综合行业动态）：孙宇晨梭哈特斯拉比特币，23岁身价千万",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 131,
-      "fingerprint": "0c484e3d8aab200670a1bad6",
-      "title": "HTX 遭英欧制裁及孙宇晨资产影响_新浪新闻",
-      "content": "HTX 遭英欧制裁及孙宇晨资产影响_新浪新闻 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wOFlFbVhJSG02ZHBZeGlVb1MzRUtycks2WlEyNC05TWZWQ2hSbVNoQm9VUFhWMlgzekJObFBhem51NDJocEpvUkV0eHJwRzE0SHpWOTZyejVjNUFvZmt6VUg5TQ?oc=5",
-      "source_name": "手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "HTX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 HTX（综合行业动态）：HTX 遭英欧制裁及孙宇晨资产影响_新浪新闻",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（HTX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 68,
-      "fingerprint": "668112e20bda6594b72bd6c0",
-      "title": "孙宇晨，没有想象中那么有钱",
-      "content": "孙宇晨，没有想象中那么有钱 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWUpjbEk1RDhpVjBCSU9rUGdpY29weWdMZ1AtclBKS1hlVFcwbDI1Y2Q4YjlEZ1l3aVM5Z3o3Tk9qQ25aNTBITzJMcGR5NEpwR3RSM2hn?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨，没有想象中那么有钱",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 42,
-      "fingerprint": "1daaf3fe897884b7599e18c8",
-      "title": "最新 | 孙宇晨发长文后遭群嘲！同名货币暴涨近10万倍！",
-      "content": "最新 | 孙宇晨发长文后遭群嘲！同名货币暴涨近10万倍！ 新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03QlRwN09mN0lLMGMzTF9aVkI3bG1QYVQ2ck45bnowUWVhVzZNWjhIbVlUc2Z4aWlhTWlBR1NuaWx3NmQ5bU1KdHgtYWl3UENFSkdDd0c2T0hNZDFqdFgtMHVRYzlDaFc4c1dsdUNYbmZMTUJyQ3pKdQ?oc=5",
-      "source_name": "新浪财经_金融信息服务商",
-      "source_type": "news",
-      "published_at": "2026-08-30T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：最新 | 孙宇晨发长文后遭群嘲！同名货币暴涨近10万倍！",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78171.2,
-        "btc_ret_24h": 0.18,
-        "btc_ret_7d": 2.24,
-        "trx_entry": 0.3405,
-        "trx_ret_24h": -1.79,
-        "trx_ret_7d": -1.62
-      }
-    },
-    {
-      "id": 189,
-      "fingerprint": "3ac7f2ee636ab0d768d258cd",
-      "title": "把毁人前途说成“惊扰”，孙宇晨的虚伪不可救药",
-      "content": "把毁人前途说成“惊扰”，孙宇晨的虚伪不可救药 风闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSE5MTmxVbDZiQzZGOXVvSEl4UXNjclFObVFCV2ZvZEhtS21MWXNsTk15Rmt1ektva3c4TmRuQ21RYm9ZbjRaRkFBSGNHV0ItV0JWcWtIb0VjREU?oc=5",
-      "source_name": "风闻",
-      "source_type": "news",
-      "published_at": "2026-08-29T14:31:40Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：把毁人前途说成“惊扰”，孙宇晨的虚伪不可救药",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78183.7,
-        "btc_ret_24h": 0.86,
-        "btc_ret_7d": 2.01,
-        "trx_entry": 0.3394,
-        "trx_ret_24h": 0.27,
-        "trx_ret_7d": -1.59
-      }
-    },
-    {
-      "id": 76,
-      "fingerprint": "a41ac54666a4624656152bf5",
-      "title": "我采访过的孙宇晨",
-      "content": "我采访过的孙宇晨 风闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbVRQVFljQlVmZ0loT25vZld4V2VtZ0hNUnMyRVMyZ0g5a09JWEdWSDc4Skx3dVloc1AybzVDNFFvdEZKY2FwdXFBM0NxOHh4MWtPVTgwWi1wdnc?oc=5",
-      "source_name": "风闻",
-      "source_type": "news",
-      "published_at": "2026-08-29T12:38:48Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：我采访过的孙宇晨",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77861.4,
-        "btc_ret_24h": 1.24,
-        "btc_ret_7d": 2.49,
-        "trx_entry": 0.3382,
-        "trx_ret_24h": 0.56,
-        "trx_ret_7d": -1.15
-      }
-    },
-    {
-      "id": 308,
-      "fingerprint": "26bd3cf5914d409680b7fc2d",
-      "title": "孙宇晨大失民心：币圈大佬取关，搜狗创始人再炮轰，古早前女友揭短",
-      "content": "孙宇晨大失民心：币圈大佬取关，搜狗创始人再炮轰，古早前女友揭短 凤凰网财经",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQlAtM1ZZMzRSdm1aOFFIc1FQbzczQXhBWTdGUFgxTlpWSHU0VXdVWVFKQ3VhMHpVRW5JeFVic1Q3STh1cFRkRGRKSG9HNHBD?oc=5",
-      "source_name": "X · 凤凰网财经",
-      "source_type": "x",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "@justinsuntron",
-      "raw_meta": {
-        "adapter": "x_index",
-        "query": "X 推文中文追踪"
-      },
-      "collected_at": "2026-12-06T09:53:36Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 孙宇晨大失民心：币圈大佬取关，搜狗创始人再炮轰，古早前女友揭短",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 305,
-      "fingerprint": "995f211981f78be734a67634",
-      "title": "孙宇晨发文道歉 称希望景甜好 结果如何都接受",
-      "content": "孙宇晨发文道歉 称希望景甜好 结果如何都接受 文学城",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5weTlQeXVjN25HeGdxbVBZSzUxN2VGNXczOFg2Nk9jRTZuQTFBS3lPS1Vaa25sZXpzUUxfR0xWZnNnYWNLMHNlR0tHNEg3VjhSSW1NVVpVU1RPVHZuVlF1cHh4OHV2ZnJKX1E?oc=5",
-      "source_name": "X · 文学城",
-      "source_type": "x",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "@justinsuntron",
-      "raw_meta": {
-        "adapter": "x_index",
-        "query": "X 推文中文追踪"
-      },
-      "collected_at": "2026-12-06T09:53:36Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨发文道歉 称希望景甜好 结果如何都接受",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 196,
-      "fingerprint": "7e7f0b8878296a07a4642c5b",
-      "title": "币圈大佬赵长鹏发文，孙宇晨回应“我不再多说了”",
-      "content": "币圈大佬赵长鹏发文，孙宇晨回应“我不再多说了” 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZl9iQnc5YktMOTRhSUE4TlVVNjVuaVdQMExncktUUEgzNl94TkZfWWJzSTNxaW56SGtrV255azVyc2k1YUY1UGk4SmVwbEwxQkE?oc=5",
-      "source_name": "凤凰网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：币圈大佬赵长鹏发文，孙宇晨回应“我不再多说了”",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 191,
-      "fingerprint": "699b2d651b17f161fbae1668",
-      "title": "孙宇晨被“崩”了？背靠2275亿元“加密帝国”",
-      "content": "孙宇晨被“崩”了？背靠2275亿元“加密帝国” QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Nk1LMUFxVXBlNnVtS0M2eHpfLTFvYzEzNm5MOWg2UERQcjBtbnpPUUc3Wko1V2ZNUWpIZWNYU2J1a2R0clZXUnFJenNsay1WOGQzQTZ3?oc=5",
-      "source_name": "QQ News",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨被“崩”了？背靠2275亿元“加密帝国”",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 105,
-      "fingerprint": "0a41ce6efbc3efb1c4e70c1e",
-      "title": "孙宇晨最新发声：惊扰了景女士不是我本意",
-      "content": "孙宇晨最新发声：惊扰了景女士不是我本意 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wWXV3U184TndXdVc2NF9mWTZvZW0zSXJqVDZ3UFFDUmpxdHpwamJLZC1odE1qTElnQWpGVDUzcThiRmtkOEh1Q2FIbmNBWEhfVTZHT0JIREh6U0Z3WEhpc3NkOHF3Zw?oc=5",
-      "source_name": "观察者网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨最新发声：惊扰了景女士不是我本意",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 84,
-      "fingerprint": "ec82f913cde91d6903dcc732",
-      "title": "孙宇晨当时上太空的时候举着纸条说，mom love you，爸妈，我爱你。",
-      "content": "孙宇晨当时上太空的时候举着纸条说，mom love you，爸妈，我爱你。 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zWllfQmJqZl9iZklGYjlUbk5iS252ZTRHR1lTcXloYzh0VnVDRVV2SnNHcHRDOHkzcGlSeHpWLUdMek1hMnI0LWlFVmg?oc=5",
-      "source_name": "凤凰网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 56,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨当时上太空的时候举着纸条说，mom love you，爸妈，我爱你。",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 45,
-      "fingerprint": "b8e40578ae7da4cd50b3b017",
-      "title": "孙宇晨再发长文，称希望景甜好：惊扰她不是我的本意，我不属于任何一边，这是一桩普通的民事财产纠纷，我尊重法院，结果如何我都接受",
-      "content": "孙宇晨再发长文，称希望景甜好：惊扰她不是我的本意，我不属于任何一边，这是一桩普通的民事财产纠纷，我尊重法院，结果如何我都接受 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVF4eWFfTVprTDlNUlpKVGdVekdQeHVfeTNWY21VWkdwNmkzdWtNN3ZFdnFTTXJnOUEzdl9mN2RkUFJzM1pHX0hmeWtSbzZfX0xlR2Rtb2dJY21tWEpMWUdBM2pqT0lVNjNETEtGQy1qei1ndDJtSk9Hbk1hUm9NcXlvSEdhRjRLNlRFUA?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "监管/法律博弈"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（监管/法律博弈）：孙宇晨再发长文，称希望景甜好：惊扰她不是我的本意，我不属于任何一边，这是一桩普通的民事财产纠纷，我尊重法院，结果如何我都接受",
-        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 43,
-      "fingerprint": "f27a939eea3cd1decb425a62",
-      "title": "从三本到北大：孙宇晨的高考套利史",
-      "content": "从三本到北大：孙宇晨的高考套利史 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hRlhadnZkX2tIOE1adWhEN3BQd1VQNmVtd3lzcEhGTmlUMlI5cDB6dWZZYWduVkxjcTYxbzRWTi1WemRIMVFKX1BrTUQxaTh5Z01xTW1R?oc=5",
-      "source_name": "腾讯新闻",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：从三本到北大：孙宇晨的高考套利史",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 28,
-      "fingerprint": "07e2b6399bb1b8e6ae7e48e6",
-      "title": "孙宇晨最新发文：惊扰景女士非本意，这件事到我为止 此前回应“景甜称不会为钱出卖爱情”：我想剩下的事情都交给法律和律师去处理",
-      "content": "孙宇晨最新发文：惊扰景女士非本意，这件事到我为止 此前回应“景甜称不会为钱出卖爱情”：我想剩下的事情都交给法律和律师去处理 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PX0VHcUVFRjVYeDRrNHZaSUdWWHJCajZHVjBEeFpNNW5LM241Y2FCYnlIcEVna1NXUVcwbWtodTgtZDlzeTZyNHY4dVcxTDkzTGZSSkhBSUJpdGgwMnNXX1FfYkRtcmRoXzNqYmdvMW9vMkZWbVNGcw?oc=5",
-      "source_name": "新浪新闻_手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨最新发文：惊扰景女士非本意，这件事到我为止 此前回应“景甜称不会为钱出卖爱情”：我想剩下的事情都交给法律和律师去处理",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 23,
-      "fingerprint": "8ac3eff72c153178782ab83e",
-      "title": "币圈“大佬”赵长鹏批评孙宇晨：没必要人身攻击，甚至损害人家职业发展",
-      "content": "币圈“大佬”赵长鹏批评孙宇晨：没必要人身攻击，甚至损害人家职业发展 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05SmdYX3VDcm9KRE8wOWdUZDhYdHRUeExGTmlnNmZMLTRJb2VWeFcxVV9qYVNfWmd6bzRyRmhXSFhEM1ZmMGFZS0ZOZ0htREo5c0xOS21jcGFDMjN4Zm5FSDc0NVc?oc=5",
-      "source_name": "观察者网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：币圈“大佬”赵长鹏批评孙宇晨：没必要人身攻击，甚至损害人家职业发展",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 20,
-      "fingerprint": "b7106bdb84e30098e58b939c",
-      "title": "孙宇晨突然变怂，称惊扰景女士并非本意，事情“到我为止”......什么原因？",
-      "content": "孙宇晨突然变怂，称惊扰景女士并非本意，事情“到我为止”......什么原因？ 新浪新闻_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nVXYxdVdWXzd5QmdRYVplWkN5TE13dFBwYTByM2c0T2tvczBjb3FzUDc3dVRSMlotdlRFMnBTclNINW1sVmFPLUFKWUtiLVk3OTM3bUhRZ0hIdkl4Sk84SkNGZndPZk1tYzBZSy00d1NBSHdTOHNieQ?oc=5",
-      "source_name": "新浪新闻_手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-08-29T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨突然变怂，称惊扰景女士并非本意，事情“到我为止”......什么原因？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77588.1,
-        "btc_ret_24h": 0.75,
-        "btc_ret_7d": 2.61,
-        "trx_entry": 0.3384,
-        "trx_ret_24h": 0.62,
-        "trx_ret_7d": -1.54
-      }
-    },
-    {
-      "id": 332,
-      "fingerprint": "022b8e282be430a420e452b4",
-      "title": "听AI建议拒给景甜6350万 孙宇晨受访谈长文“大多真实陈述”",
-      "content": "听AI建议拒给景甜6350万 孙宇晨受访谈长文“大多真实陈述” 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVRngtRWVMWHZrdG1JR09XMnZBTVBRZ01EeW11b0tLV29EU2ZWa0pQbmFpem1nbUFoMDBlS25pcWRJT0ZBUjBTZWxwUmRpbjFFQnRZeGtXVFFLR3NWTTVtQmF6eG82TjRvRkt4SUJR?oc=5",
-      "source_name": "访谈/视频 · 联合早报",
-      "source_type": "youtube",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "adapter": "interview_index",
-        "video_id": "",
-        "has_transcript": false
-      },
-      "collected_at": "2026-12-06T09:53:52Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "人物访谈",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[人物访谈] 围绕 加密市场整体（AI/智能体）：听AI建议拒给景甜6350万 孙宇晨受访谈长文“大多真实陈述”",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 313,
-      "fingerprint": "05f2763949b4e54f70e418cc",
-      "title": "Justin Sun’s egg story keeps getting worse",
-      "content": "Justin Sun’s egg story keeps getting worse Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbWd5WGlnckVYM3kzSlhHemFwUHc1ankxdkVSM2x2RzRvTnhLSVBwQjVaWGM1NTBHY2dWZ29NajVtcTZ5REtkaGZwSERhQkVkb19sUE93?oc=5",
-      "source_name": "X · Cryptonews.net",
-      "source_type": "x",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "en",
-      "author": "@justinsuntron",
-      "raw_meta": {
-        "adapter": "x_index",
-        "query": "X Posts EN Tracker"
-      },
-      "collected_at": "2026-12-06T09:53:38Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun’s egg story keeps getting worse",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 269,
-      "fingerprint": "79388688adaf78927c35034b",
-      "title": "Justin Sun Says His Girlfriend Asked for $50 Million. AI Told Him No",
-      "content": "Justin Sun Says His Girlfriend Asked for $50 Million. AI Told Him No BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5LU1QT1Q1Zzhqcjh0WVdxQS1PQVQ5Qkp4Mm9mc1NtS0VDeHEwT0pHME1WM3hWc2gxbURNeUpoRzB6SC1MSF8ybDNHeWMwX1NjZThlUkl6RHJkN3pyMUFYV1lqVmdQRGNmS0s4NC1QTF90MXhR?oc=5",
-      "source_name": "BeInCrypto",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：Justin Sun Says His Girlfriend Asked for $50 Million. AI Told Him No",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 176,
-      "fingerprint": "57d13682d73bdffd9e05ecfc",
-      "title": "孙宇晨，区块链病人",
-      "content": "孙宇晨，区块链病人 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hOEhKODNQSG5leGFpRDFMd3ZKTDh1UU1QLWl2YkVIbXJTUGdFcWhrV2lyeTNOSV96VlQ0dFlLaXJtaHhOQktsU29qam9mMHRQZGpn?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨，区块链病人",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 173,
-      "fingerprint": "698e8e3ddc56d625b0cc053d",
-      "title": "曾爽约股神饭局、天价竞拍香蕉“炒作之王”孙宇晨身家预计超660亿",
-      "content": "曾爽约股神饭局、天价竞拍香蕉“炒作之王”孙宇晨身家预计超660亿 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VSTVfR2wyNkdPdWllMGJJeGNhVnJzXzVqVEFkTVZXUS1feVEzNFU1cGxtYmFiXzhWUFNFQ0pBSFdiQkw2a3VMeXoxMFdzRlNEUnBj?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 56,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：曾爽约股神饭局、天价竞拍香蕉“炒作之王”孙宇晨身家预计超660亿",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 170,
-      "fingerprint": "f8fce520a51dfb1ce828e816",
-      "title": "孙宇晨那些年说过的“大话”，多少成真了？",
-      "content": "孙宇晨那些年说过的“大话”，多少成真了？ 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SdThOMGJOaWJIUlA3OXZKZ1pyTWExTW9xdkJmdU1sZk9Qa2FadXZmVlVwNVJwT2dPSGxRZi14RUlmdzlPZlRkbnA2YkNxMmJYMm9RRQ?oc=5",
-      "source_name": "虎嗅网",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨那些年说过的“大话”，多少成真了？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 159,
-      "fingerprint": "af6602a78c6d9a88dc8e6cb2",
-      "title": "孙宇晨发长文《我的女友景甜》意外带火张小泉指甲钳，股价一度暴涨超11%",
-      "content": "孙宇晨发长文《我的女友景甜》意外带火张小泉指甲钳，股价一度暴涨超11% 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91b21kNXVadG93VDFaTUlEQjE0UDVqUl9vOHNuSkVmYnN2UzVscU1MUVRwYkttWkVzcjFoNnVwelRPanNaa19pRUs4NXdoLXBfMGNvTQ?oc=5",
-      "source_name": "虎嗅网",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 孙宇晨发长文《我的女友景甜》意外带火张小泉指甲钳，股价一度暴涨超11%",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 156,
-      "fingerprint": "90d9a977d94769e527c539ae",
-      "title": "从4500万买香蕉到85亿美元身家，孙宇晨的“虚实帝国”到底靠不靠谱？",
-      "content": "从4500万买香蕉到85亿美元身家，孙宇晨的“虚实帝国”到底靠不靠谱？ 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11WTRYek9jeGhkbkpJbkxYSzllbjBRZWR3dFAyYWd0M3dwNWpIcEcwRWtsUEpuQXZoMzZrMVNhQmN5UHYxNDZmendTbGZHOFZsVHR3M2hn?oc=5",
-      "source_name": "腾讯新闻",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 56,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：从4500万买香蕉到85亿美元身家，孙宇晨的“虚实帝国”到底靠不靠谱？",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 142,
-      "fingerprint": "098c5e5c72324aa5892a3774",
-      "title": "孙宇晨的\"财富密码\"：从90后创业者到85亿美元加密富豪，他靠什么穿越周期？",
-      "content": "孙宇晨的\"财富密码\"：从90后创业者到85亿美元加密富豪，他靠什么穿越周期？ 财富号",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xd01lT0Q5dE5nUTA5eDBldWIxNThfdzQ5STZBSHFUTkxMRWZ1UXM2aldXQUJyZkZUUnhVS0lqUXBGR2tRSjZQNm91ZjY5NmFZZ193aU4yWmlJbV9DbkhEeG5ycTR1a1dGd3NN?oc=5",
-      "source_name": "财富号",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场预判",
-        "assets": [],
-        "narratives": [
-          "宏观/政经周期"
-        ],
-        "summary": "[市场预判] 围绕 加密市场整体（宏观/政经周期）：孙宇晨的\"财富密码\"：从90后创业者到85亿美元加密富豪，他靠什么穿越周期？",
-        "market_hint": "中性观察信号：信息聚焦 宏观/政经周期（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
-      }
-    },
-    {
-      "id": 97,
-      "fingerprint": "f0c7fd6a95900c62a1d5f0e9",
-      "title": "“100%听AI”的孙宇晨，第一次和Claude意见不一",
-      "content": "“100%听AI”的孙宇晨，第一次和Claude意见不一 凤凰网科技",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HMUNSVXJlR2JLc29mbjduZ2MycHc0MXY2bnB0cEhRUVpKRWI3ODg1ckJCNGdsVFRVM3AxRkRackV5LW0tS2o2RnRSNEE?oc=5",
-      "source_name": "凤凰网科技",
-      "source_type": "news",
-      "published_at": "2026-08-28T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：“100%听AI”的孙宇晨，第一次和Claude意见不一",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 79602.7,
-        "btc_ret_24h": -2.53,
-        "btc_ret_7d": 2.04,
-        "trx_entry": 0.341,
-        "trx_ret_24h": -0.76,
-        "trx_ret_7d": -3.34
       }
     }
   ]
