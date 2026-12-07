@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-07T00:35:48Z",
+    "generated_at": "2026-12-07T05:00:36Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -78,35 +78,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46597.9,
-        "change_24h_pct": 7.57,
+        "price_usd": 47457.1,
+        "change_24h_pct": 7.81,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T00:35:44Z"
+        "updated_at": "2026-12-07T05:00:31Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1434.0,
-        "change_24h_pct": 6.91,
+        "price_usd": 1478.53,
+        "change_24h_pct": 6.35,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T00:35:44Z"
+        "updated_at": "2026-12-07T05:00:31Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.276e-06,
-        "change_24h_pct": 1.99,
+        "price_usd": 1.2789e-06,
+        "change_24h_pct": 2.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T00:35:46Z"
+        "updated_at": "2026-12-07T05:00:33Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2637,
-        "change_24h_pct": 3.29,
+        "price_usd": 0.2648,
+        "change_24h_pct": 2.99,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T00:35:45Z"
+        "updated_at": "2026-12-07T05:00:32Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-07T00:35:48Z",
+      "generated_at": "2026-12-07T05:00:36Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 247,
@@ -148,12 +148,12 @@
           "sample_7d": 170,
           "trx_win_rate_24h": 35.0,
           "trx_avg_ret_24h": -0.64,
-          "trx_win_rate_7d": 29.4,
-          "trx_avg_ret_7d": -1.48,
-          "btc_win_rate_24h": 42.0,
-          "btc_avg_ret_24h": -1.49,
-          "btc_win_rate_7d": 50.6,
-          "btc_avg_ret_7d": -1.57
+          "trx_win_rate_7d": 28.8,
+          "trx_avg_ret_7d": -1.59,
+          "btc_win_rate_24h": 41.5,
+          "btc_avg_ret_24h": -1.5,
+          "btc_win_rate_7d": 50.0,
+          "btc_avg_ret_7d": -1.73
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -2258,6 +2258,48 @@
         "market_hint": "偏空/风险暴露信号：与 WLFI/TRUMP 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
         "confidence": 0.85,
         "analyzed_at": "2026-12-06T09:55:27Z"
+      },
+      "backtest": {
+        "btc_entry": 59236.0,
+        "btc_ret_24h": -0.25,
+        "btc_ret_7d": -26.62,
+        "trx_entry": 0.3006,
+        "trx_ret_24h": -0.96,
+        "trx_ret_7d": -14.17
+      }
+    },
+    {
+      "id": 2013,
+      "fingerprint": "caa40935116bb4cbf266edd7",
+      "title": "Justin Sun Calls for Delisting of WLFI and USD1 Amid Collapse Linked to Internal Loan Practices",
+      "content": "Justin Sun Calls for Delisting of WLFI and USD1 Amid Collapse Linked to Internal Loan Practices KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2o0MHBIR3AxclJBaEtSSlY5eUtYaXQ2Z0dwcDNfQXVUd2trOWF5U3ZqX1NWZ2lSQVcwbmwtWlRZWUUtSDNDdERwV1phQTFBeXoxbTNkZnJOb0NHWUI3azRaeFU0Z25TbWFTcnRuV0xBVU1JdEJNUmFtTjZubUhncGNKTFFacURqckViOHMzUEQ3RjFFdGhDYXUyczFaa1pFYXBEVVZhMWJzMFlNVFhnR3c4RS15TzdRWFRpYTdrZVFVZTIzSVNiYQ?oc=5",
+      "source_name": "KuCoin",
+      "source_type": "news",
+      "published_at": "2026-11-28T08:29:46Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-07T05:00:20Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1",
+          "WLFI"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "交易所/资金动向"
+        ],
+        "summary": "[生态发布] 围绕 USD1、WLFI（稳定币/支付 / 交易所/资金动向）：Justin Sun Calls for Delisting of WLFI and USD1 Amid Collapse Linked to Internal Loan Prac…",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-07T05:00:33Z"
       },
       "backtest": {
         "btc_entry": 59236.0,
@@ -4854,6 +4896,42 @@
       }
     },
     {
+      "id": 1836,
+      "fingerprint": "296ba221b8c66cd2aa076252",
+      "title": "孙宇晨的大水理论",
+      "content": "孙宇晨的大水理论 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5adGhxRHBCUzFVZnE3ZGIyUXh3QVd3UzdESHl5aFRJdDRoVlZtZW9lRlByUU1wWTFhMHFna0QxdldnZERKc3ZVS0JBVlNSS3J5ZFZEZml6Njh6UzRubTM2TTllSWRwQ1RoZ2ZSYmpwcnEtXzlOd3hpdw?oc=5",
+      "source_name": "新浪财经",
+      "source_type": "news",
+      "published_at": "2026-10-11T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-07T05:00:19Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨的大水理论",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-07T05:00:33Z"
+      },
+      "backtest": {
+        "btc_entry": 83157.0,
+        "btc_ret_24h": 0.28,
+        "btc_ret_7d": -1.33,
+        "trx_entry": 0.3307,
+        "trx_ret_24h": 0.33,
+        "trx_ret_7d": 0.79
+      }
+    },
+    {
       "id": 335,
       "fingerprint": "f35f498fbf02887d53f8277a",
       "title": "荆州籍网红对话争议人物孙宇晨，究竟谈了些啥？",
@@ -5886,78 +5964,6 @@
         "trx_entry": 0.3278,
         "trx_ret_24h": 0.55,
         "trx_ret_7d": 3.84
-      }
-    },
-    {
-      "id": 57,
-      "fingerprint": "3ac3ea05face0f0bb0b86401",
-      "title": "“洗白失败”的孙宇晨，痛失流量密码",
-      "content": "“洗白失败”的孙宇晨，痛失流量密码 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83bzhGeGNLbmJuUWI3eDRCSGxTOE5DZ3hCX3llWXlDcmJ2SEpwRU82VS03NGQwX2ZDQThISERPd1EyYnVMYkRSTmlWVkpjdVAzaUNpc2V3?oc=5",
-      "source_name": "腾讯新闻",
-      "source_type": "news",
-      "published_at": "2026-09-03T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：“洗白失败”的孙宇晨，痛失流量密码",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77947.0,
-        "btc_ret_24h": 4.21,
-        "btc_ret_7d": -0.13,
-        "trx_entry": 0.3278,
-        "trx_ret_24h": 0.55,
-        "trx_ret_7d": 3.84
-      }
-    },
-    {
-      "id": 74,
-      "fingerprint": "b6d338a509d043c531353f0e",
-      "title": "骂孙宇晨，也批评吃瓜群众，罗永浩戳破互联网流量的残酷真相",
-      "content": "骂孙宇晨，也批评吃瓜群众，罗永浩戳破互联网流量的残酷真相 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOG95V0dPZWN3RTdkZ0ttM2VKUGFHa01WbGVicUY5WWN0UkU1Vld0TkotR2VORWtXNVZaLXpjN2FBbFRUN2JzcXlTd2xmWF8yOGwzUXhwZWh6ZTJjVTZxQ1pBSFB4YW43QzRQNXI2MjMxamJOQkVVUFY3MHVZWm9CaDZack1QSzFx?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-09-02T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：骂孙宇晨，也批评吃瓜群众，罗永浩戳破互联网流量的残酷真相",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 76826.5,
-        "btc_ret_24h": 1.46,
-        "btc_ret_7d": 3.26,
-        "trx_entry": 0.323,
-        "trx_ret_24h": 1.49,
-        "trx_ret_7d": 5.02
       }
     }
   ]
