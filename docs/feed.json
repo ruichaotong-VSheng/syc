@@ -1,25 +1,21 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-07T09:16:31Z",
+    "generated_at": "2026-12-07T12:51:28Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 1,
+    "recent_24h_count": 2,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "TRX",
-        "count": 7
+        "count": 8
       },
       {
         "name": "BTC",
         "count": 7
-      },
-      {
-        "name": "BNB",
-        "count": 3
       },
       {
         "name": "TRUMP",
@@ -28,6 +24,10 @@
       {
         "name": "WLFI",
         "count": 3
+      },
+      {
+        "name": "BNB",
+        "count": 2
       },
       {
         "name": "USDT",
@@ -41,34 +41,34 @@
     "top_narratives": [
       {
         "name": "AI/智能体",
-        "count": 6
+        "count": 7
       },
       {
         "name": "稳定币/支付",
-        "count": 4
+        "count": 5
+      },
+      {
+        "name": "抗量子/底层安全",
+        "count": 5
       },
       {
         "name": "宏观/政经周期",
         "count": 4
       },
       {
-        "name": "抗量子/底层安全",
-        "count": 4
+        "name": "监管/法律博弈",
+        "count": 3
       },
       {
         "name": "交易所/资金动向",
         "count": 3
-      },
-      {
-        "name": "Meme/情绪热点",
-        "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、BNB 及「AI/智能体、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、TRUMP 及「AI/智能体、稳定币/支付」主线。",
     "bullish_signals": [
+      "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-05] Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollo → 先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
-      "[2026-12-05] Tron price dips after Justin Sun announces new quantum-resistant  → 偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-05] Justin Sun: TRON to deliver post-quantum solution for community i → 偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。"
+      "[2026-12-05] Tron price dips after Justin Sun announces new quantum-resistant  → 偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
       "[2026-12-02] Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance → 偏空/风险暴露信号：与 WLFI/TRUMP/BNB 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
@@ -78,40 +78,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48635.2,
-        "change_24h_pct": 10.38,
+        "price_usd": 46925.6,
+        "change_24h_pct": 0.51,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T09:16:26Z"
+        "updated_at": "2026-12-07T12:51:23Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1512.36,
-        "change_24h_pct": 8.17,
+        "price_usd": 1463.41,
+        "change_24h_pct": 1.45,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T09:16:27Z"
+        "updated_at": "2026-12-07T12:51:23Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.28e-06,
-        "change_24h_pct": 1.63,
+        "change_24h_pct": 0.99,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T09:16:28Z"
+        "updated_at": "2026-12-07T12:51:24Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2664,
-        "change_24h_pct": 2.93,
+        "price_usd": 0.2661,
+        "change_24h_pct": 1.79,
         "source": "Gate.io",
-        "updated_at": "2026-12-07T09:16:27Z"
+        "updated_at": "2026-12-07T12:51:24Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-07T09:16:31Z",
+      "generated_at": "2026-12-07T12:51:28Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 247,
-      "matured_7d_count": 210,
-      "verdict": "已完成 247 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 28.0%（均值 -1.79%），BTC 7d 胜率 44.0%（均值 -1.87%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 246,
+      "matured_7d_count": 209,
+      "verdict": "已完成 246 条 24h 样本与 209 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 28.0%（均值 -1.79%），BTC 7d 胜率 44.0%（均值 -1.87%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -144,15 +144,15 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 200,
-          "sample_7d": 169,
-          "trx_win_rate_24h": 35.0,
+          "sample_24h": 199,
+          "sample_7d": 168,
+          "trx_win_rate_24h": 34.7,
           "trx_avg_ret_24h": -0.63,
-          "trx_win_rate_7d": 28.4,
+          "trx_win_rate_7d": 28.0,
           "trx_avg_ret_7d": -1.61,
-          "btc_win_rate_24h": 42.0,
-          "btc_avg_ret_24h": -1.46,
-          "btc_win_rate_7d": 50.3,
+          "btc_win_rate_24h": 41.7,
+          "btc_avg_ret_24h": -1.49,
+          "btc_win_rate_7d": 50.6,
           "btc_avg_ret_7d": -1.72
         },
         {
@@ -173,6 +173,51 @@
     }
   },
   "items": [
+    {
+      "id": 2733,
+      "fingerprint": "d66280e3fbb622bc5b4a1500",
+      "title": "波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇",
+      "content": "2026年11月26日，2026香港财富管理高峰论坛暨第十三届“港股100强”颁奖典礼在香港会议展览中心举行。波场TRON作为大会支持机构深度参与此次盛会，与传统金融机构、上市公司及行业领袖共同探讨AI、Web3与数字资产的发展新机遇，并荣获“全球区块链生态增长之星”奖项。 值得关注的是，继今年1月在第十二届港股100强颁奖典礼上获奖后，波场TRON再次获此殊荣。连续两届获此殊荣，体现了传统金融界对波场TRON生态增长与区块链基础设施建设的持续认可。 本届大会由港股100强研究中心主办，财华社、富途及香港100强上市企业联盟协办，以AI、智算与全球资本配置为主线，吸引逾百家上市公司代表、千余位嘉宾到场，数十万观众通过直播在线观看。作为香港资本市场具有广泛影响力的年度盛会，港股100强大会长期致力于发掘优质上市公司的投资价值，促进资本市场交流与产业合作。 波场TRON创始人孙宇晨为大会送上贺词。他表示，港股100强汇聚了众多优质上市公司、金融机构与行业领袖，是价值发现与品牌传播的重要平台。波场TRON在上一届颁奖典礼上获得的“全球区块链生态增长之星”奖项，是传统金融界对波场TRON生态发展的认可，也体现了传统金融与区块链加速融合的发展趋势。 孙宇晨指出，作为全球领先的公链之一，波场TRON已成为全球重要的稳定币结算网络。目前，波场TRON全球账户总数已超过4.1亿，链上USDT流通量超过940亿美元。在此基础上，波场TRON持续探索人工智能与区块链的深度融合，致力于为数字经济提供更高效、更智能的基础设施，与波场TRON生态保持深度协同的AI基础设施B.AI正是这一发展方向的重要实践。 大会期间，波场TRON环球财务总监欧阳力恒出席“智算新时代：AI赋能新经济的资本重构与投资趋势”专题对话，围绕AI Agent高频微支付、传统支付巨头布局稳定币及AI支付背景下的公链竞争优势等议题，与现场嘉宾展开深入交流。 欧阳力恒指出，AI Agent通常难以直接接入传统金融账户体系，而传统支付渠道难以适配其美分级高频小额支付需求。波场TRON拥有规模超过940亿美元的TRC-20 USDT流动性，具备数秒级交易确认、低手续费等特点，开发者可依托波场网络庞大的用户基础与成熟的支付结算设施，构建面向AI Agent的支付应用。在安全与合规方面，波场TRON也在积极推进抗量子密码技术研究与探索，并联合合规机构完善风险防控体系，为相关应用落地及机构合作提供支持。 此次参与港股100强大会，进一步深化了波场TRON与香港资本市场及传统金融界的交流。随着稳定币支付加速普及、人工智能商业化应用不断拓展，波场TRON将继续发挥自身在用户规模、稳定币流动性及支付结算方面的优势，推动区块链技术与实体经济、传统金融及人工智能产业的深度融合。",
+      "url": "https://www.panewslab.com/zh/articles/01a24fff-1042-7653-b651-34fe9d766d62",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-07T10:14:05Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-07T12:51:13Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 60,
+        "speech_type": "市场预判",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押"
+        ],
+        "summary": "[市场预判] 围绕 TRX（稳定币/支付 / AI/智能体）：波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇",
+        "market_hint": "先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-07T12:51:25Z"
+      },
+      "backtest": {
+        "btc_entry": 46916.6,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2661,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 2103,
       "fingerprint": "7ad09f45b64b3cc3f171ded7",
@@ -205,10 +250,10 @@
         "analyzed_at": "2026-12-07T09:16:28Z"
       },
       "backtest": {
-        "btc_entry": 48645.9,
+        "btc_entry": 47598.5,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2664,
+        "trx_entry": 0.2663,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -244,10 +289,10 @@
       },
       "backtest": {
         "btc_entry": 44985.3,
-        "btc_ret_24h": 8.14,
+        "btc_ret_24h": 5.81,
         "btc_ret_7d": null,
         "trx_entry": 0.2599,
-        "trx_ret_24h": 2.5,
+        "trx_ret_24h": 2.46,
         "trx_ret_7d": null
       }
     },
@@ -5863,6 +5908,42 @@
       }
     },
     {
+      "id": 2543,
+      "fingerprint": "3ad7dfd0ea3cd4084d6242a9",
+      "title": "向太评孙宇晨景甜风波：替女方不值 孙宇晨很Low",
+      "content": "向太评孙宇晨景甜风波：替女方不值 孙宇晨很Low 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZ0RvMjVTV3NZeThFci1kcC14dG9KVVhpM0Q1Y19HdFBBQnZZOGFMbi1OZW1HT3hpUFNfTERwNy1CTktBLTZ1OW5LZ0hwREZYSG54b0RpUWNkSnYwYl9pakxwdHFmYlRwcWtHTHpQRDNCNFdCYkJPdzAxVzNqUQ?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-09-04T07:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-07T12:51:10Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：向太评孙宇晨景甜风波：替女方不值 孙宇晨很Low",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-07T12:51:25Z"
+      },
+      "backtest": {
+        "btc_entry": 81227.1,
+        "btc_ret_24h": -1.99,
+        "btc_ret_7d": -5.15,
+        "trx_entry": 0.3296,
+        "trx_ret_24h": 1.09,
+        "trx_ret_7d": 2.06
+      }
+    },
+    {
       "id": 1146,
       "fingerprint": "282b15ceb393ec84a59c271c",
       "title": "向太评孙宇晨景甜风波：替女方不值孙宇晨很Low|陈岚（向太）|巴菲特|败类|艺术品|午餐_手机新浪网",
@@ -5888,78 +5969,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-06T20:37:04Z"
-      },
-      "backtest": {
-        "btc_entry": 81227.1,
-        "btc_ret_24h": -1.99,
-        "btc_ret_7d": -5.15,
-        "trx_entry": 0.3296,
-        "trx_ret_24h": 1.09,
-        "trx_ret_7d": 2.06
-      }
-    },
-    {
-      "id": 91,
-      "fingerprint": "09ac7041c684c1e99ea8e327",
-      "title": "孙宇晨曾评小米：建议雷军别卷造车，应该去卷机器人",
-      "content": "孙宇晨曾评小米：建议雷军别卷造车，应该去卷机器人 凤凰网科技",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iMjVZZWhHNmh6dmZvXzJka0NLSW9oZkxjZjhfZnBTOTJhQm1QQl84QW02anBqUHd6UVVPcmVpZkJTOGYyZXBaV3NOeHc?oc=5",
-      "source_name": "凤凰网科技",
-      "source_type": "news",
-      "published_at": "2026-09-04T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨曾评小米：建议雷军别卷造车，应该去卷机器人",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81227.1,
-        "btc_ret_24h": -1.99,
-        "btc_ret_7d": -5.15,
-        "trx_entry": 0.3296,
-        "trx_ret_24h": 1.09,
-        "trx_ret_7d": 2.06
-      }
-    },
-    {
-      "id": 48,
-      "fingerprint": "f34f0fd78a324e3c3aa230d0",
-      "title": "景田，和孙宇晨划清界线",
-      "content": "景田，和孙宇晨划清界线 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sNnI0UXVDeE1aMWdLbnNjS3lRMVBhRkx5UWRNYmxwME5RaDBtc2Ita1FEZFF0N2d4cVdYd2xxMmxyZkpMT0lJaTJrMGg1MUJfRFpBSFZUNWxzLWZ2VVI2dVFIWmgzQ0U4eDdPT2laTjdkeWlwenVF?oc=5",
-      "source_name": "新浪财经",
-      "source_type": "news",
-      "published_at": "2026-09-04T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：景田，和孙宇晨划清界线",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
       },
       "backtest": {
         "btc_entry": 81227.1,
