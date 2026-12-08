@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-08T16:55:21Z",
+    "generated_at": "2026-12-08T20:40:59Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 7,
+    "recent_24h_count": 8,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -82,35 +82,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46380.3,
-        "change_24h_pct": -2.67,
+        "price_usd": 47724.1,
+        "change_24h_pct": -0.12,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T16:55:16Z"
+        "updated_at": "2026-12-08T20:40:54Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1411.71,
-        "change_24h_pct": -2.84,
+        "price_usd": 1438.71,
+        "change_24h_pct": -1.53,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T16:55:16Z"
+        "updated_at": "2026-12-08T20:40:54Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.2854e-06,
-        "change_24h_pct": 0.42,
+        "change_24h_pct": 0.08,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T16:55:18Z"
+        "updated_at": "2026-12-08T20:40:56Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2667,
-        "change_24h_pct": 0.45,
+        "price_usd": 0.2685,
+        "change_24h_pct": 0.97,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T16:55:17Z"
+        "updated_at": "2026-12-08T20:40:55Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-08T16:55:21Z",
+      "generated_at": "2026-12-08T20:40:59Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 240,
@@ -150,10 +150,10 @@
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 190,
           "sample_7d": 162,
-          "trx_win_rate_24h": 31.6,
-          "trx_avg_ret_24h": -0.71,
-          "trx_win_rate_7d": 26.5,
-          "trx_avg_ret_7d": -1.78,
+          "trx_win_rate_24h": 31.1,
+          "trx_avg_ret_24h": -0.72,
+          "trx_win_rate_7d": 27.2,
+          "trx_avg_ret_7d": -1.75,
           "btc_win_rate_24h": 38.9,
           "btc_avg_ret_24h": -1.56,
           "btc_win_rate_7d": 51.2,
@@ -177,6 +177,42 @@
     }
   },
   "items": [
+    {
+      "id": 5237,
+      "fingerprint": "3a8347558546926c766bd6e7",
+      "title": "梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​",
+      "content": "梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​ 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94RWZZd2JaVWN4bEFiakJmeDIwS2hWb0VDc2hPb0I3aEs5bFJiTVo2d0dNamxQYmpCUGp5c1R3WHdtVW1CeWYyb1JVdUVPR09zWUY5YW9MTzNIVk9uSXc5STFpMA?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-08T17:37:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-08T20:40:16Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-08T20:40:56Z"
+      },
+      "backtest": {
+        "btc_entry": 47686.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2686,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 4882,
       "fingerprint": "dff454fbfc89ec1cf18067ec",
@@ -205,10 +241,10 @@
         "analyzed_at": "2026-12-08T16:55:18Z"
       },
       "backtest": {
-        "btc_entry": 46377.1,
+        "btc_entry": 47686.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2667,
+        "trx_entry": 0.2686,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -5447,6 +5483,46 @@
       }
     },
     {
+      "id": 5497,
+      "fingerprint": "83666e14e2305ef0d73353a6",
+      "title": "Justin Sun: Tron Quantum-Ready, But TIP-899 Still a Draft",
+      "content": "Justin Sun: Tron Quantum-Ready, But TIP-899 Still a Draft FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmpZa3hRNmlxbGVWYWpzRmVzamMyc2JRcjdReERZbk5MeG85STV5QXIwUWhlcnFObXdUVzZSS29xZDVyZ0YwRHlWOU11VzFwdVExYzQ3QzEzZDRESjJDR09qaGRkZ3g4M2hJSm1TNk9oM3hGMDFzeVk0TlRzTjg4NnNmQkFsOHBFVTFPQnJIa1ZjUXJHM0F3YjR3?oc=5",
+      "source_name": "FinanceFeeds",
+      "source_type": "news",
+      "published_at": "2026-10-10T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-08T20:40:17Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "抗量子/底层安全"
+        ],
+        "summary": "[市场动态] 围绕 TRX（抗量子/底层安全）：Justin Sun: Tron Quantum-Ready, But TIP-899 Still a Draft",
+        "market_hint": "中性观察信号：信息聚焦 抗量子/底层安全（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-08T20:40:56Z"
+      },
+      "backtest": {
+        "btc_entry": 82874.0,
+        "btc_ret_24h": 0.34,
+        "btc_ret_7d": -1.57,
+        "trx_entry": 0.3314,
+        "trx_ret_24h": -0.21,
+        "trx_ret_7d": 1.69
+      }
+    },
+    {
       "id": 5162,
       "fingerprint": "152a1f50e6dbd3612679c3a0",
       "title": "Justin Sun says TRON can go quantum-resistant at any time",
@@ -5932,80 +6008,6 @@
         "trx_entry": 0.3348,
         "trx_ret_24h": -0.06,
         "trx_ret_7d": -0.6
-      }
-    },
-    {
-      "id": 274,
-      "fingerprint": "37d33291758a3477f0059b09",
-      "title": "Justin Sun's $1 Million Math Prize Gets Cold Reception: OpenAI Declines to Claim, Academia Questions Its \"Nobel Prize\" Posturing",
-      "content": "Justin Sun's $1 Million Math Prize Gets Cold Reception: OpenAI Declines to Claim, Academia Questions Its \"Nobel Prize\" Posturing BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01a0I4Qk5qanlDV2dpOXQzaUJCYlRiOHZrclBXRG9qRjdvMGRhMW51eU5EeWoybFpaSkZQRmlhS2ltdzRkZFRFY2xkaEc2WTZjbnlDQUpsLWdPME5GQ3VCQmxmVEpNSFp2Vy02dlRWSi1BY0dXVHc?oc=5",
-      "source_name": "BigGo Finance",
-      "source_type": "news",
-      "published_at": "2026-09-24T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 64,
-        "speech_type": "生态发布",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[生态发布] 围绕 加密市场整体（AI/智能体）：Justin Sun's $1 Million Math Prize Gets Cold Reception: OpenAI Declines to Claim, Academia…",
-        "market_hint": "偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 83493.3,
-        "btc_ret_24h": 1.3,
-        "btc_ret_7d": 0.51,
-        "trx_entry": 0.3395,
-        "trx_ret_24h": -0.65,
-        "trx_ret_7d": -2.0
-      }
-    },
-    {
-      "id": 1,
-      "fingerprint": "90fd04eeacaadddc74f645bf",
-      "title": "评论｜ 孙宇晨与景甜，“大结果”时代的幻想与幻灭",
-      "content": "评论｜ 孙宇晨与景甜，“大结果”时代的幻想与幻灭 端傳媒Initium Media",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkRzWFVPNzZrb1F3RVBrSmhNZkFOVFhCSnlrQzl2TU9hUk5vaDdfX214Y08tN3drS0t1YVBMeVdMX2tCQV9kZmNsekh5WnZGUFFqaE9PUTlobEpMbFo4TkRqd2VYMGhIaWJhN3I1NHJuTjlWczVaMEtMcVRLQ19FOW1rX1pjY0hSQnFVV2V3?oc=5",
-      "source_name": "端傳媒Initium Media",
-      "source_type": "news",
-      "published_at": "2026-09-24T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：评论｜ 孙宇晨与景甜，“大结果”时代的幻想与幻灭",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 83493.3,
-        "btc_ret_24h": 1.3,
-        "btc_ret_7d": 0.51,
-        "trx_entry": 0.3395,
-        "trx_ret_24h": -0.65,
-        "trx_ret_7d": -2.0
       }
     }
   ]
