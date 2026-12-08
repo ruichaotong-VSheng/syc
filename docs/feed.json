@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-08T12:56:17Z",
+    "generated_at": "2026-12-08T16:55:21Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 3,
-    "recent_7d_count": 39,
+    "recent_24h_count": 7,
+    "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "TRX",
@@ -45,7 +45,7 @@
     "top_narratives": [
       {
         "name": "AI/智能体",
-        "count": 9
+        "count": 8
       },
       {
         "name": "抗量子/底层安全",
@@ -82,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47629.0,
-        "change_24h_pct": 1.6,
+        "price_usd": 46380.3,
+        "change_24h_pct": -2.67,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T12:56:13Z"
+        "updated_at": "2026-12-08T16:55:16Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1450.16,
-        "change_24h_pct": -0.84,
+        "price_usd": 1411.71,
+        "change_24h_pct": -2.84,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T12:56:13Z"
+        "updated_at": "2026-12-08T16:55:16Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.2854e-06,
         "change_24h_pct": 0.42,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T12:56:14Z"
+        "updated_at": "2026-12-08T16:55:18Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2673,
-        "change_24h_pct": 0.6,
+        "price_usd": 0.2667,
+        "change_24h_pct": 0.45,
         "source": "Gate.io",
-        "updated_at": "2026-12-08T12:56:14Z"
+        "updated_at": "2026-12-08T16:55:17Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-08T12:56:17Z",
+      "generated_at": "2026-12-08T16:55:21Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 244,
-      "matured_7d_count": 210,
-      "verdict": "已完成 244 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 25.0%（均值 -2.25%），BTC 7d 胜率 37.5%（均值 -3.39%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 240,
+      "matured_7d_count": 206,
+      "verdict": "已完成 240 条 24h 样本与 206 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 30.8%（均值 -1.98%），BTC 7d 胜率 34.6%（均值 -3.37%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 29,
-          "sample_7d": 24,
-          "trx_win_rate_24h": 24.1,
+          "sample_24h": 31,
+          "sample_7d": 26,
+          "trx_win_rate_24h": 25.8,
           "trx_avg_ret_24h": -0.12,
-          "trx_win_rate_7d": 25.0,
-          "trx_avg_ret_7d": -2.25,
-          "btc_win_rate_24h": 37.9,
-          "btc_avg_ret_24h": -0.38,
-          "btc_win_rate_7d": 37.5,
-          "btc_avg_ret_7d": -3.39
+          "trx_win_rate_7d": 30.8,
+          "trx_avg_ret_7d": -1.98,
+          "btc_win_rate_24h": 41.9,
+          "btc_avg_ret_24h": -0.4,
+          "btc_win_rate_7d": 34.6,
+          "btc_avg_ret_7d": -3.37
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -148,35 +148,179 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 195,
-          "sample_7d": 167,
-          "trx_win_rate_24h": 33.3,
-          "trx_avg_ret_24h": -0.67,
-          "trx_win_rate_7d": 25.7,
-          "trx_avg_ret_7d": -1.82,
-          "btc_win_rate_24h": 40.0,
-          "btc_avg_ret_24h": -1.53,
-          "btc_win_rate_7d": 49.7,
-          "btc_avg_ret_7d": -2.5
+          "sample_24h": 190,
+          "sample_7d": 162,
+          "trx_win_rate_24h": 31.6,
+          "trx_avg_ret_24h": -0.71,
+          "trx_win_rate_7d": 26.5,
+          "trx_avg_ret_7d": -1.78,
+          "btc_win_rate_24h": 38.9,
+          "btc_avg_ret_24h": -1.56,
+          "btc_win_rate_7d": 51.2,
+          "btc_avg_ret_7d": -2.57
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 19,
-          "sample_7d": 18,
-          "trx_win_rate_24h": 21.1,
-          "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 5.6,
-          "trx_avg_ret_7d": -9.3,
-          "btc_win_rate_24h": 57.9,
-          "btc_avg_ret_24h": -0.41,
-          "btc_win_rate_7d": 16.7,
-          "btc_avg_ret_7d": -16.64
+          "sample_24h": 18,
+          "sample_7d": 17,
+          "trx_win_rate_24h": 16.7,
+          "trx_avg_ret_24h": -0.5,
+          "trx_win_rate_7d": 5.9,
+          "trx_avg_ret_7d": -9.69,
+          "btc_win_rate_24h": 55.6,
+          "btc_avg_ret_24h": -0.44,
+          "btc_win_rate_7d": 17.6,
+          "btc_avg_ret_7d": -17.5
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 4882,
+      "fingerprint": "dff454fbfc89ec1cf18067ec",
+      "title": "纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻",
+      "content": "纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uX3UwcHhROEJWcXU3b2ZwZDcyU2h0QUNkdXZzcHBzc1FvRkF1ejMwV3htXzJMdWM4OGRjamN2QjhIWE1LQ3ZSR1JoS0s0U0xscVpSNnE2R3hYWWFWRFNWSDl2cw?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-08T14:10:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-08T16:54:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 46377.1,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2667,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 4887,
+      "fingerprint": "f81deb295187e0b084009976",
+      "title": "梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai",
+      "content": "梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yREFPQzJ6ZlZkMFdsVk81WEwyelA1TlVGM1o2NXhWeXlQcFk5QkhuUDc3aDBKQzFmM1pLd2VIdUMtTGFfNVJDZUFKNUIwYzd2YVJyR1dnWHBCZFo3RXZFbGwzQQ?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-08T13:23:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-08T16:54:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 46376.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2664,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 5166,
+      "fingerprint": "576afb0f15396954ea656c53",
+      "title": "孙宇晨为中国厨师梁杰财捐款15万美元，目前捐款额已超700万美元",
+      "content": "PANews 12月8日消息，孙宇晨为中国厨师梁杰财捐款 15 万美元，目前捐款额已超 700 万美元，达 7,173,582 美元。 此前消息 ，中国公民梁杰财在纽约地铁遇害后，其表弟吴先生于11月30日在GoFundMe平台发起募款。赵长鹏、杜均捐款声援遇袭身亡华裔厨师梁杰财。",
+      "url": "https://www.panewslab.com/zh/articles/01a255d0-81be-71b7-9249-1637392ed578",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-08T13:20:57Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-08T16:54:42Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨为中国厨师梁杰财捐款15万美元，目前捐款额已超700万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 46376.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2664,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 4875,
+      "fingerprint": "8a277850759506d685f6eaac",
+      "title": "榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻",
+      "content": "榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BMDRVOEVqXzYyYllVeHlVUXBDMnJoSjN2NE04c0RhajlWRVZnaml5bVNfaFEyczV3QXZtYWFJUHFMcHI0YldJZ2xEcmVsQUZGd3YxM200T1ktVm1ZSEhBa0s0aw?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-08T13:03:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-08T16:54:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 46376.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2664,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 4812,
       "fingerprint": "7a3afbb6bf0c3961de67f7e9",
@@ -343,10 +487,10 @@
       },
       "backtest": {
         "btc_entry": 47621.1,
-        "btc_ret_24h": -0.02,
+        "btc_ret_24h": -2.61,
         "btc_ret_7d": null,
         "trx_entry": 0.2658,
-        "trx_ret_24h": 0.56,
+        "trx_ret_24h": 0.23,
         "trx_ret_7d": null
       }
     },
@@ -1724,10 +1868,10 @@
       "backtest": {
         "btc_entry": 61028.5,
         "btc_ret_24h": -2.18,
-        "btc_ret_7d": -21.98,
+        "btc_ret_7d": -24.01,
         "trx_entry": 0.2899,
         "trx_ret_24h": 0.86,
-        "trx_ret_7d": -7.8
+        "trx_ret_7d": -8.11
       }
     },
     {
@@ -1762,10 +1906,10 @@
       "backtest": {
         "btc_entry": 61028.5,
         "btc_ret_24h": -2.18,
-        "btc_ret_7d": -21.98,
+        "btc_ret_7d": -24.01,
         "trx_entry": 0.2899,
         "trx_ret_24h": 0.86,
-        "trx_ret_7d": -7.8
+        "trx_ret_7d": -8.11
       }
     },
     {
@@ -3071,6 +3215,44 @@
       }
     },
     {
+      "id": 5109,
+      "fingerprint": "a0da3794a70014a4b04cc6da",
+      "title": "Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Mathematics",
+      "content": "Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Mathematics The Block",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0dfb3hraW9Gb0VvZ1FtdHp1V1kzS3RQdV9hYlFGSkJsYTJ3UmRaTzJiQm84My04Y1VrQmhwakRhbmdUeW0zUElsWlF2eE4xVzlpeEFQWjVKd2NBT3g5cExiSWNWM1JCR1ZwZHMyM2hGQS1iN2xMa3lvRy1DMDJfc28tLWs5OTFQck42TXNGN0VTRlc2Q2Q2MVA2azlLREE0bUhoZDZyanNZNlNmU3Q0YjdRNEpOS1NjUjZOZ1pTMUItVmlmTUthYURYZ1l1cFdSbUI0Yy1fRzAxem5UTG50cw?oc=5",
+      "source_name": "The Block",
+      "source_type": "news",
+      "published_at": "2026-11-16T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-08T16:54:41Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 64,
+        "speech_type": "生态发布",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[生态发布] 围绕 加密市场整体（AI/智能体）：Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Math…",
+        "market_hint": "偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 64450.9,
+        "btc_ret_24h": 0.84,
+        "btc_ret_7d": -4.69,
+        "trx_entry": 0.305,
+        "trx_ret_24h": 0.3,
+        "trx_ret_7d": 0.75
+      }
+    },
+    {
       "id": 212,
       "fingerprint": "cede9f7a3228a912e65652e6",
       "title": "TRON to overtake JD.com? Justin Sun points to 500-person team",
@@ -3499,6 +3681,44 @@
         "trx_entry": 0.3195,
         "trx_ret_24h": 0.31,
         "trx_ret_7d": -2.03
+      }
+    },
+    {
+      "id": 5154,
+      "fingerprint": "b6e030b19298ae3e4c513421",
+      "title": "Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership Disclosure",
+      "content": "Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership Disclosure NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2hhMVdoZ0Z1WTA3U2R5YWJZcVN6SDVQVUh6LVhXSUxKNFJ2WUtaU25HUjJ6SHlNUklrSUs4a0phU1AyWEdGUnozaWxVVTFvLTlFVWdZVy1OQm8yNF9JdXFZTkxXNTRNQkdxcC0xS3NxczFiTEFkX0p0eEdTVVV5cGZWZUpHNjNLYVl0bXNuT0JROHAzczNPMk9vb1NYUi01bHdhNU1fZ3hsN0xuZjJOY1ZrQWRsdE5QSVJaMWtqYWJ4bi0xQjNtY3pibkdtbHZaWEt1WnlOUTRwWWVOdUdVYkp5ZGcwNU9GUXc?oc=5",
+      "source_name": "NewsCord",
+      "source_type": "news",
+      "published_at": "2026-11-04T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-08T16:54:41Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership …",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 78471.9,
+        "btc_ret_24h": 2.44,
+        "btc_ret_7d": -5.72,
+        "trx_entry": 0.3189,
+        "trx_ret_24h": -0.06,
+        "trx_ret_7d": -0.53
       }
     },
     {
@@ -5227,6 +5447,46 @@
       }
     },
     {
+      "id": 5162,
+      "fingerprint": "152a1f50e6dbd3612679c3a0",
+      "title": "Justin Sun says TRON can go quantum-resistant at any time",
+      "content": "Justin Sun says TRON can go quantum-resistant at any time Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XbENweC0zSnkxTktINFpnZFl2U09POUpJOUI0YnFYbm41LUJjc0YzSXJNQmpROEF3dnV1N3VKSnRSeEQwRUxhVFFjQkZkZ29OcEI2WW1RU3hUeUNud3ZpX1hQQmdfS3hCekZfM2FFTzJVWDRBRmxVQkNxdGo?oc=5",
+      "source_name": "Crypto Briefing",
+      "source_type": "news",
+      "published_at": "2026-10-10T07:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-08T16:54:41Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 61,
+        "speech_type": "市场动态",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "抗量子/底层安全"
+        ],
+        "summary": "[市场动态] 围绕 TRX（抗量子/底层安全）：Justin Sun says TRON can go quantum-resistant at any time",
+        "market_hint": "偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-08T16:55:18Z"
+      },
+      "backtest": {
+        "btc_entry": 82874.0,
+        "btc_ret_24h": 0.34,
+        "btc_ret_7d": -1.57,
+        "trx_entry": 0.3314,
+        "trx_ret_24h": -0.21,
+        "trx_ret_7d": 1.69
+      }
+    },
+    {
       "id": 278,
       "fingerprint": "5b755de9b085ba5e27250ebd",
       "title": "Justin Sun says Tron’s post-quantum cryptography has gone live on testnet",
@@ -5746,263 +6006,6 @@
         "trx_entry": 0.3395,
         "trx_ret_24h": -0.65,
         "trx_ret_7d": -2.0
-      }
-    },
-    {
-      "id": 797,
-      "fingerprint": "40c169471936d6f5a36d7c18",
-      "title": "景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计",
-      "content": "景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5TWhMdVA2T3pwc296eVlwWTZMbnFlUzExODhFc1NCcV9DQ3lHTVA2WTZtTG05ME5xTS1POG4yYklyemNvX0hpQTNSWGNwbmM1SUJlQnprdG5kaEJVdlBNY0x3Y3NlVG9BXzFmTF9n?oc=5",
-      "source_name": "联合早报",
-      "source_type": "news",
-      "published_at": "2026-09-19T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T16:33:21Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：景甜“被消失”两周走出封杀疑云 律师曝孙宇晨最大算计",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T16:33:35Z"
-      },
-      "backtest": {
-        "btc_entry": 81309.6,
-        "btc_ret_24h": -1.01,
-        "btc_ret_7d": 3.53,
-        "trx_entry": 0.338,
-        "trx_ret_24h": 1.33,
-        "trx_ret_7d": -0.36
-      }
-    },
-    {
-      "id": 784,
-      "fingerprint": "444ee319ded095aa38b5a6b8",
-      "title": "孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单",
-      "content": "孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyV0xGb3pzZ25HWVRNRndId2lRY0xPTUdreFJnVjgxcjE1Nk9qMnlJQ2F4bUVIeFZScUc1UjFQODVxdFRVVGVHQ3pKRURiQQ?oc=5",
-      "source_name": "36氪",
-      "source_type": "news",
-      "published_at": "2026-09-16T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T16:33:21Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 56,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨花1.9亿才上太空，携程太空船票只卖510万，富豪排队下单",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T16:33:35Z"
-      },
-      "backtest": {
-        "btc_entry": 76248.1,
-        "btc_ret_24h": 0.31,
-        "btc_ret_7d": 12.34,
-        "trx_entry": 0.3354,
-        "trx_ret_24h": -0.24,
-        "trx_ret_7d": 2.27
-      }
-    },
-    {
-      "id": 244,
-      "fingerprint": "20ae9aab97c457f651e516fd",
-      "title": "Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'Bride Fee' After Marriage Plans Collapse: 'The Engagement Could No Longer Proceed'",
-      "content": "Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'Bride Fee' After Marriage Plans Collapse: 'The Engagement Could No Longer Proceed' Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc01kU043NzFoc0ZsQl9aR0phQTZoQmJzTm1tSEhJX284LWRoZ2Y3VGkwLVNoTGU5elNVZ01hb3FFdW5lUjNsaENOUW81aHpEclBxSG5vRzNGdXVRVHlEQ29NMXNyajVoNGc5eEtOcWUwaG5fb0hQN0FVbVFlcnZISklIWVd1cVVrY0REVXp2TkZuaXd6Q2p3RGxlNWJXdE5pbXNZT3ZvTmkxY0VtOVpv?oc=5",
-      "source_name": "Yahoo",
-      "source_type": "news",
-      "published_at": "2026-09-16T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'B…",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 76248.1,
-        "btc_ret_24h": 0.31,
-        "btc_ret_7d": 12.34,
-        "trx_entry": 0.3354,
-        "trx_ret_24h": -0.24,
-        "trx_ret_7d": 2.27
-      }
-    },
-    {
-      "id": 267,
-      "fingerprint": "9b64de7415d1e053bfe44272",
-      "title": "Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'Bride Fee' After",
-      "content": "Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'Bride Fee' After Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOalk5VEZORkY3N1luUW96UjdxaUp0SVF2VHlvZnJYcVZzYlRyRXNGT0ZfV3RIS0tpUXJhVUdUY0lvYU9oRlhqY2R0YVN3Q2FWYTZlQlVhMTZhbDRjcUp2MTlMVUhkT2lWbTdJd2RGb2tVcFMxYmh4aXl0clMtdmtDVl9RWVJ5cGlwd0xDYkx3cURaUTRoRjVkU1Z3dGh4MUFRUVEwYjBLanZuQ3cya3k1dmZOT0YtcEcwWWJ5a25HUnBDQTB5MDNxdXk0YXNqQlVnQm5WaWV2YldlRXRBdHN1LUdWc0pCTjhNMERPWnJvT1NBX2ZiUDBqXzJvT1FOZGxOVDA0bTFhTzhucm9TOFBfVUZyaU9UMEJVbUE5Nm5lalBOLTduM0ZWMDAtaE1ueDFQQTBSWlZ0b3BJU2dOZGRUUHg2dTFjMUh3TUZv?oc=5",
-      "source_name": "Benzinga",
-      "source_type": "news",
-      "published_at": "2026-09-15T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Crypto Billionaire Justin Sun Reportedly Sues Actress Jing Tian to Recover $4.5 Million 'B…",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 76922.0,
-        "btc_ret_24h": -0.88,
-        "btc_ret_7d": 11.79,
-        "trx_entry": 0.3385,
-        "trx_ret_24h": -0.92,
-        "trx_ret_7d": 2.16
-      }
-    },
-    {
-      "id": 141,
-      "fingerprint": "c6674fe59816f31b410914f7",
-      "title": "孙宇晨十年前的话都应验了，认知差到底有多可怕？",
-      "content": "孙宇晨十年前的话都应验了，认知差到底有多可怕？ 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSEcxN3lyN3dtOEZlVEtyTTMtcTNEajJ5YzdwY2VtZ0I4Wld4RFpxXzFKbEtCTGJIaVByRlRsR3FYbUlodmVzMVZBUEIwTjNZ?oc=5",
-      "source_name": "雪球",
-      "source_type": "news",
-      "published_at": "2026-09-13T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨十年前的话都应验了，认知差到底有多可怕？",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 76783.6,
-        "btc_ret_24h": 1.28,
-        "btc_ret_7d": 4.82,
-        "trx_entry": 0.3409,
-        "trx_ret_24h": -0.21,
-        "trx_ret_7d": 0.47
-      }
-    },
-    {
-      "id": 167,
-      "fingerprint": "cf5ef16099b29ae8d2fff8f9",
-      "title": "孙宇晨身家“被扒”，据称资产超328亿美元",
-      "content": "孙宇晨身家“被扒”，据称资产超328亿美元 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1RUVQUkRJRnJKTU1TSDFIQ2M4SDJnbG5RMXNkcERkMEFmTnFGcUc0MnRXSGRGR29ESXlvdjd2UzZiTGhsS0Q3bGNia1ZqenRjUDdBSFRn?oc=5",
-      "source_name": "腾讯新闻",
-      "source_type": "news",
-      "published_at": "2026-09-10T07:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨身家“被扒”，据称资产超328亿美元",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77843.8,
-        "btc_ret_24h": -1.03,
-        "btc_ret_7d": -1.74,
-        "trx_entry": 0.3404,
-        "trx_ret_24h": -1.18,
-        "trx_ret_7d": -1.7
-      }
-    },
-    {
-      "id": 273,
-      "fingerprint": "525b13e2158c328bb638ad3e",
-      "title": "Tron Founder Justin Sun Withdraws Thousands of ETH from Ethereum Staking Platform Lido! Here Are the Details",
-      "content": "Tron Founder Justin Sun Withdraws Thousands of ETH from Ethereum Staking Platform Lido! Here Are the Details Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rNmRjbWNEVV9DWmpKSHZxcVozMDdmdjUtQ3R6UzdXMlczOGlOQ2hBZDhIdGlJemlEQXh2cFg2NmhiOENLdWJ2aHRETVRqbkFpeFVwRkFnWnIwdw?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-09-08T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "生态发布",
-        "assets": [
-          "ETH",
-          "TRX"
-        ],
-        "narratives": [
-          "DeFi/生态质押"
-        ],
-        "summary": "[生态发布] 围绕 ETH、TRX（DeFi/生态质押）：Tron Founder Justin Sun Withdraws Thousands of ETH from Ethereum Staking Platform Lido! He…",
-        "market_hint": "中性观察信号：信息聚焦 DeFi/生态质押（ETH/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78422.9,
-        "btc_ret_24h": 1.16,
-        "btc_ret_7d": -1.91,
-        "trx_entry": 0.3386,
-        "trx_ret_24h": 0.18,
-        "trx_ret_7d": -0.03
       }
     }
   ]
