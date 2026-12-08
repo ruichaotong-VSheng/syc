@@ -1,9 +1,9 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-08 04:46 (UTC+8)
+- **更新时间**：2026-12-08 08:45 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**53 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `2` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `3` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
@@ -24,170 +24,170 @@
 ## 二、高频提及标的与叙事热度
 
 - **高频标的**：`$TRX` (8) · `$BTC` (7) · `$TRUMP` (3) · `$WLFI` (3) · `$BNB` (2) · `$USDT` (1) · `$USD1` (1)
-- **核心赛道**：`AI/智能体` (7) · `稳定币/支付` (5) · `抗量子/底层安全` (5) · `宏观/政经周期` (4) · `监管/法律博弈` (3) · `交易所/资金动向` (3)
+- **核心赛道**：`AI/智能体` (8) · `稳定币/支付` (5) · `抗量子/底层安全` (5) · `宏观/政经周期` (4) · `监管/法律博弈` (3) · `交易所/资金动向` (3)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 246 条 24h 样本与 210 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 26.9%（均值 -2.07%），BTC 7d 胜率 42.3%（均值 -2.57%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。
+> 已完成 244 条 24h 样本与 209 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 26.9%（均值 -2.07%），BTC 7d 胜率 42.3%（均值 -2.58%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
-| 先行看多 / 预判信号 | 29/26 | 24.1% (-0.19%) | 26.9% (-2.07%) | 41.4% (-0.40%) | 42.3% (-2.57%) |
+| 先行看多 / 预判信号 | 29/26 | 24.1% (-0.19%) | 26.9% (-2.07%) | 41.4% (-0.40%) | 42.3% (-2.58%) |
 | 高调造势 / 亢奋极值 | 1/1 | 100.0% (+1.19%) | 0.0% (-1.74%) | 100.0% (+1.79%) | 0.0% (-3.50%) |
-| 中性生态 / 常规动态 | 198/167 | 34.3% (-0.64%) | 27.5% (-1.62%) | 41.4% (-1.49%) | 50.9% (-1.72%) |
-| 争议辟谣 / 风险防御 | 18/16 | 22.2% (-0.39%) | 6.2% (-9.75%) | 61.1% (-0.29%) | 12.5% (-17.50%) |
+| 中性生态 / 常规动态 | 195/165 | 33.8% (-0.65%) | 26.1% (-1.71%) | 41.0% (-1.51%) | 50.9% (-1.98%) |
+| 争议辟谣 / 风险防御 | 19/17 | 21.1% (-0.41%) | 5.9% (-9.37%) | 57.9% (-0.41%) | 17.6% (-16.35%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
-### 1. [波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇](https://www.panewslab.com/zh/articles/01a24fff-1042-7653-b651-34fe9d766d62)
+### 1. [三大AI已接入Apple Health 助分析运动及睡眠纪录 孙宇晨也靠AI管理健康｜AI学库](https://news.google.com/rss/articles/CBMivwNBVV95cUxPT3NpWTkwajJiTDZIandGTjZHQkVzSFpCMHI0QVlyR2dGR0hWakVqamtUODFxak5FRTdBTWszUF94OTFrdUV1SXg1WlJrWkRhNV80bkdpT0ZQQVU5YktDWm8xUEhFNGVONlllbnBJQnRBbDV0LTNSM3ZlM3lIV1YzVkxSdjZwWmVKRVZIMjdhRDlGRTltazh2U29VT3IzeFJyb0FjRy1YeEVaRmFVd1cwNVhRMnhfejQ3QmswTExBT2FBQ09Wa3dpY04zb3RvYzJIMTB6S2xUZW5ub3lqTW9NY0pYbVhLa2pRNXJTLVhGanRkQXlWYklSLVBOMVRiTDJkcXpXXzlzakc0ZmFnb3lxcXhxdE1FbnRETUxpSHo2emtVVFdtZHFKbFRBVW9xcWxtOXZXai1zSU0zZERxZHpSRVhPU1lNejdvSWt3aDJvM0w2bFQ4NEVIcmo2a2k4V0hKbzZpRmhXS0xmWHdYUFhRakxpdkdEUjJkUGJEZjUzcjFZS1VOUENRNXZXa00yeFltV05ZUmZyRFNwOG9xUTUtRS0yNzlub202d3hUUHptNmY5Ql9lbmFCYnZtLTZCQUE?oc=5)
+- **时间**：2026-12-08 06:00 (UTC+8) | **来源**：星島頭條 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
+- **要点**：[市场动态] 围绕 加密市场整体（AI/智能体）：三大AI已接入Apple Health 助分析运动及睡眠纪录 孙宇晨也靠AI管理健康｜AI学库
+- **市场提示**：中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：无明确单一标的
+
+### 2. [波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇](https://www.panewslab.com/zh/articles/01a24fff-1042-7653-b651-34fe9d766d62)
 - **时间**：2026-12-07 18:14 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`bullish` (60/100)
 - **要点**：[市场预判] 围绕 TRX（稳定币/支付 / AI/智能体）：波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇
 - **市场提示**：先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。
 - **关联标的**：`$TRX`
 
-### 2. [知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnd2FpWG9ERXR2YnFLVUd5V1k2WGJVWTJsSjZKdzBMQkZYQ0J1N3M1TDU4TndsWGt4OEJuTW1rZHY5NFNndUJWUVFqWklNdk1oVUxmRTBpMFhTdmZlSXc?oc=5)
+### 3. [知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnd2FpWG9ERXR2YnFLVUd5V1k2WGJVWTJsSjZKdzBMQkZYQ0J1N3M1TDU4TndsWGt4OEJuTW1rZHY5NFNndUJWUVFqWklNdk1oVUxmRTBpMFhTdmZlSXc?oc=5)
 - **时间**：2026-12-07 15:33 (UTC+8) | **来源**：CSDN (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 TRX（稳定币/支付）：知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 3. [这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”](https://news.google.com/rss/articles/CBMixwFBVV95cUxORWpuNkZDMEc5UFFFT1hqTHFCcjVBTC15UnlmYWNmM0JHV3cycGlaQWQyUC1zTWtlai1NdUR1a1BfVlpyODVfS0ppTmxXTkhRbVZBQU1FV1I1UmZXN3FDNkNkUU9OendBVWlJVFJIYU55RDE4NXQ0cmVRWmgxUk14UlNpMTBqbFNfRThXTkNLblYzY056VzZpbEJxSzBuSnZ4WHZ2clc3Y014NXBrejZIZE9Kbmh5UUNhYnhha3Y2Mk1sdnlqWkVF?oc=5)
+### 4. [这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”](https://news.google.com/rss/articles/CBMixwFBVV95cUxORWpuNkZDMEc5UFFFT1hqTHFCcjVBTC15UnlmYWNmM0JHV3cycGlaQWQyUC1zTWtlai1NdUR1a1BfVlpyODVfS0ppTmxXTkhRbVZBQU1FV1I1UmZXN3FDNkNkUU9OendBVWlJVFJIYU55RDE4NXQ0cmVRWmgxUk14UlNpMTBqbFNfRThXTkNLblYzY056VzZpbEJxSzBuSnZ4WHZ2clc3Y014NXBrejZIZE9Kbmh5UUNhYnhha3Y2Mk1sdnlqWkVF?oc=5)
 - **时间**：2026-12-06 16:58 (UTC+8) | **来源**：TradingKey (`news`) | **类型**：宏观观点 | **情绪**：`neutral` (41/100)
 - **要点**：[宏观观点] 围绕 加密市场整体（宏观/政经周期）：这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”
 - **市场提示**：中性观察信号：信息聚焦 宏观/政经周期（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 4. [Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollout](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FMzdnc0MxcXdTWnIyLTlRZ3ZMRUIwSnVXcHQ4eHdwMjVTQjdTU0Qxb2dJaFd5UE15ckVYNk5pX09weVFwMlpxVUNWTGlwclA2alhYU2RNRWxzSkp5dkE2MFpIaVQ2aHVsN09tTUVwemdFcE9DT0E?oc=5)
+### 5. [Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollout](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FMzdnc0MxcXdTWnIyLTlRZ3ZMRUIwSnVXcHQ4eHdwMjVTQjdTU0Qxb2dJaFd5UE15ckVYNk5pX09weVFwMlpxVUNWTGlwclA2alhYU2RNRWxzSkp5dkE2MFpIaVQ2aHVsN09tTUVwemdFcE9DT0E?oc=5)
 - **时间**：2026-12-06 00:25 (UTC+8) | **来源**：BigGo Finance (`news`) | **类型**：市场预判 | **情绪**：`bullish` (68/100)
 - **要点**：[市场预判] 围绕 TRX（抗量子/底层安全）：Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollout
 - **市场提示**：先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。
 - **关联标的**：`$TRX`
 
-### 5. [Crypto: Justin Sun Reveals TRON's Final Schedule for Quantum Security](https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3dmNFl0V1JUVGZFWVg2ZXcxNmhyMXNCQk9WN2Q0emNmVlNsd0NFZVFwWE1SNWNvek51c1NJdXQwZS1IRG1aempPYTI2SWt6UlBuYmpUOFljaHJxZFVMV2NsXy1TTVh0cFBNdkpIQk10bDFWMTRZVXpwZFRCbTF3eGhYcHBTVGIxMEtwcG41UnJNTUlNQjRHMnF0STA3SGhG?oc=5)
+### 6. [Crypto: Justin Sun Reveals TRON's Final Schedule for Quantum Security](https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3dmNFl0V1JUVGZFWVg2ZXcxNmhyMXNCQk9WN2Q0emNmVlNsd0NFZVFwWE1SNWNvek51c1NJdXQwZS1IRG1aempPYTI2SWt6UlBuYmpUOFljaHJxZFVMV2NsXy1TTVh0cFBNdkpIQk10bDFWMTRZVXpwZFRCbTF3eGhYcHBTVGIxMEtwcG41UnJNTUlNQjRHMnF0STA3SGhG?oc=5)
 - **时间**：2026-12-05 22:05 (UTC+8) | **来源**：Cointribune (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 TRX（抗量子/底层安全）：Crypto: Justin Sun Reveals TRON's Final Schedule for Quantum Security
 - **市场提示**：中性观察信号：信息聚焦 抗量子/底层安全（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 6. [孙宇晨：早期 USDT 提现后，钱包方告诉我钱全没了 2026 年 11 月 24 日，波场 TRON 创始人孙宇晨在 Aave Labs 采访中表示，早期使用 USDT 时，他曾因钱包不支持比特币链上的染色币技术，导致提现资产无法找回，损失了二三十万美元。这次经历让他意识到，当时](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJQ2trYmlEb2NlaGtJZzhNQ2FWMzRXbnZkeVh0ZGhRT0hXMGlXYXhtYTk5SG82WDU5dEVXNkdweE5lamhheHZhTzFCSmhhRTFacXc4YkxkU3pIa0lOanZkZHFQZFZ4ODNo?oc=5)
+### 7. [孙宇晨：早期 USDT 提现后，钱包方告诉我钱全没了 2026 年 11 月 24 日，波场 TRON 创始人孙宇晨在 Aave Labs 采访中表示，早期使用 USDT 时，他曾因钱包不支持比特币链上的染色币技术，导致提现资产无法找回，损失了二三十万美元。这次经历让他意识到，当时](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJQ2trYmlEb2NlaGtJZzhNQ2FWMzRXbnZkeVh0ZGhRT0hXMGlXYXhtYTk5SG82WDU5dEVXNkdweE5lamhheHZhTzFCSmhhRTFacXc4YkxkU3pIa0lOanZkZHFQZFZ4ODNo?oc=5)
 - **时间**：2026-12-05 17:55 (UTC+8) | **来源**：Binance (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 BTC、TRX、USDT、BNB（稳定币/支付 / DeFi/生态质押）：孙宇晨：早期 USDT 提现后，钱包方告诉我钱全没了 2026 年 11 月 24 日，波场 TRON 创始人孙宇晨在 Aave Labs 采访中表示，早期使用 USDT 时，他曾…
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（BTC/TRX/USDT），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC` `$TRX` `$USDT` `$BNB`
 
-### 7. [谷爱凌回应与孙宇晨约会传闻直接否认](https://news.google.com/rss/articles/CBMic0FVX3lxTE9idGhLcU11NlZ4bEl3THFjNW16MUlTZ2VTZEVobnFvdVM3MkZyWEs4VEFyM3NLVGFUdlZubUU2LW50SF9PMGR0bk52bkptUmpUT3luWDJhSzBPOTdwRnFWb2E2N2cwZmFaYVQtaktKVklabUE?oc=5)
+### 8. [谷爱凌回应与孙宇晨约会传闻直接否认](https://news.google.com/rss/articles/CBMic0FVX3lxTE9idGhLcU11NlZ4bEl3THFjNW16MUlTZ2VTZEVobnFvdVM3MkZyWEs4VEFyM3NLVGFUdlZubUU2LW50SF9PMGR0bk52bkptUmpUT3luWDJhSzBPOTdwRnFWb2E2N2cwZmFaYVQtaktKVklabUE?oc=5)
 - **时间**：2026-12-05 13:41 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 谷爱凌回应与孙宇晨约会传闻直接否认
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 8. [比特币要是再跌，曾颖估计也能看开了。如今她已经直接喊孙宇晨全名，属实意外。 ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RmNlWWo1bm1wLVFfU2p3WEZCOUlWcTBKZWNLTFJuajRkTHNBUHNhZExKb19zY1lDTjMzRmxWWE52aDIxcWxDczlqVmQ0M21UazlSdDUyQ3Qxa2ZvczVPZ1ZXSQ?oc=5)
+### 9. [比特币要是再跌，曾颖估计也能看开了。如今她已经直接喊孙宇晨全名，属实意外。 ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RmNlWWo1bm1wLVFfU2p3WEZCOUlWcTBKZWNLTFJuajRkTHNBUHNhZExKb19zY1lDTjMzRmxWWE52aDIxcWxDczlqVmQ0M21UazlSdDUyQ3Qxa2ZvczVPZ1ZXSQ?oc=5)
 - **时间**：2026-12-05 12:48 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 比特币要是再跌，曾颖估计也能看开了。如今她已经直接喊孙宇晨全名，属实意外。 ​
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：`$BTC`
 
-### 9. [Tron price dips after Justin Sun announces new quantum-resistant initiatives](https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0N6NlNNYjI3aWRFUW1NOENqeEs2blVZZjJ4RXlQTDUwWm0tazNuN2FTNnduWkNDRzcxRFVLVlZydjg4Ni1TN0VLSTZiUWpQNEVsNHpHQkJ6bUJ6QXJhYTlBT0I4eHB1Z0NiUnBQSS1xZHZMcTBIVjhNT0RWYVl2bnVNSUtzOUpDOGxfanRFUFljZGduVzItdXgtOWxSczg?oc=5)
+### 10. [Tron price dips after Justin Sun announces new quantum-resistant initiatives](https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0N6NlNNYjI3aWRFUW1NOENqeEs2blVZZjJ4RXlQTDUwWm0tazNuN2FTNnduWkNDRzcxRFVLVlZydjg4Ni1TN0VLSTZiUWpQNEVsNHpHQkJ6bUJ6QXJhYTlBT0I4eHB1Z0NiUnBQSS1xZHZMcTBIVjhNT0RWYVl2bnVNSUtzOUpDOGxfanRFUFljZGduVzItdXgtOWxSczg?oc=5)
 - **时间**：2026-12-05 11:31 (UTC+8) | **来源**：Traders Union (`news`) | **类型**：市场动态 | **情绪**：`bullish` (61/100)
 - **要点**：[市场动态] 围绕 TRX（抗量子/底层安全）：Tron price dips after Justin Sun announces new quantum-resistant initiatives
 - **市场提示**：偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。
 - **关联标的**：`$TRX`
 
-### 10. [Justin Sun: TRON to deliver post-quantum solution for community in Q1 next year](https://news.google.com/rss/articles/CBMiigFBVV95cUxONW0yZm9UelMtenFZbElRQXNtVFZoRkYtRVh6ZGdEd2lsbjNpTmxaaDB5Umc5R241NVJOSEVrWDEyMnZBNWpMOXpPZ2llQWtMZ0taTmdGRXh1Y1gxY2VLU0FQaFN1VnJFLVJpTC1LSXZIUXhmUlc3cGdTaXJlc3Y4dEk1QVJXWEhCVGc?oc=5)
+### 11. [Justin Sun: TRON to deliver post-quantum solution for community in Q1 next year](https://news.google.com/rss/articles/CBMiigFBVV95cUxONW0yZm9UelMtenFZbElRQXNtVFZoRkYtRVh6ZGdEd2lsbjNpTmxaaDB5Umc5R241NVJOSEVrWDEyMnZBNWpMOXpPZ2llQWtMZ0taTmdGRXh1Y1gxY2VLU0FQaFN1VnJFLVJpTC1LSXZIUXhmUlc3cGdTaXJlc3Y4dEk1QVJXWEhCVGc?oc=5)
 - **时间**：2026-12-05 11:31 (UTC+8) | **来源**：Traders Union (`news`) | **类型**：生态发布 | **情绪**：`bullish` (68/100)
 - **要点**：[生态发布] 围绕 TRX（抗量子/底层安全）：Justin Sun: TRON to deliver post-quantum solution for community in Q1 next year
 - **市场提示**：偏多催化信号：聚焦 抗量子/底层安全，留意 TRX 及波场/HTX 关联生态的联动弹性。
 - **关联标的**：`$TRX`
 
-### 11. [Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVkMWtZcU92blRYMVN4TEVneUxWVlFIa3REWEpveWxTVkExLXJpRzEtbW40bmVmUVE1aUVjVzZCVUUxT1dVdVZtaktidURzQ3RwQkJxblg3N2VwWkRrS3FxVXFROG9HdjNNNkRMVHc2THRKUVF2NFNQMEM5dVp0dEFsaWJKVmNpZWpiUDdDT3FJT0FqLXFubDZLeTU2eG1BM0pNNw?oc=5)
+### 12. [Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVkMWtZcU92blRYMVN4TEVneUxWVlFIa3REWEpveWxTVkExLXJpRzEtbW40bmVmUVE1aUVjVzZCVUUxT1dVdVZtaktidURzQ3RwQkJxblg3N2VwWkRrS3FxVXFROG9HdjNNNkRMVHc2THRKUVF2NFNQMEM5dVp0dEFsaWJKVmNpZWpiUDdDT3FJT0FqLXFubDZLeTU2eG1BM0pNNw?oc=5)
 - **时间**：2026-12-04 17:29 (UTC+8) | **来源**：FinanceFeeds (`news`) | **类型**：市场动态 | **情绪**：`neutral` (59/100)
 - **要点**：[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late
 - **市场提示**：中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 12. [孙宇晨称AI低垂果实已摘完，硬仗刚开始](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1MDh5MDZWRUFkbnA2Ml9na3JRb0NHVmJmbFczOUFVVGxGaW9aZFhZWHBDNXVnanRjeF8wZTNoRFk1TXUtcHFMZnF4MDZ5TGdSY0Z5MW5Ub3hZYXV5ZGpYV0ZTOWFPM01vS0thSVY1cjlOQ3c?oc=5)
+### 13. [孙宇晨称AI低垂果实已摘完，硬仗刚开始](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1MDh5MDZWRUFkbnA2Ml9na3JRb0NHVmJmbFczOUFVVGxGaW9aZFhZWHBDNXVnanRjeF8wZTNoRFk1TXUtcHFMZnF4MDZ5TGdSY0Z5MW5Ub3hZYXV5ZGpYV0ZTOWFPM01vS0thSVY1cjlOQ3c?oc=5)
 - **时间**：2026-12-04 08:44 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (58/100)
 - **要点**：[市场动态] 围绕 加密市场整体（AI/智能体）：孙宇晨称AI低垂果实已摘完，硬仗刚开始
 - **市场提示**：中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 13. [Justin Sun says he would still buy FTX, years after his first attempt](https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRnItQ1Y3UHhPSXV3UUpQOE43NFB0OVBsbmF1alc2TmFVS0F3N2llZDJGeHo2cDNFdG5Ub3ZTbXc3cUxXV3VFWXN4UE5ncnJWMmtSVFR1UTJySXpUQlRlcFJibWwwb1lzUTcyS3Jn?oc=5)
+### 14. [Justin Sun says he would still buy FTX, years after his first attempt](https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRnItQ1Y3UHhPSXV3UUpQOE43NFB0OVBsbmF1alc2TmFVS0F3N2llZDJGeHo2cDNFdG5Ub3ZTbXc3cUxXV3VFWXN4UE5ncnJWMmtSVFR1UTJySXpUQlRlcFJibWwwb1lzUTcyS3Jn?oc=5)
 - **时间**：2026-12-04 08:06 (UTC+8) | **来源**：Crypto Briefing (`news`) | **类型**：市场动态 | **情绪**：`neutral` (59/100)
 - **要点**：[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun says he would still buy FTX, years after his first attempt
 - **市场提示**：中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 14. [TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSzBvdEZRNVYtRC1PTmVfTzNTaGgycXo4bWtyMjdXNm9tUlVtdERVM2tLTGM2VU1fLTI1dFlrS3BoQ3dnbDdGNW5Vcm5UaVdyZWJSX0NTTjVVYW9vcW5ZZHpyaGFiVnFBTF9rZmtJdjJEeV9BRVUya1RqLWkxbm9vbm0wMk8xeE9ndEdpcS1HbHpneU9VMGZnU05fcmRGMlgtMEVHcE1KTDlCbXh4YnRNS2w3cVBYdEEzQ2NQcklzUzUyd291RlVZRmI4dTlUUGx1enNFbXluS2xGaVhXRm5zeWc5bEJhY1V2V18wQnUtTURUTDVXb2UyVks1VQ?oc=5)
+### 15. [TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSzBvdEZRNVYtRC1PTmVfTzNTaGgycXo4bWtyMjdXNm9tUlVtdERVM2tLTGM2VU1fLTI1dFlrS3BoQ3dnbDdGNW5Vcm5UaVdyZWJSX0NTTjVVYW9vcW5ZZHpyaGFiVnFBTF9rZmtJdjJEeV9BRVUya1RqLWkxbm9vbm0wMk8xeE9ndEdpcS1HbHpneU9VMGZnU05fcmRGMlgtMEVHcE1KTDlCbXh4YnRNS2w3cVBYdEEzQ2NQcklzUzUyd291RlVZRmI4dTlUUGx1enNFbXluS2xGaVhXRm5zeWc5bEJhY1V2V18wQnUtTURUTDVXb2UyVks1VQ?oc=5)
 - **时间**：2026-12-04 07:05 (UTC+8) | **来源**：StreetInsider (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 TRX（稳定币/支付）：TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins an…
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 15. [Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRM2NOamgyRFI2ZFJzSGlqcy11bnVQb3hIZVlyVXBLZW01WXNPVzhaTlZ4ZXZPM2xGZHJVVy1fX0psbWFGR2hmUzM2RC1xNXlDcmdRdw?oc=5)
+### 16. [Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRM2NOamgyRFI2ZFJzSGlqcy11bnVQb3hIZVlyVXBLZW01WXNPVzhaTlZ4ZXZPM2xGZHJVVy1fX0psbWFGR2hmUzM2RC1xNXlDcmdRdw?oc=5)
 - **时间**：2026-12-03 22:29 (UTC+8) | **来源**：bloomingbit (`news`) | **类型**：生态发布 | **情绪**：`neutral` (53/100)
 - **要点**：[生态发布] 围绕 BTC（AI/智能体）：Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge
 - **市场提示**：中性观察信号：信息聚焦 AI/智能体（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 16. [Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin](https://news.google.com/rss/articles/CBMijgFBVV95cUxOblQwcjRJV3NONy04OW4tVXNkSFl5VVU0RTQxQWZoVEVFNjhFLTFYRWgzYlRwNC1lMkpESHZEaGxaVkQwRWNncF9HcXNjUU8wSFlISjE3SjMyaDlZNWtfS0dLUkVUZHFNN0l1OW8tdGNzdDNhR3doa3VlMHFXVVdrZnBEdmZNQjlObzQtYjFn?oc=5)
+### 17. [Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin](https://news.google.com/rss/articles/CBMijgFBVV95cUxOblQwcjRJV3NONy04OW4tVXNkSFl5VVU0RTQxQWZoVEVFNjhFLTFYRWgzYlRwNC1lMkpESHZEaGxaVkQwRWNncF9HcXNjUU8wSFlISjE3SjMyaDlZNWtfS0dLUkVUZHFNN0l1OW8tdGNzdDNhR3doa3VlMHFXVVdrZnBEdmZNQjlObzQtYjFn?oc=5)
 - **时间**：2026-12-03 18:42 (UTC+8) | **来源**：Yahoo Finance (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 BTC（综合行业动态）：Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 17. [Justin Sun vs. Trump: The story of a failed alliance](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbmw2dVM1RUV0SDI1Y3lOZllxVV9memJ3cV9IZGN4cFk0MEszOHA5SXZHak9HVFI1TFFRMVMteHR4eGRIb1NvVjFCM2NQX3FhUFlPMDFRdE1nY050aVFWYUpQdm9zZjVoVTdsVlBGN1J3NkRvbW1QZnhPTjVHUzUtQjN4bw?oc=5)
+### 18. [Justin Sun vs. Trump: The story of a failed alliance](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbmw2dVM1RUV0SDI1Y3lOZllxVV9memJ3cV9IZGN4cFk0MEszOHA5SXZHak9HVFI1TFFRMVMteHR4eGRIb1NvVjFCM2NQX3FhUFlPMDFRdE1nY050aVFWYUpQdm9zZjVoVTdsVlBGN1J3NkRvbW1QZnhPTjVHUzUtQjN4bw?oc=5)
 - **时间**：2026-12-03 16:12 (UTC+8) | **来源**：Traders Union (`news`) | **类型**：宏观观点 | **情绪**：`neutral` (52/100)
 - **要点**：[宏观观点] 围绕 TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun vs. Trump: The story of a failed alliance
 - **市场提示**：中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRUMP`
 
-### 18. [孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局](https://news.google.com/rss/articles/CBMicEFVX3lxTE5udlVfQm5jRHhuMzk0TWFES2VrWUwtcExLTGZZZWpfQnctY0ZwcUlMLVNkWVkzUzZrbWxlUjc1SW9Rb1BnamItQ09kN1RXeS13S2haSUdXTjFDdEtDZkxJenZrYnRKc1BTZFNUczNLSmM?oc=5)
+### 19. [孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局](https://news.google.com/rss/articles/CBMicEFVX3lxTE5udlVfQm5jRHhuMzk0TWFES2VrWUwtcExLTGZZZWpfQnctY0ZwcUlMLVNkWVkzUzZrbWxlUjc1SW9Rb1BnamItQ09kN1RXeS13S2haSUdXTjFDdEtDZkxJenZrYnRKc1BTZFNUczNLSmM?oc=5)
 - **时间**：2026-12-03 15:13 (UTC+8) | **来源**：新浪财经_金融信息服务商 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨对谈拆解孙学，零成本博弈论顺应浪潮破局
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 19. [Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnpfUVhwM1hDVFV1Y1U1djVGSTZQaVNTQzlnbmdfWDhfbjNxR2xINUJ1YWhBNlJHQnVHblBlRzFJV3ZCQTM2b3h6ZnpSS2ItWkJoTFZUTXYtcUFOQms5MTlsZXVyckMyc1hGUVhSRnZpZ3VvUHlYaFNLOG5VVjgwYWNJUW5mcmFublM3a05peHV2OUtIV1M1QmQwdDFoRVF6VDZQX1BR?oc=5)
+### 20. [Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnpfUVhwM1hDVFV1Y1U1djVGSTZQaVNTQzlnbmdfWDhfbjNxR2xINUJ1YWhBNlJHQnVHblBlRzFJV3ZCQTM2b3h6ZnpSS2ItWkJoTFZUTXYtcUFOQms5MTlsZXVyckMyc1hGUVhSRnZpZ3VvUHlYaFNLOG5VVjgwYWNJUW5mcmFublM3a05peHV2OUtIV1M1QmQwdDFoRVF6VDZQX1BR?oc=5)
 - **时间**：2026-12-03 12:02 (UTC+8) | **来源**：访谈/视频 · KuCoin (`youtube`) | **类型**：人物访谈 | **情绪**：`neutral` (52/100)
 - **要点**：[人物访谈] 围绕 加密市场整体（AI/智能体）：Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase
 - **市场提示**：中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 20. [孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。](https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdV81dnItLXo1V3NYa3AzMW5nbXpScGZLVWlBMm5wREpEZFV2U29HdkN0bjJ2dFB0aXJrNHFIYWpkWHBfaGs4cklCa202UUpBRks2d3ZIMTI2bjVfWjdCWmc2d3kwRWh3cndMOGg2alpILWdLLXJsS0Nucmpmdw?oc=5)
+### 21. [孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。](https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdV81dnItLXo1V3NYa3AzMW5nbXpScGZLVWlBMm5wREpEZFV2U29HdkN0bjJ2dFB0aXJrNHFIYWpkWHBfaGs4cklCa202UUpBRks2d3ZIMTI2bjVfWjdCWmc2d3kwRWh3cndMOGg2alpILWdLLXJsS0Nucmpmdw?oc=5)
 - **时间**：2026-12-03 07:41 (UTC+8) | **来源**：手机新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 21. [Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker](https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTWFZeGVnTFhZekZ3bTBLTlp5MFdpRXRTNFhDanJPdzIwYnZoeV9zVlJNWVNwRFIxWlRoRjloRFZORzFFamI2am51TGtKYmI4RFdMY1k2VE9PR0xQWVZxdWRaTkFmY0ZKVWUzS1Y3eVg?oc=5)
+### 22. [Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker](https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTWFZeGVnTFhZekZ3bTBLTlp5MFdpRXRTNFhDanJPdzIwYnZoeV9zVlJNWVNwRFIxWlRoRjloRFZORzFFamI2am51TGtKYmI4RFdMY1k2VE9PR0xQWVZxdWRaTkFmY0ZKVWUzS1Y3eVg?oc=5)
 - **时间**：2026-12-03 05:10 (UTC+8) | **来源**：BeInCrypto (`news`) | **类型**：宏观观点 | **情绪**：`bearish` (39/100)
 - **要点**：[宏观观点] 围绕 WLFI、TRUMP、BNB（Meme/情绪热点 / 监管/法律博弈）：Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker
 - **市场提示**：偏空/风险暴露信号：与 WLFI/TRUMP/BNB 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。
 - **关联标的**：`$WLFI` `$TRUMP` `$BNB`
 
-### 22. [孙宇晨：AI交易的顶峰时期已经过去，行业潜能正进入一个平台期](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CY3dwR01MSXFuTFlkSG5SVWlSTHVTX3h6ZUVsYUlxMHdIdzJWX3hVLUdoWkVMTEJHTlA1bmlsdEszT0xwc2xMYWNvLUZHUVVXUDdiTXpEWmxfMWFWTWVRazJ1Nmk1Zw?oc=5)
+### 23. [孙宇晨：AI交易的顶峰时期已经过去，行业潜能正进入一个平台期](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CY3dwR01MSXFuTFlkSG5SVWlSTHVTX3h6ZUVsYUlxMHdIdzJWX3hVLUdoWkVMTEJHTlA1bmlsdEszT0xwc2xMYWNvLUZHUVVXUDdiTXpEWmxfMWFWTWVRazJ1Nmk1Zw?oc=5)
 - **时间**：2026-12-02 22:24 (UTC+8) | **来源**：TradingView (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（AI/智能体）：孙宇晨：AI交易的顶峰时期已经过去，行业潜能正进入一个平台期
 - **市场提示**：中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 23. [Warren Buffett Never Believed in Bitcoin, But Justin Sun's Crypto Gift Is Now Worth Over $620K](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV09UYkk1dVhwVnktc2RNdmhEa1BDSENEd2lCUFBqT0tGWmhBaEdHQldGVzFobnNTTkNTRFVzYkxJVVUwbEVkbWw5S2NYcjNKOXdIUFJYVUkwbW5aazFCcG9zaHFFYmxmSHF4c0ZKZUNMYVNvX0I3SVJJMlpKQ3gzSUJ6Y3djbThyNTRTSm9ZR0dXU1I4UUE3SmstRVdvWmo4OFB2RnczQ1hkQldTNjRHbXpPY1BSY3lG?oc=5)
+### 24. [Warren Buffett Never Believed in Bitcoin, But Justin Sun's Crypto Gift Is Now Worth Over $620K](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV09UYkk1dVhwVnktc2RNdmhEa1BDSENEd2lCUFBqT0tGWmhBaEdHQldGVzFobnNTTkNTRFVzYkxJVVUwbEVkbWw5S2NYcjNKOXdIUFJYVUkwbW5aazFCcG9zaHFFYmxmSHF4c0ZKZUNMYVNvX0I3SVJJMlpKQ3gzSUJ6Y3djbThyNTRTSm9ZR0dXU1I4UUE3SmstRVdvWmo4OFB2RnczQ1hkQldTNjRHbXpPY1BSY3lG?oc=5)
 - **时间**：2026-12-02 21:40 (UTC+8) | **来源**：CryptoPotato (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 BTC（综合行业动态）：Warren Buffett Never Believed in Bitcoin, But Justin Sun's Crypto Gift Is Now Worth Over $…
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 24. [Justin Sun: JST progress reviewed as year ends](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnIyLUpGWnNwcC0wem9oMVVacl9hTVlIbWZjOUVhXzZRMjE3S2w0T1ptRWtyM0RQNkt1WEdqSXJRUWUtUTJHRGp3NVN4UjQ4RjZ2eTBiejY0dkU2bXdKUGppUTVpdExBZkFPWFBZTWgzWkhRc0kzRHlmcnVSSzlqcXpDVTdLOWwzY3N4djR6RQ?oc=5)
+### 25. [Justin Sun: JST progress reviewed as year ends](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnIyLUpGWnNwcC0wem9oMVVacl9hTVlIbWZjOUVhXzZRMjE3S2w0T1ptRWtyM0RQNkt1WEdqSXJRUWUtUTJHRGp3NVN4UjQ4RjZ2eTBiejY0dkU2bXdKUGppUTVpdExBZkFPWFBZTWgzWkhRc0kzRHlmcnVSSzlqcXpDVTdLOWwzY3N4djR6RQ?oc=5)
 - **时间**：2026-12-02 20:30 (UTC+8) | **来源**：Traders Union (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun: JST progress reviewed as year ends
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
-
-### 25. [Warren Buffett’s Exclusive Bitcoin: The Unique Gift from Justin Sun](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWll4MUNJM3VmSTNrQThFZndRcjkzMExrVUk1VTVCN195aERPZGdZSVVLSTJ4RUhHMjJadzZXMWtvOGd4V29KQ2UxWXlEN09MN3ZV?oc=5)
-- **时间**：2026-12-02 17:33 (UTC+8) | **来源**：eu.36kr.com (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
-- **要点**：[市场动态] 围绕 BTC（综合行业动态）：Warren Buffett’s Exclusive Bitcoin: The Unique Gift from Justin Sun
-- **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
-- **关联标的**：`$BTC`
 
 ---
 *免责声明：本简报由 SunPulse 自动化采集并生成，仅用于信息聚合与市场情绪研究，不构成任何投资建议 (DYOR)。*
