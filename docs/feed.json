@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-09T09:43:50Z",
+    "generated_at": "2026-12-09T13:12:01Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 19,
+    "recent_24h_count": 20,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "TRX",
-        "count": 10
+        "count": 9
       },
       {
         "name": "BTC",
-        "count": 5
+        "count": 4
       },
       {
         "name": "BNB",
@@ -40,16 +40,16 @@
         "count": 9
       },
       {
-        "name": "AI/智能体",
+        "name": "花边/舆论噪音",
         "count": 8
       },
       {
-        "name": "稳定币/支付",
+        "name": "AI/智能体",
         "count": 7
       },
       {
-        "name": "花边/舆论噪音",
-        "count": 7
+        "name": "稳定币/支付",
+        "count": 6
       },
       {
         "name": "DeFi/生态质押",
@@ -60,7 +60,7 @@
         "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、BNB 及「抗量子/底层安全、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、BNB 及「抗量子/底层安全、花边/舆论噪音」主线。",
     "bullish_signals": [
       "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-05] Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollo → 先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
@@ -74,40 +74,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48198.9,
-        "change_24h_pct": 0.76,
+        "price_usd": 49547.8,
+        "change_24h_pct": 4.32,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T09:43:44Z"
+        "updated_at": "2026-12-09T13:11:56Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1436.86,
-        "change_24h_pct": -1.05,
+        "price_usd": 1472.34,
+        "change_24h_pct": 1.64,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T09:43:45Z"
+        "updated_at": "2026-12-09T13:11:56Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2901e-06,
-        "change_24h_pct": 0.35,
+        "price_usd": 1.2951e-06,
+        "change_24h_pct": 0.39,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T09:43:46Z"
+        "updated_at": "2026-12-09T13:11:57Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2697,
-        "change_24h_pct": 0.63,
+        "price_usd": 0.2701,
+        "change_24h_pct": 1.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T09:43:45Z"
+        "updated_at": "2026-12-09T13:11:57Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-09T09:43:50Z",
+      "generated_at": "2026-12-09T13:12:01Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 235,
-      "matured_7d_count": 207,
-      "verdict": "已完成 235 条 24h 样本与 207 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.71%），BTC 7d 胜率 29.2%（均值 -3.84%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 234,
+      "matured_7d_count": 206,
+      "verdict": "已完成 234 条 24h 样本与 206 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.71%），BTC 7d 胜率 29.2%（均值 -3.84%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -140,16 +140,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 186,
-          "sample_7d": 165,
-          "trx_win_rate_24h": 34.4,
-          "trx_avg_ret_24h": -0.74,
-          "trx_win_rate_7d": 29.1,
-          "trx_avg_ret_7d": -2.06,
-          "btc_win_rate_24h": 40.3,
-          "btc_avg_ret_24h": -1.49,
-          "btc_win_rate_7d": 42.4,
-          "btc_avg_ret_7d": -4.53
+          "sample_24h": 185,
+          "sample_7d": 164,
+          "trx_win_rate_24h": 35.1,
+          "trx_avg_ret_24h": -0.73,
+          "trx_win_rate_7d": 29.3,
+          "trx_avg_ret_7d": -2.08,
+          "btc_win_rate_24h": 41.1,
+          "btc_avg_ret_24h": -1.44,
+          "btc_win_rate_7d": 41.5,
+          "btc_avg_ret_7d": -4.66
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -161,7 +161,7 @@
           "trx_win_rate_7d": 17.6,
           "trx_avg_ret_7d": -9.18,
           "btc_win_rate_24h": 47.4,
-          "btc_avg_ret_24h": -0.59,
+          "btc_avg_ret_24h": -0.55,
           "btc_win_rate_7d": 29.4,
           "btc_avg_ret_7d": -17.21
         }
@@ -200,10 +200,10 @@
         "analyzed_at": "2026-12-09T09:43:46Z"
       },
       "backtest": {
-        "btc_entry": 48189.0,
+        "btc_entry": 48568.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2698,
+        "trx_entry": 0.2699,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -238,10 +238,48 @@
         "analyzed_at": "2026-12-09T09:43:46Z"
       },
       "backtest": {
-        "btc_entry": 48189.0,
+        "btc_entry": 48568.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2698,
+        "trx_entry": 0.2699,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 6668,
+      "fingerprint": "88f534a8697734aa0d03e1e9",
+      "title": "孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同",
+      "content": "孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同 Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTOWRDdS1la2EyeDhBWV9IMVJHaGJPZTRQS1Q2WllaZGlPaWFkRFpBdE1meVhnYnloRTRn?oc=5",
+      "source_name": "Howl.Link",
+      "source_type": "news",
+      "published_at": "2026-12-09T05:31:48Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T13:11:43Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-09T13:11:57Z"
+      },
+      "backtest": {
+        "btc_entry": 48266.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2694,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -666,6 +704,42 @@
       }
     },
     {
+      "id": 6651,
+      "fingerprint": "2beec1691674f6a79e995dc3",
+      "title": "孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首",
+      "content": "孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首 ForesightNews",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50SmNoOUw4WDR5Y1A3d1VzWUpXM1I4am85Z1hvX0hVM2M1MzBIRktJTnhYZnZzNUVycTRRLVNIajg0dDZSTUVGZDFWcERkcTdVa3ZPWXFCdw?oc=5",
+      "source_name": "ForesightNews",
+      "source_type": "news",
+      "published_at": "2026-12-08T17:34:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T13:11:43Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-09T13:11:57Z"
+      },
+      "backtest": {
+        "btc_entry": 47686.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2686,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 5590,
       "fingerprint": "9bc017b91cb251f25b2b705d",
       "title": "从孙宇晨到路人，10 万人让5100 万善款有了温度|孙宇晨|梁杰财_新浪新闻",
@@ -874,10 +948,10 @@
       },
       "backtest": {
         "btc_entry": 46376.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.83,
         "btc_ret_7d": null,
         "trx_entry": 0.2664,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.39,
         "trx_ret_7d": null
       }
     },
@@ -925,10 +999,10 @@
       },
       "backtest": {
         "btc_entry": 47873.7,
-        "btc_ret_24h": 0.66,
+        "btc_ret_24h": 1.45,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": 0.56,
+        "trx_ret_24h": 0.6,
         "trx_ret_7d": null
       }
     },
@@ -2067,10 +2141,10 @@
       "backtest": {
         "btc_entry": 59698.6,
         "btc_ret_24h": -8.42,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -17.01,
         "trx_entry": 0.2924,
         "trx_ret_24h": -2.7,
-        "trx_ret_7d": null
+        "trx_ret_7d": -7.63
       }
     },
     {
@@ -2105,10 +2179,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2141,10 +2215,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2177,10 +2251,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2213,10 +2287,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2249,10 +2323,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2285,10 +2359,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -2323,10 +2397,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.72,
+        "btc_ret_7d": -19.09,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.26
+        "trx_ret_7d": -8.23
       }
     },
     {
@@ -5910,86 +5984,6 @@
         "trx_entry": 0.3325,
         "trx_ret_24h": -0.45,
         "trx_ret_7d": -1.26
-      }
-    },
-    {
-      "id": 248,
-      "fingerprint": "9bad3a79e54d7d64ba30d3e0",
-      "title": "TRON’s Justin Sun Turns Bearish on Bitcoin Over AI and Quantum Risks",
-      "content": "TRON’s Justin Sun Turns Bearish on Bitcoin Over AI and Quantum Risks Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXViYjNkV24wdTZpbDRwUXpXdElpY0tGV2VJaW4xaFVWYUNwd2thc0dtQW1DOVRFTVpjNF9WcWVwNXdrVnM1Unk4N01pMVJVRWlaUTU5M1ZWdU9IZ2dXT192cG9HMGRIb2kwcXBXVmFNTUpraHBNRzVKNmhLNFUxQlZ3WmlBcTVsTHBoaUpVakEtTHEzNEkyU2Nn?oc=5",
-      "source_name": "Yahoo Finance",
-      "source_type": "news",
-      "published_at": "2026-10-20T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 33,
-        "speech_type": "市场动态",
-        "assets": [
-          "BTC",
-          "TRX"
-        ],
-        "narratives": [
-          "AI/智能体",
-          "抗量子/底层安全"
-        ],
-        "summary": "[市场动态] 围绕 BTC、TRX（AI/智能体 / 抗量子/底层安全）：TRON’s Justin Sun Turns Bearish on Bitcoin Over AI and Quantum Risks",
-        "market_hint": "偏空/风险暴露信号：与 BTC/TRX 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.85,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81499.5,
-        "btc_ret_24h": 2.46,
-        "btc_ret_7d": -1.95,
-        "trx_entry": 0.3325,
-        "trx_ret_24h": -0.45,
-        "trx_ret_7d": -1.26
-      }
-    },
-    {
-      "id": 1293,
-      "fingerprint": "71e739fc2946f8156ce872c6",
-      "title": "Justin Sun outlines TRON’s plans beyond digital dollars",
-      "content": "Justin Sun outlines TRON’s plans beyond digital dollars Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TTZqRWpudHotWWxDUXYybmZGOFRabkpHZGMtdHJvUktmN0tPTExoZkNWU21fNzlpWEhoanE0MGRsb2UwaUpERGJwclB6cVVscVctOGVNcy02TUFKR0dlTW9ZaXQtNnRaMWtGQW44cnJuVVpu?oc=5",
-      "source_name": "Crypto Briefing",
-      "source_type": "news",
-      "published_at": "2026-10-19T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T20:36:52Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 TRX（综合行业动态）：Justin Sun outlines TRON’s plans beyond digital dollars",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T20:37:04Z"
-      },
-      "backtest": {
-        "btc_entry": 82350.0,
-        "btc_ret_24h": -1.03,
-        "btc_ret_7d": -2.35,
-        "trx_entry": 0.3314,
-        "trx_ret_24h": 0.33,
-        "trx_ret_7d": -0.15
       }
     }
   ]
