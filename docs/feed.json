@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-09T13:12:01Z",
+    "generated_at": "2026-12-09T17:18:57Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 20,
+    "recent_24h_count": 17,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -36,19 +36,19 @@
     ],
     "top_narratives": [
       {
+        "name": "花边/舆论噪音",
+        "count": 9
+      },
+      {
         "name": "抗量子/底层安全",
         "count": 9
       },
       {
-        "name": "花边/舆论噪音",
-        "count": 8
+        "name": "稳定币/支付",
+        "count": 6
       },
       {
         "name": "AI/智能体",
-        "count": 7
-      },
-      {
-        "name": "稳定币/支付",
         "count": 6
       },
       {
@@ -56,11 +56,11 @@
         "count": 5
       },
       {
-        "name": "交易所/资金动向",
-        "count": 4
+        "name": "RWA/美股合规",
+        "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、BNB 及「抗量子/底层安全、花边/舆论噪音」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、BNB 及「花边/舆论噪音、抗量子/底层安全」主线。",
     "bullish_signals": [
       "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-05] Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollo → 先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
@@ -74,54 +74,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49547.8,
-        "change_24h_pct": 4.32,
+        "price_usd": 50835.8,
+        "change_24h_pct": 9.44,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T13:11:56Z"
+        "updated_at": "2026-12-09T17:18:52Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1472.34,
-        "change_24h_pct": 1.64,
+        "price_usd": 1508.49,
+        "change_24h_pct": 6.85,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T13:11:56Z"
+        "updated_at": "2026-12-09T17:18:53Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2951e-06,
-        "change_24h_pct": 0.39,
+        "price_usd": 1.3093e-06,
+        "change_24h_pct": 1.49,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T13:11:57Z"
+        "updated_at": "2026-12-09T17:18:54Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2701,
-        "change_24h_pct": 1.0,
+        "price_usd": 0.2713,
+        "change_24h_pct": 1.57,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T13:11:57Z"
+        "updated_at": "2026-12-09T17:18:53Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-09T13:12:01Z",
+      "generated_at": "2026-12-09T17:18:57Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 234,
+      "matured_24h_count": 237,
       "matured_7d_count": 206,
-      "verdict": "已完成 234 条 24h 样本与 206 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.71%），BTC 7d 胜率 29.2%（均值 -3.84%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "verdict": "已完成 237 条 24h 样本与 206 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.1%（均值 -1.64%），BTC 7d 胜率 26.1%（均值 -4.09%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 29,
-          "sample_7d": 24,
-          "trx_win_rate_24h": 27.6,
-          "trx_avg_ret_24h": -0.07,
-          "trx_win_rate_7d": 37.5,
-          "trx_avg_ret_7d": -1.71,
-          "btc_win_rate_24h": 44.8,
-          "btc_avg_ret_24h": -0.25,
-          "btc_win_rate_7d": 29.2,
-          "btc_avg_ret_7d": -3.84
+          "sample_24h": 28,
+          "sample_7d": 23,
+          "trx_win_rate_24h": 28.6,
+          "trx_avg_ret_24h": -0.04,
+          "trx_win_rate_7d": 39.1,
+          "trx_avg_ret_7d": -1.64,
+          "btc_win_rate_24h": 46.4,
+          "btc_avg_ret_24h": -0.17,
+          "btc_win_rate_7d": 26.1,
+          "btc_avg_ret_7d": -4.09
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -140,35 +140,71 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 185,
-          "sample_7d": 164,
-          "trx_win_rate_24h": 35.1,
-          "trx_avg_ret_24h": -0.73,
-          "trx_win_rate_7d": 29.3,
+          "sample_24h": 190,
+          "sample_7d": 166,
+          "trx_win_rate_24h": 37.4,
+          "trx_avg_ret_24h": -0.65,
+          "trx_win_rate_7d": 29.5,
           "trx_avg_ret_7d": -2.08,
-          "btc_win_rate_24h": 41.1,
-          "btc_avg_ret_24h": -1.44,
-          "btc_win_rate_7d": 41.5,
-          "btc_avg_ret_7d": -4.66
+          "btc_win_rate_24h": 43.2,
+          "btc_avg_ret_24h": -1.15,
+          "btc_win_rate_7d": 41.0,
+          "btc_avg_ret_7d": -4.77
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 19,
-          "sample_7d": 17,
-          "trx_win_rate_24h": 10.5,
+          "sample_24h": 18,
+          "sample_7d": 16,
+          "trx_win_rate_24h": 11.1,
           "trx_avg_ret_24h": -0.82,
-          "trx_win_rate_7d": 17.6,
-          "trx_avg_ret_7d": -9.18,
-          "btc_win_rate_24h": 47.4,
-          "btc_avg_ret_24h": -0.55,
-          "btc_win_rate_7d": 29.4,
-          "btc_avg_ret_7d": -17.21
+          "trx_win_rate_7d": 18.8,
+          "trx_avg_ret_7d": -9.55,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": -0.44,
+          "btc_win_rate_7d": 25.0,
+          "btc_avg_ret_7d": -18.42
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 6992,
+      "fingerprint": "52b9e8fdc97f83d4460f3438",
+      "title": "孙宇晨向遇害厨师家属捐款15万美元",
+      "content": "孙宇晨向遇害厨师家属捐款15万美元 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WalU3bnpfQWp6V1Z6ODRVdGl3STZzaGZQUy1pWk94VmhhT3dpV29VWjVpWVJFQXYwVmNtbDBfNUtNMU85emR6WlJjRmVESnFKQ3pfeWhGN0toOElMV0VBRGI3MA?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-09T12:21:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T17:18:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向遇害厨师家属捐款15万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-09T17:18:54Z"
+      },
+      "backtest": {
+        "btc_entry": 50578.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2716,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 6488,
       "fingerprint": "d0d121f5c44e0481cc51d968",
@@ -236,6 +272,44 @@
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
         "analyzed_at": "2026-12-09T09:43:46Z"
+      },
+      "backtest": {
+        "btc_entry": 48568.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2699,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 7002,
+      "fingerprint": "fd1f2d86d912167adf520d98",
+      "title": "孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​",
+      "content": "孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​ 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zNDZYZGFEU3ZyUjJmdE9yS1VaTmpidjZ3cmk1eTRnUlp4VVpHUEJGZFY0ZjZrc1ZGWDI3OFplSlNwVTVPZkZhMHFibDNpQjFlOTUxdktIaXdxZi1va01LQ0ZsSQ?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-09T07:19:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T17:18:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-09T17:18:54Z"
       },
       "backtest": {
         "btc_entry": 48568.3,
@@ -768,10 +842,10 @@
       },
       "backtest": {
         "btc_entry": 47686.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.59,
         "btc_ret_7d": null,
         "trx_entry": 0.2686,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.04,
         "trx_ret_7d": null
       }
     },
@@ -804,10 +878,10 @@
       },
       "backtest": {
         "btc_entry": 47686.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.59,
         "btc_ret_7d": null,
         "trx_entry": 0.2686,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.04,
         "trx_ret_7d": null
       }
     },
@@ -840,10 +914,10 @@
       },
       "backtest": {
         "btc_entry": 46376.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 9.06,
         "btc_ret_7d": null,
         "trx_entry": 0.2664,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.95,
         "trx_ret_7d": null
       }
     },
@@ -876,10 +950,10 @@
       },
       "backtest": {
         "btc_entry": 46376.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 9.06,
         "btc_ret_7d": null,
         "trx_entry": 0.2664,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.95,
         "trx_ret_7d": null
       }
     },
@@ -912,10 +986,10 @@
       },
       "backtest": {
         "btc_entry": 46376.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 9.06,
         "btc_ret_7d": null,
         "trx_entry": 0.2664,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.95,
         "trx_ret_7d": null
       }
     },
@@ -948,10 +1022,10 @@
       },
       "backtest": {
         "btc_entry": 46376.9,
-        "btc_ret_24h": 6.83,
+        "btc_ret_24h": 9.06,
         "btc_ret_7d": null,
         "trx_entry": 0.2664,
-        "trx_ret_24h": 1.39,
+        "trx_ret_24h": 1.95,
         "trx_ret_7d": null
       }
     },
@@ -2067,10 +2141,10 @@
       "backtest": {
         "btc_entry": 59798.7,
         "btc_ret_24h": -14.12,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -15.0,
         "trx_entry": 0.2916,
         "trx_ret_24h": -3.6,
-        "trx_ret_7d": null
+        "trx_ret_7d": -6.93
       }
     },
     {
@@ -2105,10 +2179,10 @@
       "backtest": {
         "btc_entry": 59698.6,
         "btc_ret_24h": -8.42,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -15.28,
         "trx_entry": 0.2924,
         "trx_ret_24h": -2.7,
-        "trx_ret_7d": null
+        "trx_ret_7d": -7.11
       }
     },
     {
@@ -2141,10 +2215,10 @@
       "backtest": {
         "btc_entry": 59698.6,
         "btc_ret_24h": -8.42,
-        "btc_ret_7d": -17.01,
+        "btc_ret_7d": -15.28,
         "trx_entry": 0.2924,
         "trx_ret_24h": -2.7,
-        "trx_ret_7d": -7.63
+        "trx_ret_7d": -7.11
       }
     },
     {
@@ -5896,83 +5970,6 @@
           "AI/智能体"
         ],
         "summary": "[人物访谈] 围绕 加密市场整体（AI/智能体）：金明对话孙宇晨：ai黄金时代，普通人如何下注？",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81499.5,
-        "btc_ret_24h": 2.46,
-        "btc_ret_7d": -1.95,
-        "trx_entry": 0.3325,
-        "trx_ret_24h": -0.45,
-        "trx_ret_7d": -1.26
-      }
-    },
-    {
-      "id": 271,
-      "fingerprint": "ee95151bdfb5406a03b49318",
-      "title": "JPMorgan Expects Bitcoin to Beat Stocks and Gold Over the Next Decade. Why Is Justin Sun Turning More Bearish?",
-      "content": "JPMorgan Expects Bitcoin to Beat Stocks and Gold Over the Next Decade. Why Is Justin Sun Turning More Bearish? 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPemVwZGxzbWg4UXdQX3dGWWhoTzByTzcySXB2dWU2cWpsUXpPMk9XdkhvQmlSbDZYRDA0cGxzZDVZSFFuUzhWVE42cm1lUEliUkcyQzJyaU1iSl95azRRZkVXc09lNmU0RW0xLW1lWDRhMDQ1S2RmYW9rcy10ck1NdDZ5bTZXRy1CeTY3U3ItWURQUUQyUjRKMVFQbUd2QkZ4Nzg1Q29IQ1N1WUJLWmxJMDN5MFZaMUo0TXZDX3NQNkxVeE1LdzZyMV9zeFYySVRBZ09ENkxjc0czVFp0LTZob0d5RndDcjkxamxNYWpXRUppVXo2X2hXLU4yQQ?oc=5",
-      "source_name": "24/7 Wall St.",
-      "source_type": "news",
-      "published_at": "2026-10-20T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 40,
-        "speech_type": "市场预判",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [],
-        "summary": "[市场预判] 围绕 BTC（综合行业动态）：JPMorgan Expects Bitcoin to Beat Stocks and Gold Over the Next Decade. Why Is Justin Sun T…",
-        "market_hint": "偏空/风险暴露信号：与 BTC 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81499.5,
-        "btc_ret_24h": 2.46,
-        "btc_ret_7d": -1.95,
-        "trx_entry": 0.3325,
-        "trx_ret_24h": -0.45,
-        "trx_ret_7d": -1.26
-      }
-    },
-    {
-      "id": 270,
-      "fingerprint": "b644314004b0932128bfec53",
-      "title": "Justin Sun Shares AI and Quantum Vision at TOKEN2049 Singapore and Blockworks DAS Asia",
-      "content": "Justin Sun Shares AI and Quantum Vision at TOKEN2049 Singapore and Blockworks DAS Asia The Block",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ1lZb3dac2ctU24xSllWN1d2aWhfNHlEdGZsVmZFT2ZRdTVtcFpkV2lOakVrNXpzUUZ4REdDeVhGdG5XNTMxSlhXUU1SQ1F0SXBaOGN2bzlndmFwd05SYVJIQTR3Z1NzSkU2cE5yOU14dkgzc3pYcEdBUWttb0VybUVaRkFKMnZmcDZXWmM1ZFZBcEh5XzBTQTBHLUNXV3NiUTY1b1Y3cndHdnYwbU43TEZzdS1mVk9RT3dnY2ZBa1BJT3c5dTVhR0RGWkl4UXJqRTZScw?oc=5",
-      "source_name": "The Block",
-      "source_type": "news",
-      "published_at": "2026-10-20T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体",
-          "抗量子/底层安全"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体 / 抗量子/底层安全）：Justin Sun Shares AI and Quantum Vision at TOKEN2049 Singapore and Blockworks DAS Asia",
         "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-06T09:55:27Z"
