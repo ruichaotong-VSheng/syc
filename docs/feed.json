@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-09T05:14:54Z",
+    "generated_at": "2026-12-09T09:43:50Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 16,
+    "recent_24h_count": 19,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -15,7 +15,7 @@
       },
       {
         "name": "BTC",
-        "count": 6
+        "count": 5
       },
       {
         "name": "BNB",
@@ -32,10 +32,6 @@
       {
         "name": "SOL",
         "count": 1
-      },
-      {
-        "name": "TRUMP",
-        "count": 1
       }
     ],
     "top_narratives": [
@@ -48,19 +44,19 @@
         "count": 8
       },
       {
-        "name": "花边/舆论噪音",
-        "count": 6
+        "name": "稳定币/支付",
+        "count": 7
       },
       {
-        "name": "稳定币/支付",
-        "count": 6
+        "name": "花边/舆论噪音",
+        "count": 7
       },
       {
         "name": "DeFi/生态质押",
         "count": 5
       },
       {
-        "name": "宏观/政经周期",
+        "name": "交易所/资金动向",
         "count": 4
       }
     ],
@@ -78,40 +74,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47538.9,
-        "change_24h_pct": 0.38,
+        "price_usd": 48198.9,
+        "change_24h_pct": 0.76,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T05:14:50Z"
+        "updated_at": "2026-12-09T09:43:44Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1420.63,
-        "change_24h_pct": -1.87,
+        "price_usd": 1436.86,
+        "change_24h_pct": -1.05,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T05:14:50Z"
+        "updated_at": "2026-12-09T09:43:45Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2953e-06,
-        "change_24h_pct": 1.02,
+        "price_usd": 1.2901e-06,
+        "change_24h_pct": 0.35,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T05:14:51Z"
+        "updated_at": "2026-12-09T09:43:46Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2682,
-        "change_24h_pct": 0.67,
+        "price_usd": 0.2697,
+        "change_24h_pct": 0.63,
         "source": "Gate.io",
-        "updated_at": "2026-12-09T05:14:51Z"
+        "updated_at": "2026-12-09T09:43:45Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-09T05:14:54Z",
+      "generated_at": "2026-12-09T09:43:50Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 238,
-      "matured_7d_count": 204,
-      "verdict": "已完成 238 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.71%），BTC 7d 胜率 29.2%（均值 -3.84%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 235,
+      "matured_7d_count": 207,
+      "verdict": "已完成 235 条 24h 样本与 207 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.71%），BTC 7d 胜率 29.2%（均值 -3.84%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -144,28 +140,28 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 190,
-          "sample_7d": 162,
-          "trx_win_rate_24h": 33.7,
+          "sample_24h": 186,
+          "sample_7d": 165,
+          "trx_win_rate_24h": 34.4,
           "trx_avg_ret_24h": -0.74,
-          "trx_win_rate_7d": 29.6,
-          "trx_avg_ret_7d": -1.83,
-          "btc_win_rate_24h": 38.9,
-          "btc_avg_ret_24h": -1.52,
-          "btc_win_rate_7d": 45.7,
-          "btc_avg_ret_7d": -3.73
+          "trx_win_rate_7d": 29.1,
+          "trx_avg_ret_7d": -2.06,
+          "btc_win_rate_24h": 40.3,
+          "btc_avg_ret_24h": -1.49,
+          "btc_win_rate_7d": 42.4,
+          "btc_avg_ret_7d": -4.53
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 18,
+          "sample_24h": 19,
           "sample_7d": 17,
-          "trx_win_rate_24h": 5.6,
-          "trx_avg_ret_24h": -0.89,
+          "trx_win_rate_24h": 10.5,
+          "trx_avg_ret_24h": -0.82,
           "trx_win_rate_7d": 17.6,
           "trx_avg_ret_7d": -9.18,
-          "btc_win_rate_24h": 44.4,
-          "btc_avg_ret_24h": -0.66,
+          "btc_win_rate_24h": 47.4,
+          "btc_avg_ret_24h": -0.59,
           "btc_win_rate_7d": 29.4,
           "btc_avg_ret_7d": -17.21
         }
@@ -173,6 +169,83 @@
     }
   },
   "items": [
+    {
+      "id": 6488,
+      "fingerprint": "d0d121f5c44e0481cc51d968",
+      "title": "Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments",
+      "content": "Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14UXNETWg3NXlnbzRNaGx2by1NQlZiZlVhTVg1eUFLRi1WcmxRejR2cGlFbnB1QzFEbngwaF9FNEVmUnpNYTgyNW40QjJqVWtJbE00TzVEaExNYjNGbWlXMUhWVDZJcnM3blY3VFpKOUt0bEZDdzgxX2F2Zw?oc=5",
+      "source_name": "Crypto News",
+      "source_type": "news",
+      "published_at": "2026-12-09T08:31:33Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-09T09:43:34Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体"
+        ],
+        "summary": "[生态发布] 围绕 加密市场整体（稳定币/支付 / AI/智能体）：Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-09T09:43:46Z"
+      },
+      "backtest": {
+        "btc_entry": 48189.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2698,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 6300,
+      "fingerprint": "6d1fcbe7fb76e4f9c8eef96b",
+      "title": "孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际",
+      "content": "孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际 Sin Chew Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSDF2bXNuazIyVl81YTdjYVVOZFM2cGhjRzl2YXRLenlXMzIxSUlXd003UlMtQnZMa2ZfV0Y3S2FPZ3Vza0NRbmlCM1N3UmdudzZUbjhzRVltWU1oN3pmN0dxb0p2YWxCcVdjcExrbw?oc=5",
+      "source_name": "Sin Chew Daily",
+      "source_type": "news",
+      "published_at": "2026-12-09T08:19:57Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T09:43:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-09T09:43:46Z"
+      },
+      "backtest": {
+        "btc_entry": 48189.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2698,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 5943,
       "fingerprint": "01b93e25316124818f1015d9",
@@ -201,10 +274,82 @@
         "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
-        "btc_entry": 47546.4,
+        "btc_entry": 48266.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2682,
+        "trx_entry": 0.2694,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 6339,
+      "fingerprint": "b54c4d2538b68c8f85ab568d",
+      "title": "华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠",
+      "content": "华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠 香港01",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQeWdEaTZwNGU4dGVsdV96OEYxM1hELS1YejRFTHNuTEN5NEJ0Y0lVaDkwVXM4WGFPNzdtczNkT3BzLWYwWHpkT21JU0xoWXJNNVFOdy1jeTJ1c21LLU1hMXdia0YzaTFUT0UxQ0hjSkk4MzN5MUNuRFVsdjlqV1AxQURXaDVITXVTdVNNTnVuNTlRZ0NnUFNmb3k3TnZNdFdxR0N2a1pQQTlWUElhVzFJaWJmXzZ1bm0yN21Bem9MeGpmcEZSRFBud09VZjlQT0twc3Q2ekp2V1FXYTJqeHVscjh4Y3NfWDJuWmhjYUNiN1hoRGM3aXl6WFA4MHpTQzAtN2NXTEtsZ01nQzlVeFMxMk81M3RKcm4yTUxoQS1iRHprR3ZfRmxybUNXM0VzdDJhUElscFVuWkY1RTM2SF9iVi1qRWVuNXRrb3gwd040Y0RMUXY1YkNpSTI0VTgxS3JjMXBVUDFGSUwwdTBURG10NDRmU0tlUXFYbUt3NTVuMEJmTk5sWGVBT0hqS2RfeDcya2R6bFZaVWNCTE9MY1h5Sk9BU3RVMmdJN2o2OEo1Y2haTmFKZVozQw?oc=5",
+      "source_name": "香港01",
+      "source_type": "news",
+      "published_at": "2026-12-09T03:05:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T09:43:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-09T09:43:46Z"
+      },
+      "backtest": {
+        "btc_entry": 48266.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2694,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 6298,
+      "fingerprint": "7195881bc8da8452b9083721",
+      "title": "孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元",
+      "content": "孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元 链捕手ChainCatcher",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJM045aWwxY2lZWUhRUEM2M0RIeTd2aDVKa2pJVGZRVjFCSjY2Sjk1djZpbDlCaWR0MHgxbXZna255UGZqc2dRSGNZY0p1Zlo5a29hXzBiMA?oc=5",
+      "source_name": "链捕手ChainCatcher",
+      "source_type": "news",
+      "published_at": "2026-12-09T02:57:26Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-09T09:43:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-09T09:43:46Z"
+      },
+      "backtest": {
+        "btc_entry": 48266.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2694,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -239,10 +384,10 @@
         "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
-        "btc_entry": 47546.4,
+        "btc_entry": 48266.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2682,
+        "trx_entry": 0.2694,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -290,10 +435,10 @@
         "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
-        "btc_entry": 47546.4,
+        "btc_entry": 48266.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2682,
+        "trx_entry": 0.2694,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -780,10 +925,10 @@
       },
       "backtest": {
         "btc_entry": 47873.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.66,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.56,
         "trx_ret_7d": null
       }
     },
@@ -819,10 +964,10 @@
       },
       "backtest": {
         "btc_entry": 47616.2,
-        "btc_ret_24h": -0.15,
+        "btc_ret_24h": 1.37,
         "btc_ret_7d": null,
         "trx_entry": 0.2666,
-        "trx_ret_24h": 0.6,
+        "trx_ret_24h": 1.05,
         "trx_ret_7d": null
       }
     },
@@ -1960,10 +2105,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -1996,10 +2141,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2032,10 +2177,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2068,10 +2213,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2104,10 +2249,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2140,10 +2285,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2178,10 +2323,10 @@
       "backtest": {
         "btc_entry": 60024.8,
         "btc_ret_24h": -12.51,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -19.72,
         "trx_entry": 0.2941,
         "trx_ret_24h": -3.33,
-        "trx_ret_7d": null
+        "trx_ret_7d": -8.26
       }
     },
     {
@@ -2214,10 +2359,10 @@
       "backtest": {
         "btc_entry": 60184.7,
         "btc_ret_24h": -6.66,
-        "btc_ret_7d": -21.0,
+        "btc_ret_7d": -19.8,
         "trx_entry": 0.2908,
         "trx_ret_24h": -0.55,
-        "trx_ret_7d": -7.77
+        "trx_ret_7d": -7.36
       }
     },
     {
@@ -2250,10 +2395,10 @@
       "backtest": {
         "btc_entry": 60184.7,
         "btc_ret_24h": -6.66,
-        "btc_ret_7d": -21.0,
+        "btc_ret_7d": -19.8,
         "trx_entry": 0.2908,
         "trx_ret_24h": -0.55,
-        "trx_ret_7d": -7.77
+        "trx_ret_7d": -7.36
       }
     },
     {
@@ -5845,164 +5990,6 @@
         "trx_entry": 0.3314,
         "trx_ret_24h": 0.33,
         "trx_ret_7d": -0.15
-      }
-    },
-    {
-      "id": 234,
-      "fingerprint": "a466c696ff66f124f94ce90f",
-      "title": "Justin Sun’s TRON stock nears delisting price",
-      "content": "Justin Sun’s TRON stock nears delisting price Protos | Informed crypto news",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5czA2VF82SUVCeElDZE1SY09NUG1yR3l5RjJSZi1TQnpmYThpUnlTbzZKNkw0UW9XSy1LVjZHRHc3LThxTTlYVTljdU9nUmdFa1JXSTRsa0g4UUkteUFaUnNpOThPeHFPSHhmZlJuSnlGZw?oc=5",
-      "source_name": "Protos | Informed crypto news",
-      "source_type": "news",
-      "published_at": "2026-10-19T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 TRX（交易所/资金动向）：Justin Sun’s TRON stock nears delisting price",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 82350.0,
-        "btc_ret_24h": -1.03,
-        "btc_ret_7d": -2.35,
-        "trx_entry": 0.3314,
-        "trx_ret_24h": 0.33,
-        "trx_ret_7d": -0.15
-      }
-    },
-    {
-      "id": 348,
-      "fingerprint": "4f6b9b8327d4843eb5fdde0b",
-      "title": "Justin Sun Reduces ETH Exposure, Shifts Focus to US Stocks",
-      "content": "Justin Sun Reduces ETH Exposure, Shifts Focus to US Stocks Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XNklKUHgzYmxwb3lPM0xvV3BaRUw4SzVGSFV5NXFfaU50TWVSNHpNN1pXRC00QW9xcHRVcW82SUh4Rzh1NTZoVHVkQXV2RXV1OVF2dkZXc0trQQ?oc=5",
-      "source_name": "访谈/视频 · Cryptonews.net",
-      "source_type": "youtube",
-      "published_at": "2026-10-18T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "adapter": "interview_index",
-        "video_id": "",
-        "has_transcript": false
-      },
-      "collected_at": "2026-12-06T09:53:54Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "人物访谈",
-        "assets": [
-          "ETH"
-        ],
-        "narratives": [],
-        "summary": "[人物访谈] 围绕 ETH（综合行业动态）：Justin Sun Reduces ETH Exposure, Shifts Focus to US Stocks",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 82049.3,
-        "btc_ret_24h": 0.37,
-        "btc_ret_7d": -1.79,
-        "trx_entry": 0.3333,
-        "trx_ret_24h": -0.57,
-        "trx_ret_7d": -1.2
-      }
-    },
-    {
-      "id": 272,
-      "fingerprint": "2aafcf381360a159deb1481a",
-      "title": "Justin Sun Unloaded 90% of His Ethereum Near $4,000 and Moved the Cash Into Nvidia",
-      "content": "Justin Sun Unloaded 90% of His Ethereum Near $4,000 and Moved the Cash Into Nvidia BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCZFFoNmFUUE9qTjIzNEVFSWh4SE0yUDFCU1lnamhnOXd1Z3BPMVFRY25DMFhGaFZiYmNud1RmYmhKYVhFMjYtRjEyN2dVR1JQc0c2V1Eyd2RpeU96amtabnBMNTFFb1BRSzJZMktXbmI2cFFrYXc?oc=5",
-      "source_name": "BigGo Finance",
-      "source_type": "news",
-      "published_at": "2026-10-18T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "ETH"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 ETH（综合行业动态）：Justin Sun Unloaded 90% of His Ethereum Near $4,000 and Moved the Cash Into Nvidia",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 82049.3,
-        "btc_ret_24h": 0.37,
-        "btc_ret_7d": -1.79,
-        "trx_entry": 0.3333,
-        "trx_ret_24h": -0.57,
-        "trx_ret_7d": -1.2
-      }
-    },
-    {
-      "id": 258,
-      "fingerprint": "becb94436400c2ff0e51f0c1",
-      "title": "Justin Sun sells most of his ETH and moves into US stocks",
-      "content": "Justin Sun sells most of his ETH and moves into US stocks Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTkZPSHR1VEZVczNQSDBzQXJjYnpoV29ZOTZGMXp1VDRWdk52MzBJNGt1c1diVTZPR0ZyVnNKZkFqRG0wWURkX1Y1Tk03MW9xMEJ2UjNsbDh4WDl2aF8wZjlUMGxocVJCLW9VYmhNS2I?oc=5",
-      "source_name": "Crypto Briefing",
-      "source_type": "news",
-      "published_at": "2026-10-18T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "ETH"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 ETH（交易所/资金动向）：Justin Sun sells most of his ETH and moves into US stocks",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 82049.3,
-        "btc_ret_24h": 0.37,
-        "btc_ret_7d": -1.79,
-        "trx_entry": 0.3333,
-        "trx_ret_24h": -0.57,
-        "trx_ret_7d": -1.2
       }
     }
   ]
