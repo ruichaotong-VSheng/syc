@@ -1,70 +1,70 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-10T05:30:09Z",
+    "generated_at": "2026-12-10T09:52:07Z",
     "engine": "rule",
-    "pulse_score": 52,
+    "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 13,
+    "recent_24h_count": 11,
     "recent_7d_count": 40,
     "top_assets": [
       {
-        "name": "TRX",
-        "count": 6
-      },
-      {
         "name": "BNB",
-        "count": 3
+        "count": 5
       },
       {
         "name": "BTC",
-        "count": 2
+        "count": 4
       },
       {
         "name": "ETH",
-        "count": 2
+        "count": 4
+      },
+      {
+        "name": "TRX",
+        "count": 4
       },
       {
         "name": "USDT",
-        "count": 1
+        "count": 3
       },
       {
         "name": "SOL",
-        "count": 1
+        "count": 2
       }
     ],
     "top_narratives": [
       {
         "name": "花边/舆论噪音",
-        "count": 9
+        "count": 10
       },
       {
         "name": "AI/智能体",
-        "count": 6
+        "count": 8
       },
       {
         "name": "稳定币/支付",
-        "count": 5
+        "count": 6
       },
       {
-        "name": "抗量子/底层安全",
+        "name": "DeFi/生态质押",
+        "count": 6
+      },
+      {
+        "name": "RWA/美股合规",
         "count": 5
       },
       {
         "name": "监管/法律博弈",
-        "count": 4
-      },
-      {
-        "name": "DeFi/生态质押",
-        "count": 4
+        "count": 5
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BNB、BTC 及「花边/舆论噪音、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BNB、BTC、ETH 及「花边/舆论噪音、AI/智能体」主线。",
     "bullish_signals": [
+      "[2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-09] 在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​ → 偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
-      "[2026-12-05] Justin Sun Targets Q1 2027 for TRON's Post-Quantum Security Rollo → 先行看多预判（情绪 68）：重点锚定 抗量子/底层安全 与 TRX，可结合成交量与资金费率验证是否形成板块共振。"
+      "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。"
     ],
     "risk_warnings": [
       "[2026-12-09] 昨夜今晨重要资讯（12月8日-12月9日） → 偏空/风险暴露信号：与 BTC/ETH/USDT 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
@@ -74,52 +74,52 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48650.0,
-        "change_24h_pct": 2.17,
+        "price_usd": 47792.9,
+        "change_24h_pct": -0.77,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T05:30:05Z"
+        "updated_at": "2026-12-10T09:52:03Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1478.33,
-        "change_24h_pct": 3.92,
+        "price_usd": 1460.13,
+        "change_24h_pct": 1.68,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T05:30:05Z"
+        "updated_at": "2026-12-10T09:52:04Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3013e-06,
-        "change_24h_pct": 0.81,
+        "price_usd": 1.3059e-06,
+        "change_24h_pct": 0.83,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T05:30:06Z"
+        "updated_at": "2026-12-10T09:52:05Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2714,
-        "change_24h_pct": 1.19,
+        "price_usd": 0.2708,
+        "change_24h_pct": 0.37,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T05:30:06Z"
+        "updated_at": "2026-12-10T09:52:04Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-10T05:30:09Z",
+      "generated_at": "2026-12-10T09:52:07Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 237,
-      "matured_7d_count": 201,
-      "verdict": "已完成 237 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.1%（均值 -1.64%），BTC 7d 胜率 26.1%（均值 -4.09%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
+      "matured_7d_count": 200,
+      "verdict": "已完成 237 条 24h 样本与 200 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.1%（均值 -1.64%），BTC 7d 胜率 26.1%（均值 -4.09%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 29,
+          "sample_24h": 30,
           "sample_7d": 23,
-          "trx_win_rate_24h": 31.0,
-          "trx_avg_ret_24h": -0.02,
+          "trx_win_rate_24h": 33.3,
+          "trx_avg_ret_24h": -0.0,
           "trx_win_rate_7d": 39.1,
           "trx_avg_ret_7d": -1.64,
-          "btc_win_rate_24h": 48.3,
-          "btc_avg_ret_24h": -0.14,
+          "btc_win_rate_24h": 46.7,
+          "btc_avg_ret_24h": -0.2,
           "btc_win_rate_7d": 26.1,
           "btc_avg_ret_7d": -4.09
         },
@@ -140,16 +140,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 188,
-          "sample_7d": 159,
-          "trx_win_rate_24h": 37.2,
-          "trx_avg_ret_24h": -0.65,
-          "trx_win_rate_7d": 32.1,
-          "trx_avg_ret_7d": -2.18,
-          "btc_win_rate_24h": 43.1,
-          "btc_avg_ret_24h": -1.08,
-          "btc_win_rate_7d": 36.5,
-          "btc_avg_ret_7d": -5.47
+          "sample_24h": 187,
+          "sample_7d": 158,
+          "trx_win_rate_24h": 36.9,
+          "trx_avg_ret_24h": -0.66,
+          "trx_win_rate_7d": 32.3,
+          "trx_avg_ret_7d": -2.23,
+          "btc_win_rate_24h": 41.7,
+          "btc_avg_ret_24h": -1.12,
+          "btc_win_rate_7d": 34.8,
+          "btc_avg_ret_7d": -5.67
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -169,6 +169,107 @@
     }
   },
   "items": [
+    {
+      "id": 8678,
+      "fingerprint": "cc4aee7a809e56c9f1499f6d",
+      "title": "PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用",
+      "content": "今日要闻提示： 美联储如期加息25个基点，并上调今明两年经济预期 香港立法会通过税务优惠法案，将符合条件的加密资产纳入基金及家办免税范围 谷歌入局个人AI助手赛道，推出Gemini Minis 美SEC交易与市场部将优先制定自托管钱包监管框架，明确其与经纪业务的界限 Avalanche：京东科技正基于Avalanche区块链开发并测试各类企业级应用 一早期矿工将沉寂超15年的568.23枚BTC分4笔转入疑似富达托管账户 predict.fun将于12月11日17:00进行PREDICT TGE并开放第一季空投申领 Optimism被曝裁员约50%，ZK证明系统上线因BN254安全问题推迟 监管&宏观 香港立法会通过税务优惠法案，将符合条件的加密资产纳入基金及家办免税范围 据Cointelegraph报道，香港立法会周三通过《2026年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，将符合条件的数字资产投资纳入现有基金及家族办公室税务豁免范围，相关措施追溯至2025年4月1日开始的课税年度。符合香港反洗钱法中虚拟资产定义的数字资产可纳入合资格投资范围，比特币和以太坊预计符合条件。香港财经事务及库务局局长许正宇表示，新措施将惠及更多基金及单一家族办公室，鼓励其在香港设立业务。截至2025年底，香港单一家族办公室估计已达3384家，较两年前增长25%。 美SEC交易与市场部将优先制定自托管钱包监管框架，明确其与经纪业务的界限 据The Block报道，美国SEC交易与市场部主任Jamie Selway表示，该部门未来两年将优先制定自托管钱包监管框架，明确自托管钱包功能与经纪业务之间的界限，以减少相关加密及代币化证券业务面临的监管不确定性。其他工作重点包括研究调整另类交易系统（ATS）监管规则及“交易所”定义、更新“设施”相关定义，并评估是否需要为加密资产二级交易提供监管指引或豁免。SEC还在研究将创新豁免范围从NMS股票扩大至场外交易股票。 美联储如期加息25个基点，并上调今明两年经济预期 据金十报道，美联储联邦公开市场委员会（FOMC）一致通过加息25个基点至4.00%—4.25%区间，为年内第二次加息，符合市场预期。声明指出经济活动正以“强劲步伐”扩张，并上调今明两年GDP增长预期。就业增长与劳动力保持同步，未来三年失业率预期中值均上调至4.2%。通胀仍然“偏高”，预计到2029年回归2%的目标。点阵图中值预测2027年将再加息50个基点，有8人认为明年应再加息75个基点，长期利率预期升至3.4%。 CrowdStrike警告：针对微软ASP.NET漏洞的攻击在全球蔓延，存在密钥窃取风险 欧盟机构就数字欧元法律框架达成协议，拟对钱包持有量设限 据路透社报道，欧盟理事会周四表示，欧盟各机构已就数字欧元相关立法达成协议，内容涵盖数字欧元及现金保障措施，其中包括限制数字欧元钱包可持有的金额。欧洲央行计划于2029年推出数字欧元。数字欧元本质上是由欧洲央行支持的电子钱包，旨在为线上支付提供替代选择，减少对目前占主导地位的美国Visa和Mastercard支付系统的依赖。 项目动态 Upbit宣布完成比特币冷钱包迁移，将原有资产转至新地址 韩国加密交易所Upbit发布公告称，已于12月10日完成将托管的比特币（BTC）迁移至新冷钱包地址。此次操作属于Upbit管理的冷钱包之间的内部转移，不影响用户资产及服务使用，用户无需采取额外措施。Upbit表示，此次迁移是为应对密码技术环境变化而采取的主动安全措施，目前平台将超过99%的用户资产（按经济价值计算）存放在与互联网隔离的冷钱包中。 Upbit今日通过多笔交易大额转出比特币，规模达1.8万枚至2.4万枚 据Whale Alert数据，韩国加密交易所Upbit于12月10日15:06至15:07向未知钱包发起5笔比特币转账，分别为4000枚、2000枚、2000枚、2000枚和8000枚BTC，合计1.8万枚，总价值约8.79亿美元。另据Blockchain Explorer数据，Upbit冷钱包于15:08至15:10连续3笔各转出8000枚BTC（每笔约3.95亿美元），合计2.4万枚，价值约11.85亿美元，两家机构统计存在部分重叠。有用户指出转账过程中出现小额测试交易，Upbit可能效仿币安，把BTC转到新的哈希隔离见证地址。 币安将于12月11日18:00恢复上线Predict（PREDICT） 币安发布公告称，Predict（PREDICT）的新交易开始时间将为2026年12月11日18:00（东八区时间），现货交易对为PREDICT/USDT、PREDICT/USDC、PREDICT/TRY。此前受市场状况影响，币安推迟了Predict（PREDICT）的交易开启时间。 Hyperliquid四个交易账户遭API密钥滥用，损失约492万美元 据Bitquery调查，12月6日四个Hyperliquid账户疑似因API密钥遭滥用，在3分半钟内以约492万美元买入同一新发行代币BACKKK共983,104枚。该代币由攻击者控制的钱包于12月4日创建，发行成本约每枚0.01美元，随后以约5美元的价格卖给这四个账户。全部16笔买入交易均由API密钥签名而非账户主密钥，API密钥虽不能直接提币但可下单。资金随后经跨链兑换转入Railgun隐私池，截至12月8日其中840枚ETH存入Aave，另有约47.65万美元重新转入Hyperliquid后兑换为UETH并转出。调查方尚未确认受损账户所有者及密钥泄露途径。 币安钱包：PREDICT代币TGE及Alpha交易定于12月11日17:00启动 币安钱包发文称，Predict（PREDICT）代币新的TGE时间已确定为12月11日17:00（北京时间）。届时，已领取Prime Sale Keys的用户可在Binance Alpha查看代币余额，并于代币上线后开始交易。 孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份 SEC文件显示，TRON Inc.董事长、孙宇晨的父亲Weike Sun通过其全资持有的Bravemorning Limited，于12月4日以每股1.606美元的价格，向Wanda Vision Limited、Nexus International Group Limited和Global Ayn Limited三家公司出售合计6730万股TRON Inc.普通股，交易总额约1.08亿美元。此次交易完成后，Bravemorning仍持有2.83亿股TRON Inc.股票。 Pump.fun联创：代币发行首区块非开发者买入占比下降，拟逐步提高费用并评估扩大收费范围 Pump.fun联合创始人Alon发文称，Block0费用上线数日后，初步数据显示首区块存在非开发者钱包买入的代币发行比例已从26.3%降至19.2%，部分部署者正将捆绑买入转移至Block1，团队正在分析这一变化，并考虑对后续区块也收取费用。Alon表示，目前1%的费用仍是初始水平，计划未来几周逐步提高费率，并根据数据评估效果，以减少代币发行初期的捆绑交易和狙击行为，为普通交易者创造更公平的参与环境。 predict.fun将于12月11日17:00进行PREDICT TGE并开放第一季空投申领 预测市场predict.fun发文表示，PREDICT代币将于12月11日17:00进行TGE并开放第一季空投申领。用户仍可在两种方案中二选一：即时解锁，在TGE时获得分配额度的35%；线性释放，获得100%分配额度，在12个月内按月分批发放。申领方式的选择窗口将于空投申领开启前两小时关闭，若届时尚未确认选择，系统将默认采用“线性释放”方案。 Optimism被曝裁员约50%，ZK证明系统上线因BN254安全问题推迟 Optimism工程师Paul Dowman发文称，Optimism今日裁员约半数员工，其本人也在裁员范围内。他表示，任职2年半期间最自豪的成果是完成用于支持快速提现的ZK证明系统，该功能已部署至Sepolia测试网，原计划两天后激活，但因本周发现BN254椭圆曲线存在安全弱点，激活计划已推迟，需先将其替换为BLS12-381曲线。Dowman表示，目前尚不清楚裁员后Optimism的工作优先级是否会发生变化。 币安今日下午将对比特币网络进行钱包维护，预计需要1小时 据官方公告，币安将于2026年12月10日16:00（东八区时间）对Bitcoin网络（BTC）进行钱包维护，并于同时暂停BTC充值、提现业务。维护预计需要1小时，完成后将自动恢复充值、提现。用户可正常交易该网络所支持的代币，需提前充值。币安表示将在钱包维护后待网络稳定运行时重新开放相关代币充值、提现，不再另行公告。 Vitalik提议以太坊于2027至2028年升级哈希算法至SHA3-384，作为最后一次大规模基础架构调整 以太坊联合创始人Vitalik Buterin发文表示，以太坊近期关于提升至128位以上安全性的讨论日益增多，建议借2027至2028年的一轮重大升级全面强化网络底层基础设施，并尽可能避免未来再次大规模调整。他指出，以太坊执行层目前使用Keccak、RLP和MPT组合进行哈希处理，共识层使用SHA256和SSZ，哈希长度均为32字节，提供128位抗碰撞安全性，建议升级至SHA3-384，将Merkle分支长度从32字节增加至48字节或至少40字节。存储键哈希、EVM及地址机制也需纳入长期安全评估。 Avalanche：京东科技正基于Avalanche区块链开发并测试各类企业级应用 Avalanche发文表示，京东科技正在基于Avalanche区块链进行开发，将开发并测试各类企业级应用，涵盖可验证记录、访问控制以及安全的信息共享功能。其目标是解决供应链生态系统中的实际商业难题，包括帮助企业验证信息、实现安全的信息共享并提升协作效率。 Starknet：已公开 Starknet L1 代码，测试网将于 40 天后上线 Starknet发文表示，已公开Starknet L1代码，测试网将于40天后上线。Starknet L1是面向数字资产、具备抗量子能力且支持AI的基础层。目前其仍处于早期阶段，尚未经过审计，其设计也可能持续演变。 以太坊基金会发布leanSPHINCS抗量子签名规范 据The Defiant报道，以太坊基金会已发布leanSPHINCS抗量子签名规范，为钱包及客户端开发者提供可供测试的具体方案，以配合以太坊Hegotá升级。leanSPHINCS是一种基于哈希函数的无状态签名方案，源自SLH-DSA，采用WOTS+C和Keccak-256，公钥长度32字节，签名大小约7740字节，较EIP-8141草案此前引用的版本缩小约27%。该规范使用Lean 4编写并附有形式化数学证明，相关测试已在hegota-devnet-0和pq-devnet-1等开发网络启动，目标配合预计2027年第一季度推出的Hegotá升级。 谷歌入局个人AI助手赛道，推出Gemini Minis 据IT之家报道，当地时间周三，谷歌宣布推出个人AI助手Gemini Minis。该产品与Muse、ChatGPT Dots类似，采用色彩鲜艳的团块状外观，可协助用户处理日常任务，并可在Google Workspace各款应用中使用，用户输入简单的提示词即可将任务交给AI处理。谷歌表示，Personal Minis是专属于用户个人的Gemini智能体，使用用户现有的身份凭证运行，只能访问用户授权的系统和数据，且仅与用户本人交互。Gemini Minis拥有独立的电子邮箱地址和谷歌云盘账号，可以像真人一样与人类协同工作。 Conflux发布后量子密码迁移路线图，完成全面迁移的目标时间设定为2029年 Conflux Network发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为2029年。Conflux将推出专门的后量子测试网，用于评估多种签名方案；预计到2027年年中，支持后量子安全的智能合约钱包即可投入使用，且无需进行主网硬分叉。原生账户系统和权益证明（PoS）共识机制的升级计划将持续推进至2028年，并计划在2029年完成整体后量子迁移。目前用户无需迁移主网资产，测试网启动时间及参与方式将另行公布。 ZetaChain正式推出隐私AI应用ZetaLabs，ZETA代币今日13时左右将迁移至Solana ZetaChain宣布推出隐私AI应用ZetaLabs，支持查询加密货币、股票、永续合约、大宗商品及预测市场，并提供实时价格和可查证的信息来源。用户可在同一对话中切换不同AI模型，并连接Phantom、Backpack或Solflare钱包，分析个人持仓及Polymarket仓位。ZETA代币将于北京时间12月10日13时左右迁移至Solana，届时ZetaChain L1将进行最终快照；交易所内持有ZETA的用户无需操作，自托管钱包用户需在快照后通过ZetaHub领取。ZetaLabs每个账户每日可免费提问20次，12月10日起可锁定ZETA获得更多额度。 投融资消息 AI搜索初创公司Exa完成5亿美元D轮融资，估值升至70亿美元 据TechCrunch报道，面向AI智能体提供搜索服务的初创公司Exa完成5亿美元D轮融资，估值达到70亿美元，本轮融资由Menlo Ventures领投。距上一轮2.5亿美元C轮融资仅过去7个月，当时估值为22亿美元。Menlo Ventures表示，Exa过去三年营收每年增长超过10倍，近期年化经常性收入（ARR）已突破1亿美元。目前Exa拥有超过100万名开发者和8000家企业用户，为Factory、Cursor、Cognition、Legora及Lovable等公司提供服务。除网页搜索外，Exa还通过API向AI智能体提供航班动态、金融文件、交通数据及企业目录等信息。 观点&分析 分析师：Coinbase比特币溢价指数连续4日为正，最新升至0.012% CryptoQuant分析师Axel Adler Jr.发文称，Coinbase比特币溢价指数自12月7日起转为正值，连续4个日度读数保持为正，12月10日最新升至0.012%，表明Coinbase相较币安的比特币买盘需求有所增强。比特币现货累计成交量差（Spot CVD）已从12月抛售期间的低于-8000枚BTC回升至-1129枚BTC，卖方优势明显收窄；12月9日买方曾短暂占据优势，截至12月10日上午卖方仍略占上风。分析师指出，若Coinbase溢价持续为正且Spot CVD转正，将进一步表明买盘正在支撑价格反弹。 分析：近期转移BTC的中本聪时代矿工估计曾挖出约7.5万枚BTC CryptoQuant创始人Ki Young Ju发文称，2009年5月挖出的比特币近期发生移动，为比特币历史上最古老的币种转移之一。通过共同花费和extranonce模式分析，该矿工在2009至2010年间估计挖出约7.5万枚BTC（已确认4.3万枚），其中约5.5万枚在2010年及2016至2018年间被转出，剩余约1.98万枚在过去一周转移至新钱包，且均未流入交易所。经交叉比对包括Hal Finney在内的已知早期矿工钱包未发现匹配；这些相同密钥曾用于签署2020年谴责Craig Wright为骗子的信息。该匿名矿工目前可能仍持有价值约9.5亿美元的比特币。 重要数据 IOTX代币24小时涨超115%，Upbit报价较币安溢价约2.28% 币安黑客过去24小时再次卖出12626枚ETH，约合1854万美元 比特币现货 ETF 昨日总净流入 1.77 亿美元，持续 3 日净流入 分析师：比特币上周交易所净流入达3.75万枚，创近两年新高 过去30天稳定币供应量降幅排名：USDT减少46亿美元，USD1减少13亿美元 据CryptoRank监测，过去30天供应量降幅最大的稳定币中，USDT减少约46亿美元，USD1减少约13亿美元，USDS减少约12亿美元。其中USD1流通供应量在过去30天内下降近39%，该稳定币还曾于11月下旬短暂脱锚，并因此引发美国监管机构关注。 一早期矿工将沉寂超15年的568.23枚BTC分4笔转入疑似富达托管账户 据Kairos Research监测，一名可能于2010年12月加入首个公开挖矿矿池Slush's Pool的早期矿工，近日将沉寂超过15年的568.23枚比特币挖矿收益（约2780万美元）通过4笔交易转入一个疑似属于富达的托管账户。Kairos Research表示，目前尚不清楚此次转移是否用于创建现货比特币ETF FBTC份额，但其倾向于认为并非如此。 BTC突破50000美元，日内涨幅 7.90% 欧易OKX行情显示，BTC突破50000美元，现报50047.00美元/枚，日内涨幅7.90%。 某交易者10天内被清算63次，合计722枚BTC被清算 据Lookonchain监测，交易者0x4b62在10天内被清算63次，合计722枚BTC（3620万美元）被清算。无论做多还是做空BTC，该交易者均无法避免清算。 Tether称USDT超额储备仍超过60亿美元，较9月底下降近20亿美元 据The Information报道，Tether披露，经历近期加密市场下跌后，USDT超额储备仍超过60亿美元，必要时可进一步增加，USDT仍有足额储备支持并保持超额抵押。其9月30日储备报告显示，资产总额1914.5亿美元，负债1835亿美元，超额储备约79.5亿美元。近期比特币和黄金价格下跌可能压缩这一缓冲空间，但不意味着Tether已出售相关资产。Galaxy Digital研究主管Alex Thorn此前根据市场价格估算，Tether超额储备可能仅剩20亿至30亿美元，但其分析未涵盖Tether全部比特币持仓，也未排除对冲因素。 一沉寂15.5年的地址被激活，内含568枚BTC 据Whale Alert监测，一个沉寂15.5年的地址刚刚被激活，内含568枚BTC（2821.9万美元）。该地址在2011年时仅值9377美元。",
+      "url": "https://www.panewslab.com/zh/articles/01a25f2f-aa57-7027-9e1e-b5d9344d67fb",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-10T09:30:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-10T09:51:54Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 53,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "ETH",
+          "TRX",
+          "USDT",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、ETH、TRX、USDT（稳定币/支付 / AI/智能体）：PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（BTC/ETH/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-10T09:52:05Z"
+      },
+      "backtest": {
+        "btc_entry": 47782.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2708,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 8679,
+      "fingerprint": "e4ca2680e907236369954c74",
+      "title": "熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？",
+      "content": "作者：Changan | Biteye内容团队 过去一周，我用 Binance AI Pro 进行了一次交易实测。累计开仓 12 组，成交额达到初始本金的 11.4 倍，在大盘下跌10%的市场中，亏损仅占本金的 1.65%。 相比交易结果，这次体验更让我感兴趣的是，从最初的交易想法，到自动开仓、平仓，再到交易复盘和策略优化，几乎全程都可以通过与 AI 对话完成。 这次交易的灵感，其实来自孙哥的一句话。 孙哥 @justinsuntron 说，人类最大单一企业的市值，可能很难超过美国国债规模的一半。 顺着孙哥的思路，不同资产之间，会不会也存在某种相对稳定的估值比例？比如，同一赛道中，第二梯队项目的市值可能长期维持在龙头的 20%～40%。当这个比例明显偏离正常区间时，是否就意味着潜在的交易机会？ 如果能从历史数据中找到这些相对稳定的市值关系，再利用比例偏离进行交易，或许就能形成一套量化策略。 恰好，币安最近推出了新版 AI Pro，我也想借此机会验证一下这个交易想法。 于是，我决定做个实验：先让 AI 寻找不同代币之间的市值规律，再投入一笔真实资金，交给 Binance AI Pro 自动执行，看看一个交易想法能否真正变成一套可运行的自动化策略。 🌟这篇文章会完整分享这次实测的过程，包括： 如何与 AI 讨论交易想法，制定自己的量化策略 如何使用 Binance AI Pro 创建策略并部署实盘 近一周的真实交易表现，以及如何让 AI 复盘和优化策略 两个可以直接复制的提示词：每日市场报告、BTC 越跌越买策略 如果你也想尝试 AI Trading，可以先收藏这篇文章，跟着步骤搭建自己的交易策略。 1️⃣ 从交易想法到策略制定 有了交易想法后，我通常会先找 Claude、ChatGPT 等 AI 工具讨论，看看这个想法有没有值得探讨的地方。 这里有一个使用经验：尽量让 AI 多挑自己的毛病。人很容易对自己提出的交易想法产生偏爱，而 AI 有时也会顺着你的思路往下分析，越聊越觉得这个策略能赚钱。 所以，在写代码之前，可以先让 AI 找出交易逻辑中的漏洞，再通过历史数据验证自己的想法。 这次我使用的是 Claude，之前在与它讨论交易策略时，整体体验比较不错。 最初给 Claude 的指令并不复杂： 我发现不同资产之间可能存在相对稳定的市值比例，能否通过这种比例的变化寻找交易机会？帮我分析这个想法的可行性，需要哪些数据来验证，以及有哪些潜在的交易策略。先不急着写代码，我们一步步讨论。不要急着认同我的观点，也先不要写代码，我们一步步讨论。 经过几轮讨论，我决定先研究两类代币之间的市值关系： 1、同赛道项目，例如 ETH 和 SOL。这类项目受到相似的行业叙事和市场环境影响，可以通过市值比例观察彼此的强弱变化。 2、公链与其生态代币，例如 ETH 和 AAVE。随着市场热点的变化，资金可能在底层公链与生态项目之间轮动，带来相对估值的变化。 随后，我让 Claude 收集历史市值数据，并制作了一个可视化看板，方便观察不同代币之间的市值比例、历史高低点，以及当前估值处于什么位置。 如图所示，近几年 ETH 的市值最低约为 BTC 的 11%。按照最初的想法，当 ETH/BTC 市值比再次接近历史低位时，或许就存在做多 ETH、做空 BTC 的机会。 但进一步分析数据后发现，历史高低点经常被突破，仅凭市值比例很难找到合适的开仓位置。在部分交易组合中，顺势交易的表现反而更好。 于是，我继续与 Claude 讨论，最终调整了策略方向：通过过去 7 天和 30 天的价格相关性筛选代币，在走势相近的代币中做多强势币、做空弱势币。 确定交易逻辑后，就可以让 Claude 将选币条件、开仓规则、资金分配和止盈止损等内容整理成一份完整的策略指令，交给 Binance AI Pro 执行。 2️⃣ AI Pro 如何把想法变成策略 2.1、入口：别把 Binance AI 和 AI Pro 混淆 制定好交易策略后，接下来就可以交给 Binance AI Pro 执行。 需要注意的是，币安首页的 Binance AI 和 Binance AI Pro 是两个不同的产品，前者主要用于聊天和行情分析，后者才支持生成、测试和部署自动化交易策略。 AI Pro 的网页端网页入口： ai.binance.com 2.2、模型与积分：不同模型怎么选 进入网页后，可以选择 Claude、GPT、DeepSeek、GLM 等模型，并自行调整推理强度。 我的使用思路是： 讨论交易策略、梳理复杂逻辑：优先使用 Claude。 交易规则已经明确、生成代码或修改简单参数：可以尝试 DeepSeek 等积分消耗较低的模型。 AI Pro 的积分还需要留给后台运行的策略，前期能省一点，后面就能多跑一段时间。 费用方面，标准套餐每月赠送 25 万积分，付费套餐为每月 $19.99，包含 1,000 万积分，最多同时运行 10 个策略。 除了 AI 对话，策略在后台运行也会持续消耗积分，因此没必要全程使用高消耗的模型，扫描频率也可以根据策略需求灵活调整。 目前 AI Pro 不支持导入自己的 API Key。积分耗尽后，策略会自动暂停，但已有持仓和挂单不会自动处理，实盘用户需要特别留意。 2.3、提交策略：先让 AI 复述一遍 将整理好的策略指令提交给 AI Pro 后，它会先梳理交易逻辑，并针对指令中不够明确的地方主动提问，比如交易模式、资金规模、杠杆倍数和选币条件。 这里建议先让 AI 复述一遍完整的交易逻辑，重点确认开仓条件、资金分配和止盈止损是否符合自己的预期。 如果发现理解有偏差，可以直接通过对话纠正。尽量在这个阶段把交易规则敲定，避免后续反复修改代码，浪费积分。 2.4、生成流程：重点检查哪些参数 确认交易逻辑后，AI Pro 会生成一张可视化流程图，将行情获取、指标计算、信号判断、开仓和平仓等操作拆分成独立节点。 这是我比较喜欢的一个 AI Pro 的设计。以前让 AI 写交易策略，动辄就是几百行代码，没有编程基础，很难判断它写得对不对。现在可以直接顺着流程图检查交易逻辑，发现问题就在对应节点添加备注，让 AI 修改。 这一步建议重点检查四个地方：交易触发条件、开仓金额、重复下单限制和异常情况下的风控处理。确认无误后，再进入自动化测试。 2.5、开始运行：先模拟还是直接实盘 自动化测试通过后，就可以选择模拟盘或实盘运行。 对于新策略，建议先在模拟盘运行一段时间。模拟盘使用真实市场行情和虚拟资金，不会产生真实交易费用，但仍会消耗积分。 在这个阶段，除了观察策略的盈亏，还需要重点检查开仓频率、仓位大小、止盈止损是否符合预期，以及是否存在重复下单、遗漏交易信号等问题。 确认策略运行符合预期后，再考虑部署实盘。实盘需要创建或绑定独立的策略账户，设置投入资金和亏损上限，并完成资金划转。 3️⃣把 110 USDT 交给 AI，实盘跑了近一周 11 月 19 日，我向策略账户转入了 110 USDT，正式开启这次 AI 自动交易实验。 策略每隔 15 分钟扫描一次市场，从六个主流公链及 L2 代币中寻找交易机会，满足条件时自动做多强势币、做空弱势币。 那么，让 AI 自动交易近一周，结果怎么样？ 截至 11 月 25 日： 初始资金：110 USDT 累计开仓：12 组 已完整平仓：10 组 累计成交额：1,256.67 USDT 累计已实现盈亏：-1.82 USDT 虽然暂时没有实现盈利，但从行情扫描、标的筛选到开仓和平仓，整个交易流程已经实现了自动化。 而且自动化交易还有一个好处，就是可以减少情绪对交易执行的干扰，避免临时改变开仓条件、提前止盈或随意扛单。 3.1、让 AI 给自己做一次交易复盘 实盘运行近一周后，我尝试让 AI Pro 对自己的交易进行一次复盘，看看过去几天到底做了哪些交易。 只需要输入一段简单的提示词： 帮我整理过去一周的交易记录，包括每笔交易的开平仓时间、交易标的、成交价格、开仓原因和盈亏情况，并检查当前持仓是否存在异常。 从复盘结果来看，策略虽然有约 50% 的胜率，但单组亏损明显大于盈利，这可能是策略亏损的主要原因之一。 此外，AI 还发现账户中存在一笔未被当前策略管理的 NEAR 多头仓位。 除了自动交易，我们也可以让 AI 定期核对策略持仓与账户实际持仓，及时发现异常。 3.2、让 AI 根据实盘数据优化策略 找到问题后，我继续让 AI 分析：如果保持策略的核心逻辑不变，哪些参数最值得优化？ 如果你的策略已经运行了一段时间，也可以直接复制下面的提示词，让 AI Pro 为你的策略做一次诊断： 请根据过去一周的真实交易记录，对当前策略进行复盘和诊断： 1. 哪些交易组合贡献了最多的盈利和亏损？ 2. 亏损主要来自选币、开仓时机、平仓条件，还是交易手续费？ 3. 是否存在交易过于频繁、过早止盈或止损不合理的情况？ 4. 如果保持现有交易策略的核心逻辑不变，你认为最值得优化的三个参数是什么？为什么？ 请结合实际交易数据给出分析，注明数据不足的地方，不要编造数据，暂时不要修改或部署策略。 AI Pro 给出了三个建议： 1、提高开仓门槛，减少潜在利润空间较小的交易。 2、将原本 2.5% 和 6% 的止盈目标调整为更贴近实际市场波动的 0.8% 和 1.5%，或者根据价差回归程度止盈。 3、增加最短持仓时间或退出信号的二次确认机制，减少短期行情波动导致的频繁进出。 这也是我比较喜欢 AI Pro 的一个地方。过去复盘需要逐笔翻看交易记录、对照 K 线图，而且很容易带入自己的主观判断，甚至事后为一些错误的交易寻找合理的解释。 现在，只需要一段提示词，就能让 AI 从交易数据出发，分析盈亏来源、寻找策略漏洞，并给出具体的优化建议。相比自己复盘，这种方式少了一些情绪干扰，也提供了一个相对客观的第三方视角。 4️⃣除了自动交易，AI Pro 还能怎么用？ AI Pro 的功能大致可以分为两类：一类只负责分析和提醒，不会动用资金；另一类则可以按照设定规则自动交易。 在不交易的情况下，可以让它研究某个代币、定时生成市场报告、持续监控价格和链上数据，或者在满足条件时发送信号提醒。 如果需要自动执行，AI Pro 还可以创建现货定投、分批买卖、USDT 永续合约、多空对冲和仓位风控等策略。 4.1、定时生成市场报告 例如，让 AI Pro 每天固定时间整理行情： 每天北京时间早上 8 点生成一份市场报告。 内容包括： BTC、ETH 过去 24 小时的价格和成交量变化； 合约资金费率、持仓量和多空比； 当日涨跌幅最大的主流代币； 重要新闻和未来 24 小时需要关注的事件； 只生成报告，不执行交易。 4.2、执行定投或分批买入 之前一姐（@heyibinance）也晒出自己在 Binance AI Pro 中创建的两套策略，分别是「BTC 阶梯限价分批买入（79000 以内）」和「BTC 低价持续买入」。 如果你也想分批抄底，不妨尝试类似的阶梯买入策略，提前规划好资金，价格越低，买入金额越大。 在制定策略时，AI Pro 还主动提出了一些我之前没有考虑到的问题，比如当 BTC 突然下跌、一次性跌破多个买入档位时，应该如何执行买入。 这也是我认为 AI Pro 做得比较好的地方，有很多细节是最开始制定计划的时候自己想不到的。 提示词： 创建一个 BTC/USDT 现货分批买入策略，总预算为 1,000 USDT，以策略启动时的 BTC 价格为固定基准。 策略启动时：买入 100 USDT； 下跌 5%：买入 100 USDT； 下跌 10%：买入 150 USDT； 下跌 15%：买入 150 USDT； 下跌 20%：买入 200 USDT； 下跌 30%：买入 300 USDT。 每 15 分钟检查一次价格，每个档位只允许成功买入一次。如果价格同时跌破多个未成交档位，则执行对应档位的累计买入金额。 总支出（含手续费）不得超过 1,000 USDT，不使用杠杆，不自动卖出，全部档位完成后停止策略。 先生成策略并部署模拟盘。 当然，大家也可以根据自己的心理价位和资金规模，直接告诉 AI 想在哪些价格买入、每次买入多少，让 AI 制定一套适合自己的分批买入计划。 🌟 AI Trading 才刚刚开始 体验了近一周的 AI Trading 后，我越来越觉得，未来的交易可能会走向人和 AI 的协作。 过去，在推特上看到技术大佬的各种套利、量化各种操作都会像模范，奈何没有一点技术背景，即使有不错的点子，自己也无法实现。但现在，从策略制定、自动交易到复盘优化，几乎都可以通过自然语言完成。 随着 AI Trading 工具逐渐成熟，交易者之间的差距，或许将越来越取决于对市场的理解、交易想法的质量，以及驾驭 AI 的能力。 虽然这次实盘没有赚到钱，但通过 Binance AI Pro，我似乎已经提前看到了未来交易的一种可能。 See the Future.",
+      "url": "https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-10T06:43:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-10T09:51:54Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 71,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "ETH",
+          "USDT",
+          "SOL",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "AI/智能体",
+          "RWA/美股合规",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、ETH、USDT、SOL（稳定币/支付 / Meme/情绪热点）：熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？",
+        "market_hint": "先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-10T09:52:05Z"
+      },
+      "backtest": {
+        "btc_entry": 47782.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2708,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 8325,
       "fingerprint": "fddd8b069de1c3e3f5d541d1",
@@ -201,10 +302,46 @@
         "analyzed_at": "2026-12-10T05:30:06Z"
       },
       "backtest": {
-        "btc_entry": 48607.9,
+        "btc_entry": 48481.1,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2714,
+        "trx_entry": 0.2715,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 8400,
+      "fingerprint": "57422d7f7fe68043a0dd461a",
+      "title": "孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段",
+      "content": "孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段 文学城",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5",
+      "source_name": "文学城",
+      "source_type": "news",
+      "published_at": "2026-12-10T04:16:20Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-10T09:51:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-10T09:52:05Z"
+      },
+      "backtest": {
+        "btc_entry": 48481.1,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2715,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -237,10 +374,10 @@
         "analyzed_at": "2026-12-10T05:30:06Z"
       },
       "backtest": {
-        "btc_entry": 48607.9,
+        "btc_entry": 48481.1,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2714,
+        "trx_entry": 0.2715,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -434,6 +571,44 @@
       }
     },
     {
+      "id": 8401,
+      "fingerprint": "b4724239b1a2799379ee5788",
+      "title": "谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻",
+      "content": "谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ta19ieks0ajVLVjFHdDZLN014YTY0NloxMERlUFRZU0Z1MEh6SVNyWkE4OXZEZmN4aG5wZ3p0WktRdlY1d0dFSU9GRlY2Tm9JNzl6d1ZCZW5nWUJwdVZrTjRoWQ?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-09T10:04:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-10T09:51:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-10T09:52:05Z"
+      },
+      "backtest": {
+        "btc_entry": 50578.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2716,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 6488,
       "fingerprint": "d0d121f5c44e0481cc51d968",
       "title": "Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments",
@@ -465,10 +640,10 @@
       },
       "backtest": {
         "btc_entry": 48568.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.62,
         "btc_ret_7d": null,
         "trx_entry": 0.2699,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.33,
         "trx_ret_7d": null
       }
     },
@@ -503,10 +678,10 @@
       },
       "backtest": {
         "btc_entry": 48568.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.62,
         "btc_ret_7d": null,
         "trx_entry": 0.2699,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.33,
         "trx_ret_7d": null
       }
     },
@@ -539,10 +714,10 @@
       },
       "backtest": {
         "btc_entry": 48568.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.62,
         "btc_ret_7d": null,
         "trx_entry": 0.2699,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.33,
         "trx_ret_7d": null
       }
     },
@@ -575,10 +750,10 @@
       },
       "backtest": {
         "btc_entry": 48568.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.62,
         "btc_ret_7d": null,
         "trx_entry": 0.2699,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.33,
         "trx_ret_7d": null
       }
     },
@@ -613,10 +788,10 @@
       },
       "backtest": {
         "btc_entry": 48568.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.62,
         "btc_ret_7d": null,
         "trx_entry": 0.2699,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.33,
         "trx_ret_7d": null
       }
     },
@@ -651,10 +826,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -687,10 +862,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": 0.71,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": 0.74,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -723,10 +898,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": 0.71,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": 0.74,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -759,10 +934,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": 0.71,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": 0.74,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -797,10 +972,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": 0.71,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": 0.74,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -848,10 +1023,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": 0.71,
+        "btc_ret_24h": 0.44,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": 0.74,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -2247,10 +2422,10 @@
       "backtest": {
         "btc_entry": 52515.2,
         "btc_ret_24h": -2.65,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -9.01,
         "trx_entry": 0.2843,
         "trx_ret_24h": -1.02,
-        "trx_ret_7d": null
+        "trx_ret_7d": -4.75
       }
     },
     {
@@ -2283,10 +2458,10 @@
       "backtest": {
         "btc_entry": 52515.2,
         "btc_ret_24h": -2.65,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -9.01,
         "trx_entry": 0.2843,
         "trx_ret_24h": -1.02,
-        "trx_ret_7d": null
+        "trx_ret_7d": -4.75
       }
     },
     {
@@ -2323,10 +2498,10 @@
       "backtest": {
         "btc_entry": 56178.4,
         "btc_ret_24h": -9.9,
-        "btc_ret_7d": -13.48,
+        "btc_ret_7d": -13.7,
         "trx_entry": 0.2892,
         "trx_ret_24h": -3.67,
-        "trx_ret_7d": -6.15
+        "trx_ret_7d": -6.12
       }
     },
     {
@@ -5817,158 +5992,6 @@
         "trx_entry": 0.3316,
         "trx_ret_24h": 2.59,
         "trx_ret_7d": -3.89
-      }
-    },
-    {
-      "id": 236,
-      "fingerprint": "848495ce81e07bfc0c7a5052",
-      "title": "Justin Sun's HTX Quits UK in Court Deal: What Happens to Users' Money?",
-      "content": "Justin Sun's HTX Quits UK in Court Deal: What Happens to Users' Money? Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdThYMjNRbzljSG9PNHdWdlc3aU1vSmF2WklfT2lfTDZxZ2FrSmI1Sk9YWENtaXJnWXdTS19xYnN2UUg0WldIY0cyN29PamVudUxROW5HcU1vVWkxNDRvLWNTSjY2M1JUUlI1bndsd2l3TXFjOXREZW12dzJEYnZHbW52THZjYVZJci1qMGduajVvTTA?oc=5",
-      "source_name": "Yahoo Finance",
-      "source_type": "news",
-      "published_at": "2026-10-29T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "HTX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 HTX（综合行业动态）：Justin Sun's HTX Quits UK in Court Deal: What Happens to Users' Money?",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（HTX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 80163.0,
-        "btc_ret_24h": -3.5,
-        "btc_ret_7d": 0.28,
-        "trx_entry": 0.3316,
-        "trx_ret_24h": 2.59,
-        "trx_ret_7d": -3.89
-      }
-    },
-    {
-      "id": 6034,
-      "fingerprint": "f13b3d7a672e20acaaa1bc21",
-      "title": "PEPE过去24小时涨幅超14%，孙宇晨关联地址持有的PEPE浮盈约962万美元",
-      "content": "PEPE过去24小时涨幅超14%，孙宇晨关联地址持有的PEPE浮盈约962万美元 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43WmtpYkNyaHpDRGlNZkhjX0lKamFyREc2eXhFSzhMaG9qa3FVRXZvdHotSjgyNHJyUzN3eVBxa3phTFNOeEYyc3pOVklmb091RzRCNU5kUjhONEhVRURjYzJJWm1IZw?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-10-28T07:00:00Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：PEPE过去24小时涨幅超14%，孙宇晨关联地址持有的PEPE浮盈约962万美元",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 81334.7,
-        "btc_ret_24h": -1.44,
-        "btc_ret_7d": -3.52,
-        "trx_entry": 0.3322,
-        "trx_ret_24h": -0.18,
-        "trx_ret_7d": -4.0
-      }
-    },
-    {
-      "id": 611,
-      "fingerprint": "946c4a81336f5ca989348578",
-      "title": "PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply",
-      "content": "PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JV1l6cWVaakl3WWhZcktlQ3ZmYTU0MFpGQUV2LTJkbXZ1ZjRaZFRybDY1bG9HaUo3SDNudXJqSDBWdEw5eFZZNE5wNnRMMDVzQTlkS1U3VXRSNHc?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-10-28T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T12:41:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：PEPE Rallies as Justin Sun-Linked Wallets Amass 3% of Total Supply",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T12:41:52Z"
-      },
-      "backtest": {
-        "btc_entry": 81334.7,
-        "btc_ret_24h": -1.44,
-        "btc_ret_7d": -3.52,
-        "trx_entry": 0.3322,
-        "trx_ret_24h": -0.18,
-        "trx_ret_7d": -4.0
-      }
-    },
-    {
-      "id": 288,
-      "fingerprint": "1f5c1a8f588bf1482dbb94c9",
-      "title": "PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?",
-      "content": "PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump? CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHFPZXdtUXFKZk1tZ0VaZUc1WmlzbU9NRnMwQUg1d3hsYnJsWFRZUmYwcHc5YkMwNnh5SGc2WVNyNFJNZ0tjcVMxVlJCa3FuaGExeXNENjJaS1djaXBQU20yTGNTSm1IY1lFMzlyU2lKc25tUC1RR0ZCSlkxX0JBQUo3T2F6YXYtV2xqdGNFWQ?oc=5",
-      "source_name": "CryptoRank",
-      "source_type": "news",
-      "published_at": "2026-10-28T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 63,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?",
-        "market_hint": "偏多催化信号：聚焦 Meme/情绪热点，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81334.7,
-        "btc_ret_24h": -1.44,
-        "btc_ret_7d": -3.52,
-        "trx_entry": 0.3322,
-        "trx_ret_24h": -0.18,
-        "trx_ret_7d": -4.0
       }
     }
   ]
