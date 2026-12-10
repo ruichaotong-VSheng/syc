@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-10T01:02:38Z",
+    "generated_at": "2026-12-10T05:30:09Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 20,
+    "recent_24h_count": 13,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "TRX",
-        "count": 7
+        "count": 6
       },
       {
         "name": "BNB",
-        "count": 4
+        "count": 3
       },
       {
         "name": "BTC",
-        "count": 3
+        "count": 2
       },
       {
         "name": "ETH",
@@ -27,7 +27,7 @@
       },
       {
         "name": "USDT",
-        "count": 2
+        "count": 1
       },
       {
         "name": "SOL",
@@ -40,27 +40,27 @@
         "count": 9
       },
       {
-        "name": "稳定币/支付",
-        "count": 6
-      },
-      {
         "name": "AI/智能体",
         "count": 6
       },
       {
-        "name": "抗量子/底层安全",
-        "count": 6
-      },
-      {
-        "name": "DeFi/生态质押",
+        "name": "稳定币/支付",
         "count": 5
       },
       {
-        "name": "交易所/资金动向",
-        "count": 3
+        "name": "抗量子/底层安全",
+        "count": 5
+      },
+      {
+        "name": "监管/法律博弈",
+        "count": 4
+      },
+      {
+        "name": "DeFi/生态质押",
+        "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BNB、BTC 及「花边/舆论噪音、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BNB、BTC 及「花边/舆论噪音、AI/智能体」主线。",
     "bullish_signals": [
       "[2026-12-09] 在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​ → 偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-07] 波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇 → 先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
@@ -74,82 +74,82 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49688.9,
-        "change_24h_pct": 4.81,
+        "price_usd": 48650.0,
+        "change_24h_pct": 2.17,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T01:02:33Z"
+        "updated_at": "2026-12-10T05:30:05Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1494.37,
-        "change_24h_pct": 4.57,
+        "price_usd": 1478.33,
+        "change_24h_pct": 3.92,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T01:02:34Z"
+        "updated_at": "2026-12-10T05:30:05Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3086e-06,
-        "change_24h_pct": 1.37,
+        "price_usd": 1.3013e-06,
+        "change_24h_pct": 0.81,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T01:02:35Z"
+        "updated_at": "2026-12-10T05:30:06Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2711,
-        "change_24h_pct": 0.74,
+        "price_usd": 0.2714,
+        "change_24h_pct": 1.19,
         "source": "Gate.io",
-        "updated_at": "2026-12-10T01:02:35Z"
+        "updated_at": "2026-12-10T05:30:06Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-10T01:02:38Z",
+      "generated_at": "2026-12-10T05:30:09Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 233,
-      "matured_7d_count": 202,
-      "verdict": "已完成 233 条 24h 样本与 202 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.1%（均值 -1.64%），BTC 7d 胜率 26.1%（均值 -4.09%）； 「高调造势」组 24h TRX 均值 +1.19%（样本 1 条）。",
+      "matured_24h_count": 237,
+      "matured_7d_count": 201,
+      "verdict": "已完成 237 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.1%（均值 -1.64%），BTC 7d 胜率 26.1%（均值 -4.09%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 28,
+          "sample_24h": 29,
           "sample_7d": 23,
-          "trx_win_rate_24h": 28.6,
-          "trx_avg_ret_24h": -0.04,
+          "trx_win_rate_24h": 31.0,
+          "trx_avg_ret_24h": -0.02,
           "trx_win_rate_7d": 39.1,
           "trx_avg_ret_7d": -1.64,
-          "btc_win_rate_24h": 46.4,
-          "btc_avg_ret_24h": -0.17,
+          "btc_win_rate_24h": 48.3,
+          "btc_avg_ret_24h": -0.14,
           "btc_win_rate_7d": 26.1,
           "btc_avg_ret_7d": -4.09
         },
         {
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
-          "sample_24h": 1,
-          "sample_7d": 1,
-          "trx_win_rate_24h": 100.0,
-          "trx_avg_ret_24h": 1.19,
-          "trx_win_rate_7d": 0.0,
-          "trx_avg_ret_7d": -1.74,
+          "sample_24h": 2,
+          "sample_7d": 2,
+          "trx_win_rate_24h": 50.0,
+          "trx_avg_ret_24h": 0.49,
+          "trx_win_rate_7d": 50.0,
+          "trx_avg_ret_7d": -0.03,
           "btc_win_rate_24h": 100.0,
-          "btc_avg_ret_24h": 1.79,
+          "btc_avg_ret_24h": 1.06,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -3.5
+          "btc_avg_ret_7d": -2.54
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 186,
-          "sample_7d": 161,
-          "trx_win_rate_24h": 37.1,
-          "trx_avg_ret_24h": -0.66,
-          "trx_win_rate_7d": 31.1,
-          "trx_avg_ret_7d": -2.16,
-          "btc_win_rate_24h": 43.0,
-          "btc_avg_ret_24h": -1.12,
-          "btc_win_rate_7d": 37.9,
-          "btc_avg_ret_7d": -5.26
+          "sample_24h": 188,
+          "sample_7d": 159,
+          "trx_win_rate_24h": 37.2,
+          "trx_avg_ret_24h": -0.65,
+          "trx_win_rate_7d": 32.1,
+          "trx_avg_ret_7d": -2.18,
+          "btc_win_rate_24h": 43.1,
+          "btc_avg_ret_24h": -1.08,
+          "btc_win_rate_7d": 36.5,
+          "btc_avg_ret_7d": -5.47
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -169,6 +169,82 @@
     }
   },
   "items": [
+    {
+      "id": 8325,
+      "fingerprint": "fddd8b069de1c3e3f5d541d1",
+      "title": "孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份",
+      "content": "PANews 12月10日消息，SEC文件显示，TRON Inc.董事长、孙宇晨的父亲Weike Sun通过其全资持有的Bravemorning Limited，于12月4日以每股1.606美元的价格，向Wanda Vision Limited、Nexus International Group Limited和Global Ayn Limited三家公司出售合计6730万股TRON Inc.普通股，交易总额约1.08亿美元。此次交易完成后，Bravemorning仍持有2.83亿股TRON Inc.股票。",
+      "url": "https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-10T05:25:04Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-10T05:29:55Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 TRX（监管/法律博弈）：孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-10T05:30:06Z"
+      },
+      "backtest": {
+        "btc_entry": 48607.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2714,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 8047,
+      "fingerprint": "b8df23f3105e07e9010c12e8",
+      "title": "孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元",
+      "content": "孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元 CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-10T03:01:51Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-10T05:29:53Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-10T05:30:06Z"
+      },
+      "backtest": {
+        "btc_entry": 48607.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2714,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 7346,
       "fingerprint": "8cc6eecbc92e7a90e72ba880",
@@ -611,10 +687,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.71,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.74,
         "trx_ret_7d": null
       }
     },
@@ -647,10 +723,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.71,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.74,
         "trx_ret_7d": null
       }
     },
@@ -683,10 +759,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.71,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.74,
         "trx_ret_7d": null
       }
     },
@@ -721,10 +797,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.71,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.74,
         "trx_ret_7d": null
       }
     },
@@ -772,10 +848,10 @@
       },
       "backtest": {
         "btc_entry": 48266.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.71,
         "btc_ret_7d": null,
         "trx_entry": 0.2694,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.74,
         "trx_ret_7d": null
       }
     },
@@ -808,10 +884,10 @@
       },
       "backtest": {
         "btc_entry": 47444.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.97,
         "trx_ret_7d": null
       }
     },
@@ -844,10 +920,10 @@
       },
       "backtest": {
         "btc_entry": 47444.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.97,
         "trx_ret_7d": null
       }
     },
@@ -882,10 +958,10 @@
       },
       "backtest": {
         "btc_entry": 47444.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.97,
         "trx_ret_7d": null
       }
     },
@@ -920,10 +996,10 @@
       },
       "backtest": {
         "btc_entry": 47444.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2683,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.97,
         "trx_ret_7d": null
       }
     },
@@ -2247,10 +2323,10 @@
       "backtest": {
         "btc_entry": 56178.4,
         "btc_ret_24h": -9.9,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -13.48,
         "trx_entry": 0.2892,
         "trx_ret_24h": -3.67,
-        "trx_ret_7d": null
+        "trx_ret_7d": -6.15
       }
     },
     {
@@ -2283,7 +2359,7 @@
       "backtest": {
         "btc_entry": 59380.7,
         "btc_ret_24h": -12.35,
-        "btc_ret_7d": -16.35,
+        "btc_ret_7d": -17.65,
         "trx_entry": 0.2907,
         "trx_ret_24h": -3.23,
         "trx_ret_7d": -6.81
@@ -5884,88 +5960,6 @@
         "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?",
         "market_hint": "偏多催化信号：聚焦 Meme/情绪热点，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
         "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81334.7,
-        "btc_ret_24h": -1.44,
-        "btc_ret_7d": -3.52,
-        "trx_entry": 0.3322,
-        "trx_ret_24h": -0.18,
-        "trx_ret_7d": -4.0
-      }
-    },
-    {
-      "id": 284,
-      "fingerprint": "a14cfbb6283818b46f07ea5f",
-      "title": "Justin Sun Holds $51M in PEPE: What Other Memecoins Could End Up in His Portfolio?",
-      "content": "Justin Sun Holds $51M in PEPE: What Other Memecoins Could End Up in His Portfolio? Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tSldsWVI0NHRoRzJoTmVTcjRhdFd1cXpQdVFHcWNaVzlybHE5OEc5aFdpRHc4dzJTMTNZR1Fldm1ucE5PVDlHVFBYWHZjNW40d1QtZUdfY1BGdDhvREZDSGpENm9IQmZkVTdBeHJiWFlRQXhLSVBj?oc=5",
-      "source_name": "Cryptonews",
-      "source_type": "news",
-      "published_at": "2026-10-28T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "Meme/情绪热点"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（Meme/情绪热点）：Justin Sun Holds $51M in PEPE: What Other Memecoins Could End Up in His Portfolio?",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 81334.7,
-        "btc_ret_24h": -1.44,
-        "btc_ret_7d": -3.52,
-        "trx_entry": 0.3322,
-        "trx_ret_24h": -0.18,
-        "trx_ret_7d": -4.0
-      }
-    },
-    {
-      "id": 238,
-      "fingerprint": "6edb9d77c2cb7c38277f2bf1",
-      "title": "Justin Sun's HTX Delists Trump Family's USD1 Stablecoin Over Freeze",
-      "content": "Justin Sun's HTX Delists Trump Family's USD1 Stablecoin Over Freeze Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMC1pQUphRVJkWG03RWRaekV3ZlJfSUJWSFg2VzlRWWZoSVh5NkZUSDRmZFppQXdNU0E0bk5kRWNmSUxyUkdCay1DUU5PbWZDNTRGUmVHTHZ6SU1iZ0NWdndHUlRYUXROUnZ2RDdyeW1oVVRWZlltcGdwSnR4eTFHcDdDUmVTdjdKZFBjTkxkUk5iSUFpZV8wNQ?oc=5",
-      "source_name": "Startup Fortune",
-      "source_type": "news",
-      "published_at": "2026-10-28T07:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 42,
-        "speech_type": "宏观观点",
-        "assets": [
-          "HTX",
-          "USD1",
-          "TRUMP"
-        ],
-        "narratives": [
-          "稳定币/支付",
-          "Meme/情绪热点",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 HTX、USD1、TRUMP（稳定币/支付 / Meme/情绪热点）：Justin Sun's HTX Delists Trump Family's USD1 Stablecoin Over Freeze",
-        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（HTX/USD1/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
         "analyzed_at": "2026-12-06T09:55:27Z"
       },
       "backtest": {
