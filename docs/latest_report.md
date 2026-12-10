@@ -1,13 +1,13 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-10 21:20 (UTC+8)
+- **更新时间**：2026-12-11 01:18 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**53 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `9` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `10` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
-> 当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BNB、BTC、ETH 及「花边/舆论噪音、AI/智能体」主线。
+> 当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、ETH、BNB 及「花边/舆论噪音、AI/智能体」主线。
 
 ### 前瞻看多 / 叙事催化线索
 - [2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。
@@ -22,169 +22,169 @@
 
 ## 二、高频提及标的与叙事热度
 
-- **高频标的**：`$BNB` (5) · `$BTC` (4) · `$ETH` (4) · `$TRX` (3) · `$USDT` (3) · `$SOL` (2)
+- **高频标的**：`$BTC` (4) · `$ETH` (4) · `$BNB` (4) · `$TRX` (3) · `$USDT` (3) · `$SOL` (2)
 - **核心赛道**：`花边/舆论噪音` (10) · `AI/智能体` (7) · `稳定币/支付` (5) · `DeFi/生态质押` (5) · `交易所/资金动向` (5) · `RWA/美股合规` (4)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 238 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.62%），BTC 7d 胜率 25.0%（均值 -4.19%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。
+> 已完成 237 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.62%），BTC 7d 胜率 25.0%（均值 -4.19%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
 | 先行看多 / 预判信号 | 31/24 | 32.3% (-0.04%) | 37.5% (-1.62%) | 45.2% (-0.20%) | 25.0% (-4.19%) |
 | 高调造势 / 亢奋极值 | 2/2 | 50.0% (+0.49%) | 50.0% (-0.03%) | 100.0% (+1.06%) | 0.0% (-2.54%) |
-| 中性生态 / 常规动态 | 186/157 | 34.9% (-0.68%) | 32.5% (-2.37%) | 39.8% (-1.18%) | 32.5% (-6.05%) |
+| 中性生态 / 常规动态 | 185/157 | 35.1% (-0.68%) | 32.5% (-2.39%) | 39.5% (-1.21%) | 31.8% (-6.12%) |
 | 争议辟谣 / 风险防御 | 19/18 | 10.5% (-0.81%) | 16.7% (-10.17%) | 52.6% (-0.39%) | 16.7% (-20.06%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
-### 1. [PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用](https://www.panewslab.com/zh/articles/01a25f2f-aa57-7027-9e1e-b5d9344d67fb)
+### 1. [Justin Sun Donates $150K to Chinese Chef Jacky Liang’s GoFundMe](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3I4blhIUWI5VTRxd080WEN4cTB4XzJsSmVBVjZWT2Y4LWNHX0ItMnhaVGt5bXRJNlZCR0NOa1o3Zk5tekZHUnNiNzNVcllGck1TTS1ZX2QydTdKU1ZKZDFVUE9NaGttWFBjcklBN3gtZXhTY09fR1NTV2lWckw3cWdNSFdnUmQ1dVJDY3B6cTl4c3pJSjBkclRGR2w1QzJhbFE?oc=5)
+- **时间**：2026-12-10 20:37 (UTC+8) | **来源**：The Crypto Times (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
+- **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun Donates $150K to Chinese Chef Jacky Liang’s GoFundMe
+- **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：无明确单一标的
+
+### 2. [PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用](https://www.panewslab.com/zh/articles/01a25f2f-aa57-7027-9e1e-b5d9344d67fb)
 - **时间**：2026-12-10 17:30 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`neutral` (53/100)
 - **要点**：[市场预判] 围绕 BTC、ETH、TRX、USDT（稳定币/支付 / AI/智能体）：PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（BTC/ETH/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC` `$ETH` `$TRX` `$USDT` `$BNB`
 
-### 2. [孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuR0lvN0hCZmhKMXpuUXNtbUV0YzVPbFdsQkVvb2JjSW84T2FPZl9Del9xc1RRQjVCa0k4czRCd1dvcVBlZ3o0MHhyeHpwT2RNaTdETjFyaVVRV1l6azEzT3Z1TQ?oc=5)
+### 3. [孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuR0lvN0hCZmhKMXpuUXNtbUV0YzVPbFdsQkVvb2JjSW84T2FPZl9Del9xc1RRQjVCa0k4czRCd1dvcVBlZ3o0MHhyeHpwT2RNaTdETjFyaVVRV1l6azEzT3Z1TQ?oc=5)
 - **时间**：2026-12-10 17:18 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 3. [熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？](https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81)
+### 4. [熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？](https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81)
 - **时间**：2026-12-10 14:43 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`bullish` (71/100)
 - **要点**：[市场预判] 围绕 BTC、ETH、USDT、SOL（稳定币/支付 / Meme/情绪热点）：熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？
 - **市场提示**：先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。
 - **关联标的**：`$BTC` `$ETH` `$USDT` `$SOL` `$BNB`
 
-### 4. [孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份](https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81)
+### 5. [孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份](https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81)
 - **时间**：2026-12-10 13:25 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 TRX（监管/法律博弈）：孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 5. [孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5)
+### 6. [孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5)
 - **时间**：2026-12-10 12:16 (UTC+8) | **来源**：文学城 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 6. [孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元](https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5)
+### 7. [孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元](https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5)
 - **时间**：2026-12-10 11:01 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 7. [孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SaGlzdUwwM1pMQXNmc0xMMndrM0lKenpTYjRsN1lnYnZYOGZGLWhLdDNZRUJTMUI2VEdqWVF2LWdxNWV4Y2swaFJQSGdSSS1pRWw0WV9mcXdJSWwx?oc=5)
+### 8. [孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SaGlzdUwwM1pMQXNmc0xMMndrM0lKenpTYjRsN1lnYnZYOGZGLWhLdDNZRUJTMUI2VEdqWVF2LWdxNWV4Y2swaFJQSGdSSS1pRWw0WV9mcXdJSWwx?oc=5)
 - **时间**：2026-12-10 03:42 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 8. [Justin Sun’s dad sells TRON Inc. shares to BiT Global shareholder](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzR1UTJkVm1FRnJUb0JGQlFkYVVlRUo0OGNjTmcyWi00UUFla3ZybDVJSHh0MkE1VGxkUXhZSUdIc2IxTWFvZlRhOGtSUlBURzUxampMcGJhcjlScS1hQkJ4UUJuc1pwemRtdmtyc1JwN24yVHBNWm5fOS1MQnBySG9WLVVRM1FNNXRDM0dUR29rZFlvUE5JV1ZSZ3Y5OFRTX29r?oc=5)
+### 9. [Justin Sun’s dad sells TRON Inc. shares to BiT Global shareholder](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzR1UTJkVm1FRnJUb0JGQlFkYVVlRUo0OGNjTmcyWi00UUFla3ZybDVJSHh0MkE1VGxkUXhZSUdIc2IxTWFvZlRhOGtSUlBURzUxampMcGJhcjlScS1hQkJ4UUJuc1pwemRtdmtyc1JwN24yVHBNWm5fOS1MQnBySG9WLVVRM1FNNXRDM0dUR29rZFlvUE5JV1ZSZ3Y5OFRTX29r?oc=5)
 - **时间**：2026-12-10 02:28 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 TRX（交易所/资金动向）：Justin Sun’s dad sells TRON Inc. shares to BiT Global shareholder
 - **市场提示**：中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 9. [各界已捐$700万 孙宇晨谷爱凌领跑 韩裔名人接力…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5falR5NHBfbEFna2RKS0lybWN3aWFGU1hHZURUWnRhZHZfM3NlLVFPaTBGM1lRNzJ2M1ZSNUM1bXdBTnpIZkVFYkZYY3hlTkhXSG9sMkxjemM1d0lmd0c5V1VSUVZ3SlFT?oc=5)
+### 10. [各界已捐$700万 孙宇晨谷爱凌领跑 韩裔名人接力…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5falR5NHBfbEFna2RKS0lybWN3aWFGU1hHZURUWnRhZHZfM3NlLVFPaTBGM1lRNzJ2M1ZSNUM1bXdBTnpIZkVFYkZYY3hlTkhXSG9sMkxjemM1d0lmd0c5V1VSUVZ3SlFT?oc=5)
 - **时间**：2026-12-10 01:29 (UTC+8) | **来源**：文学城 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 各界已捐$700万 孙宇晨谷爱凌领跑 韩裔名人接力…
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 10. [孙宇晨向梁杰财捐款15万美元， 还是孙哥前女友了解孙哥！](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Zb19Nd0tnYTMzeW9wcWNaX3NYNm1rQUdtYkpaMFd6Ylc5NnpYaXZSUFJGeVhFZ1lWemJiN0d4YVQ3U0NvT01ydzIxbw?oc=5)
+### 11. [孙宇晨向梁杰财捐款15万美元， 还是孙哥前女友了解孙哥！](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Zb19Nd0tnYTMzeW9wcWNaX3NYNm1rQUdtYkpaMFd6Ylc5NnpYaXZSUFJGeVhFZ1lWemJiN0d4YVQ3U0NvT01ydzIxbw?oc=5)
 - **时间**：2026-12-09 21:13 (UTC+8) | **来源**：虎扑体育网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 孙宇晨向梁杰财捐款15万美元， 还是孙哥前女友了解孙哥！
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 11. [孙宇晨向遇害厨师家属捐款15万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WalU3bnpfQWp6V1Z6ODRVdGl3STZzaGZQUy1pWk94VmhhT3dpV29VWjVpWVJFQXYwVmNtbDBfNUtNMU85emR6WlJjRmVESnFKQ3pfeWhGN0toOElMV0VBRGI3MA?oc=5)
+### 12. [孙宇晨向遇害厨师家属捐款15万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WalU3bnpfQWp6V1Z6ODRVdGl3STZzaGZQUy1pWk94VmhhT3dpV29VWjVpWVJFQXYwVmNtbDBfNUtNMU85emR6WlJjRmVESnFKQ3pfeWhGN0toOElMV0VBRGI3MA?oc=5)
 - **时间**：2026-12-09 20:21 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向遇害厨师家属捐款15万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 12. [谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ta19ieks0ajVLVjFHdDZLN014YTY0NloxMERlUFRZU0Z1MEh6SVNyWkE4OXZEZmN4aG5wZ3p0WktRdlY1d0dFSU9GRlY2Tm9JNzl6d1ZCZW5nWUJwdVZrTjRoWQ?oc=5)
+### 13. [谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ta19ieks0ajVLVjFHdDZLN014YTY0NloxMERlUFRZU0Z1MEh6SVNyWkE4OXZEZmN4aG5wZ3p0WktRdlY1d0dFSU9GRlY2Tm9JNzl6d1ZCZW5nWUJwdVZrTjRoWQ?oc=5)
 - **时间**：2026-12-09 18:04 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 谷爱凌 - 孙宇晨|王嘉尔|刘亦菲|捐款_新浪新闻
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 13. [Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments](https://news.google.com/rss/articles/CBMie0FVX3lxTE14UXNETWg3NXlnbzRNaGx2by1NQlZiZlVhTVg1eUFLRi1WcmxRejR2cGlFbnB1QzFEbngwaF9FNEVmUnpNYTgyNW40QjJqVWtJbE00TzVEaExNYjNGbWlXMUhWVDZJcnM3blY3VFpKOUt0bEZDdzgxX2F2Zw?oc=5)
+### 14. [Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments](https://news.google.com/rss/articles/CBMie0FVX3lxTE14UXNETWg3NXlnbzRNaGx2by1NQlZiZlVhTVg1eUFLRi1WcmxRejR2cGlFbnB1QzFEbngwaF9FNEVmUnpNYTgyNW40QjJqVWtJbE00TzVEaExNYjNGbWlXMUhWVDZJcnM3blY3VFpKOUt0bEZDdzgxX2F2Zw?oc=5)
 - **时间**：2026-12-09 16:31 (UTC+8) | **来源**：Crypto News (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 加密市场整体（稳定币/支付 / AI/智能体）：Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 14. [孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际](https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSDF2bXNuazIyVl81YTdjYVVOZFM2cGhjRzl2YXRLenlXMzIxSUlXd003UlMtQnZMa2ZfV0Y3S2FPZ3Vza0NRbmlCM1N3UmdudzZUbjhzRVltWU1oN3pmN0dxb0p2YWxCcVdjcExrbw?oc=5)
+### 15. [孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际](https://news.google.com/rss/articles/CBMib0FVX3lxTE1TSDF2bXNuazIyVl81YTdjYVVOZFM2cGhjRzl2YXRLenlXMzIxSUlXd003UlMtQnZMa2ZfV0Y3S2FPZ3Vza0NRbmlCM1N3UmdudzZUbjhzRVltWU1oN3pmN0dxb0p2YWxCcVdjcExrbw?oc=5)
 - **时间**：2026-12-09 16:19 (UTC+8) | **来源**：Sin Chew Daily (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 孙宇晨捐15万美元助梁杰财家人 谷爱凌迟发声引不满 - 国际 - 即时国际
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 15. [孙宇晨向梁杰财家属捐赠 15 万美元，暂列募捐项目单笔榜首](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PMGRtdWtTNXRKYjM4NzNCTDJtcWtSREc5ZHdUdDdCaXZINkxMLVRsTTh6X3k2OTNyeDBSMUVOQmVKcktLWmFpRGlReTJ4dC1VQ1ZWTnNDVQ?oc=5)
+### 16. [孙宇晨向梁杰财家属捐赠 15 万美元，暂列募捐项目单笔榜首](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PMGRtdWtTNXRKYjM4NzNCTDJtcWtSREc5ZHdUdDdCaXZINkxMLVRsTTh6X3k2OTNyeDBSMUVOQmVKcktLWmFpRGlReTJ4dC1VQ1ZWTnNDVQ?oc=5)
 - **时间**：2026-12-09 16:02 (UTC+8) | **来源**：链捕手ChainCatcher (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐赠 15 万美元，暂列募捐项目单笔榜首
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 16. [在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMZVEweHYxYWhVNk9NcHBwY1kyQWJQbmhFT01tRHFKTVZqeVBhZFJyYW0xWTJIM0gxV1FiUGtPemp5bWY0Sl9pWDZrUEQtdUFFekhWUHplV3ItMS1PQnE5bjBGSQ?oc=5)
+### 17. [在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMZVEweHYxYWhVNk9NcHBwY1kyQWJQbmhFT01tRHFKTVZqeVBhZFJyYW0xWTJIM0gxV1FiUGtPemp5bWY0Sl9pWDZrUEQtdUFFekhWUHplV3ItMS1PQnE5bjBGSQ?oc=5)
 - **时间**：2026-12-09 15:31 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`bullish` (62/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​
 - **市场提示**：偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。
 - **关联标的**：无明确单一标的
 
-### 17. [孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zNDZYZGFEU3ZyUjJmdE9yS1VaTmpidjZ3cmk1eTRnUlp4VVpHUEJGZFY0ZjZrc1ZGWDI3OFplSlNwVTVPZkZhMHFibDNpQjFlOTUxdktIaXdxZi1va01LQ0ZsSQ?oc=5)
+### 18. [孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zNDZYZGFEU3ZyUjJmdE9yS1VaTmpidjZ3cmk1eTRnUlp4VVpHUEJGZFY0ZjZrc1ZGWDI3OFplSlNwVTVPZkZhMHFibDNpQjFlOTUxdktIaXdxZi1va01LQ0ZsSQ?oc=5)
 - **时间**：2026-12-09 15:19 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 孙宇晨的前女友曾颖说孙宇晨“这个全球最省的男人，居然捐了15万美金。” ​
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 18. [孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTOWRDdS1la2EyeDhBWV9IMVJHaGJPZTRQS1Q2WllaZGlPaWFkRFpBdE1meVhnYnloRTRn?oc=5)
+### 19. [孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTOWRDdS1la2EyeDhBWV9IMVJHaGJPZTRQS1Q2WllaZGlPaWFkRFpBdE1meVhnYnloRTRn?oc=5)
 - **时间**：2026-12-09 13:31 (UTC+8) | **来源**：Howl.Link (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 孙宇晨15万美元登顶，谷爱凌被骂到捐款：从王石到谷爱凌，逼捐18年进化史；中美日三国捐款文化为什么不同
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 19. [震惊！孙宇晨排在“梁杰财募捐榜”第一名](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTMxWWpjUDQtcmNBMWdJYnhuWC1IVVFDOUhCeDA4b0o5azFHU3pLUE9jWUpsdkxWYTM4NXFlb0hIVUNHYmFLNDE4WjBESFNISkFlUGJfeFc2TlZpUDJ5MVNBYUxLWWlIdmUxMWNaVGlHOU5NSnNJNmhnT2M5cFlveEVkZkNSVnhJ?oc=5)
+### 20. [震惊！孙宇晨排在“梁杰财募捐榜”第一名](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTMxWWpjUDQtcmNBMWdJYnhuWC1IVVFDOUhCeDA4b0o5azFHU3pLUE9jWUpsdkxWYTM4NXFlb0hIVUNHYmFLNDE4WjBESFNISkFlUGJfeFc2TlZpUDJ5MVNBYUxLWWlIdmUxMWNaVGlHOU5NSnNJNmhnT2M5cFlveEVkZkNSVnhJ?oc=5)
 - **时间**：2026-12-09 11:12 (UTC+8) | **来源**：Sohu (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：震惊！孙宇晨排在“梁杰财募捐榜”第一名
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 20. [华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠](https://news.google.com/rss/articles/CBMiuANBVV95cUxQeWdEaTZwNGU4dGVsdV96OEYxM1hELS1YejRFTHNuTEN5NEJ0Y0lVaDkwVXM4WGFPNzdtczNkT3BzLWYwWHpkT21JU0xoWXJNNVFOdy1jeTJ1c21LLU1hMXdia0YzaTFUT0UxQ0hjSkk4MzN5MUNuRFVsdjlqV1AxQURXaDVITXVTdVNNTnVuNTlRZ0NnUFNmb3k3TnZNdFdxR0N2a1pQQTlWUElhVzFJaWJmXzZ1bm0yN21Bem9MeGpmcEZSRFBud09VZjlQT0twc3Q2ekp2V1FXYTJqeHVscjh4Y3NfWDJuWmhjYUNiN1hoRGM3aXl6WFA4MHpTQzAtN2NXTEtsZ01nQzlVeFMxMk81M3RKcm4yTUxoQS1iRHprR3ZfRmxybUNXM0VzdDJhUElscFVuWkY1RTM2SF9iVi1qRWVuNXRrb3gwd040Y0RMUXY1YkNpSTI0VTgxS3JjMXBVUDFGSUwwdTBURG10NDRmU0tlUXFYbUt3NTVuMEJmTk5sWGVBT0hqS2RfeDcya2R6bFZaVWNCTE9MY1h5Sk9BU3RVMmdJN2o2OEo1Y2haTmFKZVozQw?oc=5)
+### 21. [华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠](https://news.google.com/rss/articles/CBMiuANBVV95cUxQeWdEaTZwNGU4dGVsdV96OEYxM1hELS1YejRFTHNuTEN5NEJ0Y0lVaDkwVXM4WGFPNzdtczNkT3BzLWYwWHpkT21JU0xoWXJNNVFOdy1jeTJ1c21LLU1hMXdia0YzaTFUT0UxQ0hjSkk4MzN5MUNuRFVsdjlqV1AxQURXaDVITXVTdVNNTnVuNTlRZ0NnUFNmb3k3TnZNdFdxR0N2a1pQQTlWUElhVzFJaWJmXzZ1bm0yN21Bem9MeGpmcEZSRFBud09VZjlQT0twc3Q2ekp2V1FXYTJqeHVscjh4Y3NfWDJuWmhjYUNiN1hoRGM3aXl6WFA4MHpTQzAtN2NXTEtsZ01nQzlVeFMxMk81M3RKcm4yTUxoQS1iRHprR3ZfRmxybUNXM0VzdDJhUElscFVuWkY1RTM2SF9iVi1qRWVuNXRrb3gwd040Y0RMUXY1YkNpSTI0VTgxS3JjMXBVUDFGSUwwdTBURG10NDRmU0tlUXFYbUt3NTVuMEJmTk5sWGVBT0hqS2RfeDcya2R6bFZaVWNCTE9MY1h5Sk9BU3RVMmdJN2o2OEo1Y2haTmFKZVozQw?oc=5)
 - **时间**：2026-12-09 11:05 (UTC+8) | **来源**：香港01 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 21. [孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJM045aWwxY2lZWUhRUEM2M0RIeTd2aDVKa2pJVGZRVjFCSjY2Sjk1djZpbDlCaWR0MHgxbXZna255UGZqc2dRSGNZY0p1Zlo5a29hXzBiMA?oc=5)
+### 22. [孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJM045aWwxY2lZWUhRUEM2M0RIeTd2aDVKa2pJVGZRVjFCSjY2Sjk1djZpbDlCaWR0MHgxbXZna255UGZqc2dRSGNZY0p1Zlo5a29hXzBiMA?oc=5)
 - **时间**：2026-12-09 10:57 (UTC+8) | **来源**：链捕手ChainCatcher (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 22. [这份捐款榜里的真心与动机|梁杰财|孙宇晨|谷爱凌|王嘉尔](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wR3lvYXJ3WUNJY1VxS1o5TVlwbHNheTl1T2lWU29ZMnZBRmVrUVBhUGZ1U0RrSzEyanZMMnFMdHlQNEZpYWJOTDdBOS1VNkhPbHBTb0xMNlhfRjlrLUlERnVFbw?oc=5)
+### 23. [这份捐款榜里的真心与动机|梁杰财|孙宇晨|谷爱凌|王嘉尔](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wR3lvYXJ3WUNJY1VxS1o5TVlwbHNheTl1T2lWU29ZMnZBRmVrUVBhUGZ1U0RrSzEyanZMMnFMdHlQNEZpYWJOTDdBOS1VNkhPbHBTb0xMNlhfRjlrLUlERnVFbw?oc=5)
 - **时间**：2026-12-09 10:54 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
 - **要点**：[花边/非市场] 这份捐款榜里的真心与动机|梁杰财|孙宇晨|谷爱凌|王嘉尔
 - **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
 - **关联标的**：无明确单一标的
 
-### 23. [昨夜今晨重要资讯（12月8日-12月9日）](https://www.panewslab.com/zh/articles/01a25887-6e85-72b3-b9ff-123b89a0fe49)
+### 24. [昨夜今晨重要资讯（12月8日-12月9日）](https://www.panewslab.com/zh/articles/01a25887-6e85-72b3-b9ff-123b89a0fe49)
 - **时间**：2026-12-09 10:19 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`bearish` (53/100)
 - **要点**：[市场预判] 围绕 BTC、ETH、USDT、BNB（稳定币/支付 / Meme/情绪热点）：昨夜今晨重要资讯（12月8日-12月9日）
 - **市场提示**：偏空/风险暴露信号：与 BTC/ETH/USDT 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。
 - **关联标的**：`$BTC` `$ETH` `$USDT` `$BNB`
 
-### 24. [为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊](https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdjRTTy13UVR0MVY5UFpBSWlJWEZTUGpCWUZRRTZ2LW1TeWo3NmctTmZCcXk0R0UzSERfLUV5YWQ4eFVPalVSeGhLdW9pSGVfQjg5bzlhNHJVVGZpOS1xNVVPVWpVc2FyY1BQcVZtOC0?oc=5)
+### 25. [为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊](https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdjRTTy13UVR0MVY5UFpBSWlJWEZTUGpCWUZRRTZ2LW1TeWo3NmctTmZCcXk0R0UzSERfLUV5YWQ4eFVPalVSeGhLdW9pSGVfQjg5bzlhNHJVVGZpOS1xNVVPVWpVc2FyY1BQcVZtOC0?oc=5)
 - **时间**：2026-12-09 09:34 (UTC+8) | **来源**：美国中文网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊
-- **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
-- **关联标的**：无明确单一标的
-
-### 25. [孙宇晨向梁杰财家属捐款15万美元 名人效应引热议](https://news.google.com/rss/articles/CBMidEFVX3lxTFBWOTdVTnhxVFFVRnh3R1F2S3dVdWRCX3pmNzNTTHpXTWxZN0pBb1FXa2NBLWVQU0lWQkl4T2h4aGg2bEwtR2dtZW8ycnVIQU5od3dvby1BZE5uUUJoUFM5SElXSXo0M21qZVh1ZFJqX0tMOUdf?oc=5)
-- **时间**：2026-12-09 09:19 (UTC+8) | **来源**：中华网娱乐 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
-- **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐款15万美元 名人效应引热议
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
