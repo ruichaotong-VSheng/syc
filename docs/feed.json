@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-11T00:55:54Z",
+    "generated_at": "2026-12-11T05:23:28Z",
     "engine": "rule",
     "pulse_score": 53,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 7,
+    "recent_24h_count": 5,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -73,54 +73,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47321.4,
-        "change_24h_pct": -5.05,
+        "price_usd": 46672.1,
+        "change_24h_pct": -4.32,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T00:55:48Z"
+        "updated_at": "2026-12-11T05:23:23Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1463.7,
-        "change_24h_pct": -2.33,
+        "price_usd": 1448.71,
+        "change_24h_pct": -2.1,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T00:55:49Z"
+        "updated_at": "2026-12-11T05:23:23Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3009e-06,
-        "change_24h_pct": -0.38,
+        "price_usd": 1.2994e-06,
+        "change_24h_pct": 0.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T00:55:50Z"
+        "updated_at": "2026-12-11T05:23:25Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2689,
-        "change_24h_pct": -0.81,
+        "price_usd": 0.2685,
+        "change_24h_pct": -1.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T00:55:49Z"
+        "updated_at": "2026-12-11T05:23:24Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-11T00:55:54Z",
+      "generated_at": "2026-12-11T05:23:28Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 239,
+      "matured_24h_count": 241,
       "matured_7d_count": 203,
-      "verdict": "已完成 239 条 24h 样本与 203 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -1.62%），BTC 7d 胜率 25.0%（均值 -4.19%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
+      "verdict": "已完成 241 条 24h 样本与 203 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 36.0%（均值 -1.73%），BTC 7d 胜率 28.0%（均值 -3.93%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 31,
-          "sample_7d": 24,
-          "trx_win_rate_24h": 32.3,
-          "trx_avg_ret_24h": -0.04,
-          "trx_win_rate_7d": 37.5,
-          "trx_avg_ret_7d": -1.62,
-          "btc_win_rate_24h": 45.2,
-          "btc_avg_ret_24h": -0.2,
-          "btc_win_rate_7d": 25.0,
-          "btc_avg_ret_7d": -4.19
+          "sample_24h": 32,
+          "sample_7d": 25,
+          "trx_win_rate_24h": 31.2,
+          "trx_avg_ret_24h": -0.09,
+          "trx_win_rate_7d": 36.0,
+          "trx_avg_ret_7d": -1.73,
+          "btc_win_rate_24h": 46.9,
+          "btc_avg_ret_24h": -0.09,
+          "btc_win_rate_7d": 28.0,
+          "btc_avg_ret_7d": -3.93
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -139,16 +139,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 186,
-          "sample_7d": 158,
-          "trx_win_rate_24h": 34.9,
+          "sample_24h": 187,
+          "sample_7d": 157,
+          "trx_win_rate_24h": 34.8,
           "trx_avg_ret_24h": -0.65,
-          "trx_win_rate_7d": 32.3,
-          "trx_avg_ret_7d": -2.57,
-          "btc_win_rate_24h": 37.6,
-          "btc_avg_ret_24h": -1.3,
-          "btc_win_rate_7d": 29.1,
-          "btc_avg_ret_7d": -6.49
+          "trx_win_rate_7d": 31.8,
+          "trx_avg_ret_7d": -2.6,
+          "btc_win_rate_24h": 37.4,
+          "btc_avg_ret_24h": -1.34,
+          "btc_win_rate_7d": 28.7,
+          "btc_avg_ret_7d": -6.57
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -410,10 +410,10 @@
       },
       "backtest": {
         "btc_entry": 48481.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.73,
         "btc_ret_7d": null,
         "trx_entry": 0.2715,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.1,
         "trx_ret_7d": null
       }
     },
@@ -446,10 +446,10 @@
       },
       "backtest": {
         "btc_entry": 48481.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.73,
         "btc_ret_7d": null,
         "trx_entry": 0.2715,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.1,
         "trx_ret_7d": null
       }
     },
@@ -2332,10 +2332,10 @@
       "backtest": {
         "btc_entry": 52046.1,
         "btc_ret_24h": -15.21,
-        "btc_ret_7d": -9.12,
+        "btc_ret_7d": -10.37,
         "trx_entry": 0.2813,
         "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.41
+        "trx_ret_7d": -4.66
       }
     },
     {
@@ -2370,10 +2370,10 @@
       "backtest": {
         "btc_entry": 52046.1,
         "btc_ret_24h": -15.21,
-        "btc_ret_7d": -9.12,
+        "btc_ret_7d": -10.37,
         "trx_entry": 0.2813,
         "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.41
+        "trx_ret_7d": -4.66
       }
     },
     {
@@ -2410,10 +2410,10 @@
       "backtest": {
         "btc_entry": 52046.1,
         "btc_ret_24h": -15.21,
-        "btc_ret_7d": -9.12,
+        "btc_ret_7d": -10.37,
         "trx_entry": 0.2813,
         "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.41
+        "trx_ret_7d": -4.66
       }
     },
     {
@@ -4638,6 +4638,42 @@
       }
     },
     {
+      "id": 10392,
+      "fingerprint": "15924bd88ddf5dc0101d4545",
+      "title": "Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conjecture",
+      "content": "Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conjecture The Block",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVXVKNVJodXkwX1B1Ym1KaW9raElOcUlWanRrNmRBNWpoLU55OXlxeDBmV0JjRzUyX1pFeGJYSE9JWnJBMndlWTM0R0VCbDY5eTFKQ0U1S2VXV0dqbXE1UVhUeW44Z3UzR00xU3prOW9fdGNTX3RHZ1BjUEFmenhyM3NwTEtrYWVSSWNMYkNkUm96ckNLcWJGUWlSU2pZcEkzVmtkbjRjVFVidTdsZlVLMzM2THNTNnVheFl1N3BRbm11aW1zRUNDbzl0d3oyWDF4M05uZ0NhZTNiRkUtLWVDTw?oc=5",
+      "source_name": "The Block",
+      "source_type": "news",
+      "published_at": "2026-11-25T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T05:22:47Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 64,
+        "speech_type": "生态发布",
+        "assets": [],
+        "narratives": [],
+        "summary": "[生态发布] 围绕 加密市场整体（综合行业动态）：Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conje…",
+        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-11T05:23:25Z"
+      },
+      "backtest": {
+        "btc_entry": 58639.4,
+        "btc_ret_24h": 3.54,
+        "btc_ret_7d": 2.36,
+        "trx_entry": 0.3079,
+        "trx_ret_24h": -1.43,
+        "trx_ret_7d": -4.48
+      }
+    },
+    {
       "id": 380,
       "fingerprint": "605716008bfafc163374d37d",
       "title": "孙宇晨近三年首次线下对谈 畅聊AI趋势与加密市场",
@@ -5930,44 +5966,6 @@
         "trx_entry": 0.3242,
         "trx_ret_24h": -1.39,
         "trx_ret_7d": -1.94
-      }
-    },
-    {
-      "id": 1148,
-      "fingerprint": "2916ab5a6236010fb2908aed",
-      "title": "孙宇晨申请制裁WLFI迟报阿联酋身份，拟转至加州州法院起诉",
-      "content": "孙宇晨申请制裁WLFI迟报阿联酋身份，拟转至加州州法院起诉 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzbnpPM2dKdUhDQ1EyZ1A4QmhMcDcyd2lvUDFhVlBQRW1VSktZbEM5V0dyNEI3RzlDYWoxUTN2bjNTczhOT05jYTJfcm5VQ093LWFUUngwb0tpc3Q4WEU0QVViQXROZw?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-03T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T20:36:51Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 41,
-        "speech_type": "回应辟谣",
-        "assets": [],
-        "narratives": [
-          "监管/法律博弈"
-        ],
-        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：孙宇晨申请制裁WLFI迟报阿联酋身份，拟转至加州州法院起诉",
-        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T20:37:04Z"
-      },
-      "backtest": {
-        "btc_entry": 77107.2,
-        "btc_ret_24h": 1.77,
-        "btc_ret_7d": -3.49,
-        "trx_entry": 0.3226,
-        "trx_ret_24h": -1.15,
-        "trx_ret_7d": -1.02
       }
     }
   ]
