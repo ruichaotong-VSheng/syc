@@ -1,25 +1,21 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-11T05:23:28Z",
+    "generated_at": "2026-12-11T09:35:49Z",
     "engine": "rule",
-    "pulse_score": 53,
+    "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 5,
+    "recent_24h_count": 4,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "BTC",
-        "count": 4
+        "count": 3
       },
       {
         "name": "ETH",
-        "count": 4
-      },
-      {
-        "name": "BNB",
-        "count": 4
+        "count": 3
       },
       {
         "name": "TRX",
@@ -30,144 +26,263 @@
         "count": 3
       },
       {
-        "name": "SOL",
+        "name": "BNB",
+        "count": 3
+      },
+      {
+        "name": "WLFI",
         "count": 2
+      },
+      {
+        "name": "SOL",
+        "count": 1
       }
     ],
     "top_narratives": [
       {
         "name": "花边/舆论噪音",
-        "count": 10
-      },
-      {
-        "name": "AI/智能体",
-        "count": 6
+        "count": 11
       },
       {
         "name": "稳定币/支付",
-        "count": 5
+        "count": 4
       },
       {
-        "name": "DeFi/生态质押",
-        "count": 5
+        "name": "AI/智能体",
+        "count": 4
       },
       {
         "name": "交易所/资金动向",
-        "count": 5
+        "count": 4
       },
       {
         "name": "RWA/美股合规",
-        "count": 4
+        "count": 3
+      },
+      {
+        "name": "监管/法律博弈",
+        "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 53/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、ETH、BNB 及「花边/舆论噪音、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、ETH、TRX 及「花边/舆论噪音、稳定币/支付」主线。",
     "bullish_signals": [
       "[2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-09] 在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​ → 偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
-      "[2026-12-09] 昨夜今晨重要资讯（12月8日-12月9日） → 偏空/风险暴露信号：与 BTC/ETH/USDT 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-      "[2026-12-08] PA日报 | 英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通；币安将于12月22日下架GLMR、GNS、HEI、MOV → 防御/危机公关信号：涉及 BTC/ETH/SOL 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
+      "[2026-12-09] 昨夜今晨重要资讯（12月8日-12月9日） → 偏空/风险暴露信号：与 BTC/ETH/USDT 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46672.1,
-        "change_24h_pct": -4.32,
+        "price_usd": 46589.8,
+        "change_24h_pct": -2.18,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T05:23:23Z"
+        "updated_at": "2026-12-11T09:35:44Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1448.71,
-        "change_24h_pct": -2.1,
+        "price_usd": 1444.45,
+        "change_24h_pct": -0.86,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T05:23:23Z"
+        "updated_at": "2026-12-11T09:35:45Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2994e-06,
-        "change_24h_pct": 0.07,
+        "price_usd": 1.3035e-06,
+        "change_24h_pct": 0.56,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T05:23:25Z"
+        "updated_at": "2026-12-11T09:35:46Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2685,
-        "change_24h_pct": -1.06,
+        "price_usd": 0.2698,
+        "change_24h_pct": -0.36,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T05:23:24Z"
+        "updated_at": "2026-12-11T09:35:45Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-11T05:23:28Z",
+      "generated_at": "2026-12-11T09:35:49Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 241,
-      "matured_7d_count": 203,
-      "verdict": "已完成 241 条 24h 样本与 203 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 36.0%（均值 -1.73%），BTC 7d 胜率 28.0%（均值 -3.93%）； 「高调造势」组 24h TRX 均值 +0.49%（样本 2 条）。",
+      "matured_24h_count": 242,
+      "matured_7d_count": 201,
+      "verdict": "已完成 242 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 30.4%（均值 -1.94%），BTC 7d 胜率 21.7%（均值 -4.40%）； 「高调造势」组 24h TRX 均值 +0.15%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 32,
-          "sample_7d": 25,
-          "trx_win_rate_24h": 31.2,
-          "trx_avg_ret_24h": -0.09,
-          "trx_win_rate_7d": 36.0,
-          "trx_avg_ret_7d": -1.73,
-          "btc_win_rate_24h": 46.9,
-          "btc_avg_ret_24h": -0.09,
-          "btc_win_rate_7d": 28.0,
-          "btc_avg_ret_7d": -3.93
+          "sample_24h": 31,
+          "sample_7d": 23,
+          "trx_win_rate_24h": 32.3,
+          "trx_avg_ret_24h": 0.0,
+          "trx_win_rate_7d": 30.4,
+          "trx_avg_ret_7d": -1.94,
+          "btc_win_rate_24h": 48.4,
+          "btc_avg_ret_24h": -0.18,
+          "btc_win_rate_7d": 21.7,
+          "btc_avg_ret_7d": -4.4
         },
         {
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
-          "sample_24h": 2,
+          "sample_24h": 3,
           "sample_7d": 2,
-          "trx_win_rate_24h": 50.0,
-          "trx_avg_ret_24h": 0.49,
+          "trx_win_rate_24h": 33.3,
+          "trx_avg_ret_24h": 0.15,
           "trx_win_rate_7d": 50.0,
           "trx_avg_ret_7d": -0.03,
-          "btc_win_rate_24h": 100.0,
-          "btc_avg_ret_24h": 1.06,
+          "btc_win_rate_24h": 66.7,
+          "btc_avg_ret_24h": -0.43,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -2.54
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 187,
-          "sample_7d": 157,
-          "trx_win_rate_24h": 34.8,
-          "trx_avg_ret_24h": -0.65,
-          "trx_win_rate_7d": 31.8,
-          "trx_avg_ret_7d": -2.6,
-          "btc_win_rate_24h": 37.4,
-          "btc_avg_ret_24h": -1.34,
-          "btc_win_rate_7d": 28.7,
-          "btc_avg_ret_7d": -6.57
+          "sample_24h": 186,
+          "sample_7d": 155,
+          "trx_win_rate_24h": 35.5,
+          "trx_avg_ret_24h": -0.61,
+          "trx_win_rate_7d": 28.4,
+          "trx_avg_ret_7d": -2.86,
+          "btc_win_rate_24h": 38.2,
+          "btc_avg_ret_24h": -1.4,
+          "btc_win_rate_7d": 25.2,
+          "btc_avg_ret_7d": -7.1
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 20,
-          "sample_7d": 19,
-          "trx_win_rate_24h": 10.0,
-          "trx_avg_ret_24h": -0.79,
-          "trx_win_rate_7d": 15.8,
-          "trx_avg_ret_7d": -10.01,
-          "btc_win_rate_24h": 50.0,
-          "btc_avg_ret_24h": -0.42,
-          "btc_win_rate_7d": 15.8,
-          "btc_avg_ret_7d": -19.79
+          "sample_24h": 22,
+          "sample_7d": 21,
+          "trx_win_rate_24h": 9.1,
+          "trx_avg_ret_24h": -0.84,
+          "trx_win_rate_7d": 19.0,
+          "trx_avg_ret_7d": -9.59,
+          "btc_win_rate_24h": 45.5,
+          "btc_avg_ret_24h": -0.47,
+          "btc_win_rate_7d": 19.0,
+          "btc_avg_ret_7d": -19.15
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 10722,
+      "fingerprint": "650f360d5d9684ebd39ab336",
+      "title": "Justin Sun Says Court Ordered World Liberty to Pay Legal Costs, CEO Calls It “Another Lie”",
+      "content": "Justin Sun Says Court Ordered World Liberty to Pay Legal Costs, CEO Calls It “Another Lie” Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGlCWGV1dEtIemJxZXpKWUpsajd2cEhnWkRqTHdLNXZ6ZHdPbDJ3emZ1REFDcEFJVzRRSkFlREhpcWUtcFlFQTJLX2FjMEFod2pibnBEN2JuZmRYblBleURWc0VXRWVCek5YTzBfUlVaaUtRc3FBN1VlRHd6V0pMM2RVUVpmWk4wTGxXOXhiMTNaY2xTMnZGUDJqS0I4NzRPTUI4bW5XazB3RnNkdXJMQVZJcWRmd9IBuwFBVV95cUxNX252THN0b0RtMkxUcjQ4TWtNVzk0bEtaSUlORXpKVXVsTUVVTUQzUnVEZWtvQXdlZzB6SkFPTG1wN1lucFBQNTVNZENzU2RCYm9jTTg0YlpuUXVRVTEwR1JINVRtVDZRVlhuM3RNQmd2X01SOUN5YVdHcWNoMlZIOGpfMm53cEpWdFVtTjdydFgxc1h0VGdhMXIzQUwweGUwVnNpOFZ6WnlQcEI3ZWR2VGF1NklFZGk3NE9J?oc=5",
+      "source_name": "Coinpedia",
+      "source_type": "news",
+      "published_at": "2026-12-11T07:57:30Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun Says Court Ordered World Liberty to Pay Legal Costs, CEO Calls It “Another Lie”",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 46593.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2698,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 10724,
+      "fingerprint": "240bfde4ecf757c59eca5850",
+      "title": "A California Court Ordered World Liberty Financial to Reimburse Part of Justin Sun’s Expenses",
+      "content": "A California Court Ordered World Liberty Financial to Reimburse Part of Justin Sun’s Expenses Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVlQckVqNFhOekR4Z3IzM3NpeXZwazJHdGxlUG9UTHYzdVVNUTZiaGRSSDFXdVBRVzcwbHBNOUdReGtMN1cxQ1VuWHYxTk9QSkt2alJTRVZ3d0FlRmI2TTd6SHVYSFloMHh4Ty05Qm5CLURDbTVDRl9fMXBFTTA0WThBT0I1ZXRsQlZfT0R2VElzY1d1d0thTVpfdWtiWnp4eUFUc2FKUExoTnRncC0xRVFkMmc0Z3hoWVE?oc=5",
+      "source_name": "Incrypted",
+      "source_type": "news",
+      "published_at": "2026-12-11T07:51:02Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：A California Court Ordered World Liberty Financial to Reimburse Part of Justin Sun’s Expen…",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 46593.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2698,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 10720,
+      "fingerprint": "3dd05f99cd23e8bb6eed3682",
+      "title": "Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling",
+      "content": "Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0luaEFkNXpKc1J1OERad3BtQVZ6dlJoeF9za2Z2RlBJNUE5Y3pnUmRVdnVuSEpyRkdHM1NSUVV3VmJVMmFRMldIQkczYjhkTE9UaWM3Z29OMlpaN1pxX21VWjItUXhDZVZSclY5a2I2QXRRUWVmdHJQeGotSWM0QTlXNWV3WVdPaGRRNEwxaER1elZzaThnSlRXTy0?oc=5",
+      "source_name": "Crypto News",
+      "source_type": "news",
+      "published_at": "2026-12-11T07:08:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 46593.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2698,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 9299,
       "fingerprint": "37d8399abbb86ad27b8fd7b1",
@@ -248,10 +363,10 @@
       },
       "backtest": {
         "btc_entry": 48242.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.42,
         "btc_ret_7d": null,
         "trx_entry": 0.2712,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.52,
         "trx_ret_7d": null
       }
     },
@@ -284,10 +399,10 @@
       },
       "backtest": {
         "btc_entry": 48242.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.42,
         "btc_ret_7d": null,
         "trx_entry": 0.2712,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.52,
         "trx_ret_7d": null
       }
     },
@@ -334,10 +449,10 @@
       },
       "backtest": {
         "btc_entry": 48242.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.42,
         "btc_ret_7d": null,
         "trx_entry": 0.2712,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.52,
         "trx_ret_7d": null
       }
     },
@@ -374,10 +489,10 @@
       },
       "backtest": {
         "btc_entry": 48481.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -4.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2715,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.85,
         "trx_ret_7d": null
       }
     },
@@ -410,10 +525,10 @@
       },
       "backtest": {
         "btc_entry": 48481.1,
-        "btc_ret_24h": -3.73,
+        "btc_ret_24h": -4.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2715,
-        "trx_ret_24h": -1.1,
+        "trx_ret_24h": -0.85,
         "trx_ret_7d": null
       }
     },
@@ -446,10 +561,10 @@
       },
       "backtest": {
         "btc_entry": 48481.1,
-        "btc_ret_24h": -3.73,
+        "btc_ret_24h": -4.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2715,
-        "trx_ret_24h": -1.1,
+        "trx_ret_24h": -0.85,
         "trx_ret_7d": null
       }
     },
@@ -1275,6 +1390,44 @@
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
         "analyzed_at": "2026-12-09T05:14:51Z"
+      },
+      "backtest": {
+        "btc_entry": 47444.0,
+        "btc_ret_24h": 3.07,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2683,
+        "trx_ret_24h": 0.97,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 10529,
+      "fingerprint": "754fd4ab69eca126e140c61c",
+      "title": "谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元",
+      "content": "谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元 QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqZ3ZOd2xGZ1JtNk1OamFOZmZFaFVMS2tJN2tfMmp6azl4YzBobWNMdHJ5V1RONW9KQVRLRmV1M1hnN0Jtd3A3TVlZU2JibEZqcWgycTZ3?oc=5",
+      "source_name": "QQ News",
+      "source_type": "news",
+      "published_at": "2026-12-08T22:06:41Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-11T09:35:32Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-11T09:35:46Z"
       },
       "backtest": {
         "btc_entry": 47444.0,
@@ -2294,10 +2447,10 @@
       "backtest": {
         "btc_entry": 51123.8,
         "btc_ret_24h": -14.98,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -8.86,
         "trx_entry": 0.2814,
         "trx_ret_24h": -8.32,
-        "trx_ret_7d": null
+        "trx_ret_7d": -4.12
       }
     },
     {
@@ -3555,6 +3708,44 @@
       }
     },
     {
+      "id": 10755,
+      "fingerprint": "7f1663ca186eb8e1e6fc5567",
+      "title": "Could Justin Sun Have Saved FTX? Former Executive Reveals Previously Unknown Details",
+      "content": "Could Justin Sun Have Saved FTX? Former Executive Reveals Previously Unknown Details Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa012THF3WU5OVlBlVXZUajd6aWFaUnVaQlRlUFktc3pQWnA4UWZTY0F3eHhaVjVtbUU2eEdQYkV2ZERmdDhiYmVKUnlRUzAxTXd0MWpHYlM2VFQ5MVJrVVYtcUdoVWlTUE9yMUtJei1CWFZIMlJXQ3V4XzRpV2s1NjQtOXBIUFNheGlCbG9KYnVWOWF0bTJqSVJnU1lfc0lPVFc1UVRKa1hLR21WUUhkNg?oc=5",
+      "source_name": "Coinpaper",
+      "source_type": "news",
+      "published_at": "2026-11-29T17:42:04Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Could Justin Sun Have Saved FTX? Former Executive Reveals Previously Unknown Details",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 60460.6,
+        "btc_ret_24h": -3.9,
+        "btc_ret_7d": -22.78,
+        "trx_entry": 0.2991,
+        "trx_ret_24h": -1.17,
+        "trx_ret_7d": -12.0
+      }
+    },
+    {
       "id": 303,
       "fingerprint": "ea95c9bcecf756e668a98464",
       "title": "孙宇晨回应景甜小作文为何不用豆包：这是个手机App",
@@ -4065,6 +4256,44 @@
       }
     },
     {
+      "id": 10753,
+      "fingerprint": "629264aa42dbf1dd1f6ba72c",
+      "title": "Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the Exchange",
+      "content": "Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the Exchange Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiaFN2dC1ZekNmNXByX29lMWc4VnltaHNXbGp0dzVtNTNMWkJreVhQV1cybU5vOXZsckNDbXRsdFh5ajBFcC1XMDVyQlJwUlBkOUU4OHkwSQ?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-11-28T14:41:07Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the…",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 59343.7,
+        "btc_ret_24h": 1.88,
+        "btc_ret_7d": -27.19,
+        "trx_entry": 0.2999,
+        "trx_ret_24h": -0.27,
+        "trx_ret_7d": -14.94
+      }
+    },
+    {
       "id": 216,
       "fingerprint": "67866a4ac9de12e79ad36d07",
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -4348,6 +4577,49 @@
         "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-07T05:00:33Z"
+      },
+      "backtest": {
+        "btc_entry": 59236.0,
+        "btc_ret_24h": -0.25,
+        "btc_ret_7d": -26.62,
+        "trx_entry": 0.3006,
+        "trx_ret_24h": -0.96,
+        "trx_ret_7d": -14.17
+      }
+    },
+    {
+      "id": 10745,
+      "fingerprint": "0dce5418df3fad4c9b90fff4",
+      "title": "Justin Sun accuses World Liberty Financial of investor fraud and urges WLFI and USD1 delistings",
+      "content": "Justin Sun accuses World Liberty Financial of investor fraud and urges WLFI and USD1 delistings PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGgtNVFoRzVNdTZSRjZLSUNHVlZSV0hqTkQ0alU5cUpXSFRGbHFjRGYwWW5hc0hWUXVIVUVaZzduclVkUWRTTTlsb0c2SDZTVlM2ektGZy1WYWFFLXNPNjB0WXdJSVMzX2xwRGtOdER4MTV1VG1xLW5zYjhVcmo0NlZwNnlhQjVCUUV5UjlPZzFBcVMtZDhiT0JNUktMeXcxQnJFQ3JxZ0JkZw?oc=5",
+      "source_name": "PrimeXBT",
+      "source_type": "news",
+      "published_at": "2026-11-28T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-11T09:35:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bearish",
+        "sentiment_score": 27,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1",
+          "WLFI"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "监管/法律博弈",
+          "交易所/资金动向"
+        ],
+        "summary": "[生态发布] 围绕 USD1、WLFI（稳定币/支付 / 监管/法律博弈）：Justin Sun accuses World Liberty Financial of investor fraud and urges WLFI and USD1 delis…",
+        "market_hint": "偏空/风险暴露信号：与 USD1/WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-11T09:35:46Z"
       },
       "backtest": {
         "btc_entry": 59236.0,
@@ -5697,275 +5969,6 @@
         "trx_entry": 0.3178,
         "trx_ret_24h": 0.47,
         "trx_ret_7d": -4.03
-      }
-    },
-    {
-      "id": 226,
-      "fingerprint": "2aeb567634f1768cb0527c6a",
-      "title": "Justin Sun launches tokenized US stock trading on HTX with 20 assets",
-      "content": "Justin Sun launches tokenized US stock trading on HTX with 20 assets Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdzhwWjdSNDNkQXhhZjlBbGUza1g3VUhxUWRJdVd1XzZraVhWQVV6VmlHNndzNmhwOW9RTVdmMVYyWlo0RlVRdHY0WnJ1WFhIZk11MHNnSjBmdnNEdl8zd2duRXREbVVYSDdQNVhIWVM1ZkJiRVVZWQ?oc=5",
-      "source_name": "Crypto News",
-      "source_type": "news",
-      "published_at": "2026-11-09T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 60,
-        "speech_type": "宏观观点",
-        "assets": [
-          "HTX"
-        ],
-        "narratives": [
-          "RWA/美股合规"
-        ],
-        "summary": "[宏观观点] 围绕 HTX（RWA/美股合规）：Justin Sun launches tokenized US stock trading on HTX with 20 assets",
-        "market_hint": "偏多催化信号：聚焦 RWA/美股合规，留意 HTX 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 74368.1,
-        "btc_ret_24h": 0.07,
-        "btc_ret_7d": -13.34,
-        "trx_entry": 0.3178,
-        "trx_ret_24h": 0.47,
-        "trx_ret_7d": -4.03
-      }
-    },
-    {
-      "id": 34,
-      "fingerprint": "2fdc11fee871dbd498d45b03",
-      "title": "孙宇晨回应与景某相关财产纠纷案：已准备申请案件由陕西省高级人民法院审理",
-      "content": "孙宇晨回应与景某相关财产纠纷案：已准备申请案件由陕西省高级人民法院审理 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFcmpnS2tnekFZVngyYnJoNjcwSXBsaU8yaXJNbWMxdDU3MXJGVWJ2Ujl5Z2Zyemk5aXRLak1NM2N4cDhVZWdtV2s5b1kzc0Q1N1dkaWtpcU41a3UtQmxRcjVYaTRQdw?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-07T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "回应辟谣",
-        "assets": [],
-        "narratives": [
-          "监管/法律博弈"
-        ],
-        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：孙宇晨回应与景某相关财产纠纷案：已准备申请案件由陕西省高级人民法院审理",
-        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 75982.0,
-        "btc_ret_24h": -0.01,
-        "btc_ret_7d": -11.46,
-        "trx_entry": 0.3195,
-        "trx_ret_24h": 0.31,
-        "trx_ret_7d": -2.03
-      }
-    },
-    {
-      "id": 5764,
-      "fingerprint": "6bc6a703e7d43d82404be66f",
-      "title": "特朗普与共和党中期选举失利后，孙宇晨重提WLFI悬案制裁",
-      "content": "特朗普与共和党中期选举失利后，孙宇晨重提WLFI悬案制裁 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05cGZDYnAwNHM5Y3JMUXIwRm1sYnZmMy1BUXZhelowcVlrRnlRdmY3Sm5EYVp5OU13NlJQTWZrQlhMUkdJZ2Z0UGE0ZTM3MXdXTW1KUjVn?oc=5",
-      "source_name": "腾讯新闻",
-      "source_type": "news",
-      "published_at": "2026-11-04T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-09T00:50:30Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "宏观观点",
-        "assets": [],
-        "narratives": [
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 加密市场整体（宏观/政经周期）：特朗普与共和党中期选举失利后，孙宇晨重提WLFI悬案制裁",
-        "market_hint": "中性观察信号：信息聚焦 宏观/政经周期（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-09T00:50:43Z"
-      },
-      "backtest": {
-        "btc_entry": 78471.9,
-        "btc_ret_24h": 2.44,
-        "btc_ret_7d": -5.72,
-        "trx_entry": 0.3189,
-        "trx_ret_24h": -0.06,
-        "trx_ret_7d": -0.53
-      }
-    },
-    {
-      "id": 5154,
-      "fingerprint": "b6e030b19298ae3e4c513421",
-      "title": "Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership Disclosure",
-      "content": "Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership Disclosure NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2hhMVdoZ0Z1WTA3U2R5YWJZcVN6SDVQVUh6LVhXSUxKNFJ2WUtaU25HUjJ6SHlNUklrSUs4a0phU1AyWEdGUnozaWxVVTFvLTlFVWdZVy1OQm8yNF9JdXFZTkxXNTRNQkdxcC0xS3NxczFiTEFkX0p0eEdTVVV5cGZWZUpHNjNLYVl0bXNuT0JROHAzczNPMk9vb1NYUi01bHdhNU1fZ3hsN0xuZjJOY1ZrQWRsdE5QSVJaMWtqYWJ4bi0xQjNtY3pibkdtbHZaWEt1WnlOUTRwWWVOdUdVYkp5ZGcwNU9GUXc?oc=5",
-      "source_name": "NewsCord",
-      "source_type": "news",
-      "published_at": "2026-11-04T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-08T16:54:41Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun Seeks $263,821.20 Sanctions Against World Liberty Financial Over UAE Ownership …",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-08T16:55:18Z"
-      },
-      "backtest": {
-        "btc_entry": 78471.9,
-        "btc_ret_24h": 2.44,
-        "btc_ret_7d": -5.72,
-        "trx_entry": 0.3189,
-        "trx_ret_24h": -0.06,
-        "trx_ret_7d": -0.53
-      }
-    },
-    {
-      "id": 279,
-      "fingerprint": "719dbdca0f0244e6cb8bd46d",
-      "title": "Justin Sun seeks $264K sanctions over World Liberty’s UAE disclosure",
-      "content": "Justin Sun seeks $264K sanctions over World Liberty’s UAE disclosure TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0NmQ2x2bk5vN0pWT1pnb2dhR3BTb1JTWC1mRUZFUTYxSTY5LTZ2T1E0RW1GZUlIcktQbktoODV3c0E2dFYtcFNpRllTUFdndlEzX2hyNU5GXzJldkNCN2kzbE1zSFYwWV9MWExPSi0yckl0bGpuYW5OVWJDYTRkOXZfWXp3ZlJoUmJWQ3VwVXUtNFlEcGJSb3doMTZWZUVIMURHVkJ2UW9BVDZ0TFl5N3U3WURvbEkwejFPNnVIWlVCdndvcGJENk1XMA?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-04T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun seeks $264K sanctions over World Liberty’s UAE disclosure",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78471.9,
-        "btc_ret_24h": 2.44,
-        "btc_ret_7d": -5.72,
-        "trx_entry": 0.3189,
-        "trx_ret_24h": -0.06,
-        "trx_ret_7d": -0.53
-      }
-    },
-    {
-      "id": 225,
-      "fingerprint": "56542af18adbb0baad702e03",
-      "title": "Trump-Backed ‘American’ Crypto Pitch Draws Heat From Justin Sun",
-      "content": "Trump-Backed ‘American’ Crypto Pitch Draws Heat From Justin Sun Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkNMTkRST2hUdk1rQ0xjWVFYSFBpcjlhUTFNNkdnS2xVM0QyWllHYUZGNlVPc01NSnhzNG1EYzBxc2FHVGJnQTI2dzI1RkFiOWx4NUJjdU1YQnpaX3lzVmQ2RFRnVG9lWkhRUlZDbXJJVkpTU25PMWY1b2hPRXV1S040blNXbndzMzVrRW9ZRTBMejBKMnE0MXNCUURabk1OSWpkMVlXbHF1M2w4Nlhxd2RFYw?oc=5",
-      "source_name": "Bloomberg Law News",
-      "source_type": "news",
-      "published_at": "2026-11-04T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "宏观观点",
-        "assets": [
-          "TRUMP"
-        ],
-        "narratives": [
-          "Meme/情绪热点",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 TRUMP（Meme/情绪热点 / 宏观/政经周期）：Trump-Backed ‘American’ Crypto Pitch Draws Heat From Justin Sun",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 78471.9,
-        "btc_ret_24h": 2.44,
-        "btc_ret_7d": -5.72,
-        "trx_entry": 0.3189,
-        "trx_ret_24h": -0.06,
-        "trx_ret_7d": -0.53
-      }
-    },
-    {
-      "id": 268,
-      "fingerprint": "2c35283036f1b7644772e2a5",
-      "title": "Justin Sun seeks sanctions against World Liberty Financial over undisclosed UAE ties",
-      "content": "Justin Sun seeks sanctions against World Liberty Financial over undisclosed UAE ties Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wWHFaYmc5MmlQR1BnTVFmYjhMVjhUcDA2bFAwVnZ2ZkJjSGlnODdwdVc5TU83dElZdHk1MmFMTEltSElPTjZxNG5IQXYwUm1sR2wzNy16QlhOYlBTeDlfam4xSnlWZW9qYVpqWmpyQkxyUzNCWFRmQTctYVU?oc=5",
-      "source_name": "Crypto Briefing",
-      "source_type": "news",
-      "published_at": "2026-11-03T15:23:42Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun seeks sanctions against World Liberty Financial over undisclosed UAE ties",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 77606.2,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.32,
-        "trx_entry": 0.3242,
-        "trx_ret_24h": -1.39,
-        "trx_ret_7d": -1.94
       }
     }
   ]
