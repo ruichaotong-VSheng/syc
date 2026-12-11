@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-11T17:09:46Z",
+    "generated_at": "2026-12-11T20:55:53Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 9,
+    "recent_24h_count": 10,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -80,40 +80,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46926.0,
-        "change_24h_pct": -1.37,
+        "price_usd": 46556.2,
+        "change_24h_pct": -1.62,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T17:09:40Z"
+        "updated_at": "2026-12-11T20:55:49Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1447.73,
-        "change_24h_pct": -1.62,
+        "price_usd": 1437.81,
+        "change_24h_pct": -1.87,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T17:09:41Z"
+        "updated_at": "2026-12-11T20:55:49Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.295e-06,
-        "change_24h_pct": -0.51,
+        "price_usd": 1.302e-06,
+        "change_24h_pct": 0.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T17:09:42Z"
+        "updated_at": "2026-12-11T20:55:50Z"
       },
       {
         "symbol": "TRX",
         "price_usd": 0.2687,
-        "change_24h_pct": -0.48,
+        "change_24h_pct": -0.37,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T17:09:41Z"
+        "updated_at": "2026-12-11T20:55:50Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-11T17:09:46Z",
+      "generated_at": "2026-12-11T20:55:53Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
+      "matured_24h_count": 236,
       "matured_7d_count": 195,
-      "verdict": "已完成 237 条 24h 样本与 195 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 30.4%（均值 -1.94%），BTC 7d 胜率 21.7%（均值 -4.40%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "verdict": "已完成 236 条 24h 样本与 195 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 30.4%（均值 -1.94%），BTC 7d 胜率 21.7%（均值 -4.40%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -146,16 +146,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 181,
+          "sample_24h": 180,
           "sample_7d": 149,
-          "trx_win_rate_24h": 38.1,
-          "trx_avg_ret_24h": -0.52,
+          "trx_win_rate_24h": 38.3,
+          "trx_avg_ret_24h": -0.51,
           "trx_win_rate_7d": 24.8,
-          "trx_avg_ret_7d": -3.09,
-          "btc_win_rate_24h": 40.3,
+          "trx_avg_ret_7d": -3.1,
+          "btc_win_rate_24h": 40.6,
           "btc_avg_ret_24h": -1.38,
           "btc_win_rate_7d": 20.1,
-          "btc_avg_ret_7d": -7.41
+          "btc_avg_ret_7d": -7.39
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -175,6 +175,44 @@
     }
   },
   "items": [
+    {
+      "id": 11585,
+      "fingerprint": "30fdc30e5d9a31a1c7f2ee91",
+      "title": "谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存",
+      "content": "谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaFFucnBBTkFkUUR2c2RvdDhwMjNmQkw5di1QZEkySmJZZmpZbGVTMWFyT2dwVTBvNURoSXc0czczcElkSFpicVR0YmNtMEdMczdnX1p5VXR4X0pCMWRhN0lFcUlSdEVKNDMxVThCeTFvdlU?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-11T14:59:03Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-11T20:55:37Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-11T20:55:50Z"
+      },
+      "backtest": {
+        "btc_entry": 46648.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2688,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 11425,
       "fingerprint": "4c4b18c0fcc0a5afcb23b21b",
@@ -2646,10 +2684,10 @@
       "backtest": {
         "btc_entry": 45486.0,
         "btc_ret_24h": -5.28,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 2.36,
         "trx_entry": 0.266,
         "trx_ret_24h": -4.06,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.02
       }
     },
     {
@@ -5933,48 +5971,6 @@
         "trx_entry": 0.3091,
         "trx_ret_24h": -1.33,
         "trx_ret_7d": -1.16
-      }
-    },
-    {
-      "id": 228,
-      "fingerprint": "556d9a1c213ed49bbd144ccd",
-      "title": "Yi Lihua: Justin Sun Is Bearish on Nasdaq and Bitcoin, Says AI Stock Sell-Off May Mark a Future Peak",
-      "content": "Yi Lihua: Justin Sun Is Bearish on Nasdaq and Bitcoin, Says AI Stock Sell-Off May Mark a Future Peak TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOUdWVVk4bjBQZ2FuSWdDdUpiUHZBbVFIU25LY3pmOFJsMmhkSjhJcWRZWV9fdTRBTWFXem1RcTNiTklIdllqZUZCYnlMRExmeVl1RmhyY0V4dXYyZlgxb1hTWUVQaDNjZjZUbHFRUmFPNFpLT1AtNFdxZ2MwbzlmbHJmZ0JYQXJ5WnE5R0hObUlibU9XSUlHdy1Bd1djUFNZdjBlLTIyY3dyWEtHNWttRWtYU3NEb2ZMcFlqbnZ0NzAzVUNETW9LYXFmbFVySmd5Zm54a2pFQm9KMDBuUGxvanhRZGJlUU1xRC1RS2xvZUVKN0k?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-14T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 49,
-        "speech_type": "市场预判",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [
-          "AI/智能体",
-          "RWA/美股合规",
-          "交易所/资金动向"
-        ],
-        "summary": "[市场预判] 围绕 BTC（AI/智能体 / RWA/美股合规）：Yi Lihua: Justin Sun Is Bearish on Nasdaq and Bitcoin, Says AI Stock Sell-Off May Mark a F…",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 67277.3,
-        "btc_ret_24h": -2.86,
-        "btc_ret_7d": -13.48,
-        "trx_entry": 0.313,
-        "trx_ret_24h": -1.25,
-        "trx_ret_7d": -3.07
       }
     }
   ]
