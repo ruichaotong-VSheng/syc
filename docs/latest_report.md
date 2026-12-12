@@ -1,9 +1,9 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-12 17:09 (UTC+8)
+- **更新时间**：2026-12-12 20:49 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**52 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `11` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `5` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
@@ -27,13 +27,13 @@
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 235 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.6%（均值 -1.49%），BTC 7d 胜率 26.9%（均值 -3.57%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。
+> 已完成 239 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.6%（均值 -1.49%），BTC 7d 胜率 26.9%（均值 -3.57%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
-| 先行看多 / 预判信号 | 32/26 | 34.4% (+0.04%) | 34.6% (-1.49%) | 50.0% (-0.10%) | 26.9% (-3.57%) |
+| 先行看多 / 预判信号 | 33/26 | 36.4% (+0.08%) | 34.6% (-1.49%) | 51.5% (-0.03%) | 26.9% (-3.57%) |
 | 高调造势 / 亢奋极值 | 3/2 | 33.3% (+0.18%) | 50.0% (-0.03%) | 66.7% (-0.19%) | 0.0% (-2.54%) |
-| 中性生态 / 常规动态 | 179/143 | 40.2% (-0.47%) | 18.9% (-3.70%) | 43.0% (-1.32%) | 13.3% (-8.19%) |
+| 中性生态 / 常规动态 | 182/143 | 40.7% (-0.45%) | 17.5% (-3.83%) | 43.4% (-1.33%) | 14.0% (-8.27%) |
 | 争议辟谣 / 风险防御 | 21/20 | 9.5% (-0.60%) | 0.0% (-12.70%) | 52.4% (-0.10%) | 0.0% (-24.23%) |
 
 ## 三、最新发言时间线（按时间倒序）
@@ -116,77 +116,77 @@
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 14. [Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG5aakxLVzBJamZkUHB0UHRralA1aXNpRkR6YTlmakhDTy1WclFVOEVEelJkMTVzTkh5MlVnd2pOd0VEUnpZUkF6bVoxNzl0SWRIVWI2Yy1oejdKdC1kTzFRYk5CdGVqLWNpanhuWEZJYTh0cmxIODBUMXVzdnA1U2xXcjFjM0hs?oc=5)
+### 14. [孙宇晨魅力真大，感觉前女友曾颖还喜欢他](https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyLVI4ekxEUTk3Rlo4bFl0Q3F6dG41cUtDY3FZUnVsZEo0d296bjlCT3phckRsMEpJUWtVekVSdUJDUjJscURMV1BzSQ?oc=5)
+- **时间**：2026-12-11 15:44 (UTC+8) | **来源**：虎扑 (`news`) | **类型**：花边/非市场 | **情绪**：`neutral` (50/100)
+- **要点**：[花边/非市场] 孙宇晨魅力真大，感觉前女友曾颖还喜欢他
+- **市场提示**：非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。
+- **关联标的**：无明确单一标的
+
+### 15. [Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG5aakxLVzBJamZkUHB0UHRralA1aXNpRkR6YTlmakhDTy1WclFVOEVEelJkMTVzTkh5MlVnd2pOd0VEUnpZUkF6bVoxNzl0SWRIVWI2Yy1oejdKdC1kTzFRYk5CdGVqLWNpanhuWEZJYTh0cmxIODBUMXVzdnA1U2xXcjFjM0hs?oc=5)
 - **时间**：2026-12-11 15:10 (UTC+8) | **来源**：Kriptofoni (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 15. [Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0luaEFkNXpKc1J1OERad3BtQVZ6dlJoeF9za2Z2RlBJNUE5Y3pnUmRVdnVuSEpyRkdHM1NSUVV3VmJVMmFRMldIQkczYjhkTE9UaWM3Z29OMlpaN1pxX21VWjItUXhDZVZSclY5a2I2QXRRUWVmdHJQeGotSWM0QTlXNWV3WVdPaGRRNEwxaER1elZzaThnSlRXTy0?oc=5)
+### 16. [Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0luaEFkNXpKc1J1OERad3BtQVZ6dlJoeF9za2Z2RlBJNUE5Y3pnUmRVdnVuSEpyRkdHM1NSUVV3VmJVMmFRMldIQkczYjhkTE9UaWM3Z29OMlpaN1pxX21VWjItUXhDZVZSclY5a2I2QXRRUWVmdHJQeGotSWM0QTlXNWV3WVdPaGRRNEwxaER1elZzaThnSlRXTy0?oc=5)
 - **时间**：2026-12-11 15:08 (UTC+8) | **来源**：Crypto News (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 16. [孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KR1FsYU14VUlYU1AwcEMwc1FBZ3JUVDNpbFlUN0QzdEYyc084N1JfZnZ1c1BvRHdpQ0tabV9fZlhKUGY2WWoyNUdBc1l4bGxPZTNUYmVHY1RYOGdZ?oc=5)
+### 17. [孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KR1FsYU14VUlYU1AwcEMwc1FBZ3JUVDNpbFlUN0QzdEYyc084N1JfZnZ1c1BvRHdpQ0tabV9fZlhKUGY2WWoyNUdBc1l4bGxPZTNUYmVHY1RYOGdZ?oc=5)
 - **时间**：2026-12-11 13:13 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 加密市场整体（稳定币/支付 / 监管/法律博弈）：孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 17. [Justin Sun Donates $150K to Chinese Chef Jacky Liang’s GoFundMe](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3I4blhIUWI5VTRxd080WEN4cTB4XzJsSmVBVjZWT2Y4LWNHX0ItMnhaVGt5bXRJNlZCR0NOa1o3Zk5tekZHUnNiNzNVcllGck1TTS1ZX2QydTdKU1ZKZDFVUE9NaGttWFBjcklBN3gtZXhTY09fR1NTV2lWckw3cWdNSFdnUmQ1dVJDY3B6cTl4c3pJSjBkclRGR2w1QzJhbFE?oc=5)
+### 18. [Justin Sun Donates $150K to Chinese Chef Jacky Liang’s GoFundMe](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3I4blhIUWI5VTRxd080WEN4cTB4XzJsSmVBVjZWT2Y4LWNHX0ItMnhaVGt5bXRJNlZCR0NOa1o3Zk5tekZHUnNiNzNVcllGck1TTS1ZX2QydTdKU1ZKZDFVUE9NaGttWFBjcklBN3gtZXhTY09fR1NTV2lWckw3cWdNSFdnUmQ1dVJDY3B6cTl4c3pJSjBkclRGR2w1QzJhbFE?oc=5)
 - **时间**：2026-12-10 20:37 (UTC+8) | **来源**：The Crypto Times (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun Donates $150K to Chinese Chef Jacky Liang’s GoFundMe
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 18. [PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用](https://www.panewslab.com/zh/articles/01a25f2f-aa57-7027-9e1e-b5d9344d67fb)
+### 19. [PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用](https://www.panewslab.com/zh/articles/01a25f2f-aa57-7027-9e1e-b5d9344d67fb)
 - **时间**：2026-12-10 17:30 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`neutral` (53/100)
 - **要点**：[市场预判] 围绕 BTC、ETH、TRX、USDT（稳定币/支付 / AI/智能体）：PA日报 | Upbit宣布完成比特币冷钱包迁移；京东科技正基于Avalanche开发并测试各类企业级应用
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（BTC/ETH/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC` `$ETH` `$TRX` `$USDT` `$BNB`
 
-### 19. [孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuR0lvN0hCZmhKMXpuUXNtbUV0YzVPbFdsQkVvb2JjSW84T2FPZl9Del9xc1RRQjVCa0k4czRCd1dvcVBlZ3o0MHhyeHpwT2RNaTdETjFyaVVRV1l6azEzT3Z1TQ?oc=5)
+### 20. [孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuR0lvN0hCZmhKMXpuUXNtbUV0YzVPbFdsQkVvb2JjSW84T2FPZl9Del9xc1RRQjVCa0k4czRCd1dvcVBlZ3o0MHhyeHpwT2RNaTdETjFyaVVRV1l6azEzT3Z1TQ?oc=5)
 - **时间**：2026-12-10 17:18 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨捐15 万美金居首，梁杰财家属筹款近800 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 20. [熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？](https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81)
+### 21. [熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？](https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81)
 - **时间**：2026-12-10 14:43 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场预判 | **情绪**：`bullish` (71/100)
 - **要点**：[市场预判] 围绕 BTC、ETH、USDT、SOL（稳定币/支付 / Meme/情绪热点）：熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？
 - **市场提示**：先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。
 - **关联标的**：`$BTC` `$ETH` `$USDT` `$SOL` `$BNB`
 
-### 21. [孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份](https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81)
+### 22. [孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份](https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81)
 - **时间**：2026-12-10 13:25 (UTC+8) | **来源**：PANews (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 TRX（监管/法律博弈）：孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRX`
 
-### 22. [孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5)
+### 23. [孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5)
 - **时间**：2026-12-10 12:16 (UTC+8) | **来源**：文学城 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 23. [孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元](https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5)
+### 24. [孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元](https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5)
 - **时间**：2026-12-10 11:01 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 24. [孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SaGlzdUwwM1pMQXNmc0xMMndrM0lKenpTYjRsN1lnYnZYOGZGLWhLdDNZRUJTMUI2VEdqWVF2LWdxNWV4Y2swaFJQSGdSSS1pRWw0WV9mcXdJSWwx?oc=5)
+### 25. [孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SaGlzdUwwM1pMQXNmc0xMMndrM0lKenpTYjRsN1lnYnZYOGZGLWhLdDNZRUJTMUI2VEdqWVF2LWdxNWV4Y2swaFJQSGdSSS1pRWw0WV9mcXdJSWwx?oc=5)
 - **时间**：2026-12-10 03:42 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：团队已联系 RoofKorean7，将公布 Jacky Day 行程
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
-
-### 25. [Justin Sun’s dad sells TRON Inc. shares to BiT Global shareholder](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzR1UTJkVm1FRnJUb0JGQlFkYVVlRUo0OGNjTmcyWi00UUFla3ZybDVJSHh0MkE1VGxkUXhZSUdIc2IxTWFvZlRhOGtSUlBURzUxampMcGJhcjlScS1hQkJ4UUJuc1pwemRtdmtyc1JwN24yVHBNWm5fOS1MQnBySG9WLVVRM1FNNXRDM0dUR29rZFlvUE5JV1ZSZ3Y5OFRTX29r?oc=5)
-- **时间**：2026-12-10 02:28 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
-- **要点**：[市场动态] 围绕 TRX（交易所/资金动向）：Justin Sun’s dad sells TRON Inc. shares to BiT Global shareholder
-- **市场提示**：中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
-- **关联标的**：`$TRX`
 
 ---
 *免责声明：本简报由 SunPulse 自动化采集并生成，仅用于信息聚合与市场情绪研究，不构成任何投资建议 (DYOR)。*

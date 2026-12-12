@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-12T09:09:29Z",
+    "generated_at": "2026-12-12T12:49:55Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 11,
+    "recent_24h_count": 5,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -81,52 +81,52 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47668.6,
-        "change_24h_pct": 2.61,
+        "price_usd": 47674.3,
+        "change_24h_pct": 2.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T09:09:25Z"
+        "updated_at": "2026-12-12T12:49:49Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1465.9,
-        "change_24h_pct": 1.92,
+        "price_usd": 1463.33,
+        "change_24h_pct": 0.88,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T09:09:26Z"
+        "updated_at": "2026-12-12T12:49:50Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2976e-06,
-        "change_24h_pct": -0.05,
+        "price_usd": 1.2996e-06,
+        "change_24h_pct": -0.18,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T09:09:27Z"
+        "updated_at": "2026-12-12T12:49:51Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2701,
-        "change_24h_pct": 0.07,
+        "price_usd": 0.2717,
+        "change_24h_pct": 0.77,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T09:09:26Z"
+        "updated_at": "2026-12-12T12:49:51Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-12T09:09:29Z",
+      "generated_at": "2026-12-12T12:49:55Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 235,
+      "matured_24h_count": 239,
       "matured_7d_count": 191,
-      "verdict": "已完成 235 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.6%（均值 -1.49%），BTC 7d 胜率 26.9%（均值 -3.57%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "verdict": "已完成 239 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.6%（均值 -1.49%），BTC 7d 胜率 26.9%（均值 -3.57%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 32,
+          "sample_24h": 33,
           "sample_7d": 26,
-          "trx_win_rate_24h": 34.4,
-          "trx_avg_ret_24h": 0.04,
+          "trx_win_rate_24h": 36.4,
+          "trx_avg_ret_24h": 0.08,
           "trx_win_rate_7d": 34.6,
           "trx_avg_ret_7d": -1.49,
-          "btc_win_rate_24h": 50.0,
-          "btc_avg_ret_24h": -0.1,
+          "btc_win_rate_24h": 51.5,
+          "btc_avg_ret_24h": -0.03,
           "btc_win_rate_7d": 26.9,
           "btc_avg_ret_7d": -3.57
         },
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 179,
+          "sample_24h": 182,
           "sample_7d": 143,
-          "trx_win_rate_24h": 40.2,
-          "trx_avg_ret_24h": -0.47,
-          "trx_win_rate_7d": 18.9,
-          "trx_avg_ret_7d": -3.7,
-          "btc_win_rate_24h": 43.0,
-          "btc_avg_ret_24h": -1.32,
-          "btc_win_rate_7d": 13.3,
-          "btc_avg_ret_7d": -8.19
+          "trx_win_rate_24h": 40.7,
+          "trx_avg_ret_24h": -0.45,
+          "trx_win_rate_7d": 17.5,
+          "trx_avg_ret_7d": -3.83,
+          "btc_win_rate_24h": 43.4,
+          "btc_avg_ret_24h": -1.33,
+          "btc_win_rate_7d": 14.0,
+          "btc_avg_ret_7d": -8.27
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -398,10 +398,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.11,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.15,
         "trx_ret_7d": null
       }
     },
@@ -434,10 +434,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.11,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.15,
         "trx_ret_7d": null
       }
     },
@@ -472,10 +472,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.11,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.15,
         "trx_ret_7d": null
       }
     },
@@ -510,10 +510,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.11,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.15,
         "trx_ret_7d": null
       }
     },
@@ -548,10 +548,10 @@
       },
       "backtest": {
         "btc_entry": 46946.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -590,10 +590,10 @@
       },
       "backtest": {
         "btc_entry": 46946.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -629,7 +629,7 @@
         "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": 0.04,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -667,7 +667,45 @@
         "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": 0.04,
+        "trx_ret_24h": 0.63,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 12990,
+      "fingerprint": "646c7361fa10a02af1713010",
+      "title": "孙宇晨魅力真大，感觉前女友曾颖还喜欢他",
+      "content": "孙宇晨魅力真大，感觉前女友曾颖还喜欢他 虎扑",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyLVI4ekxEUTk3Rlo4bFl0Q3F6dG41cUtDY3FZUnVsZEo0d296bjlCT3phckRsMEpJUWtVekVSdUJDUjJscURMV1BzSQ?oc=5",
+      "source_name": "虎扑",
+      "source_type": "news",
+      "published_at": "2026-12-11T07:44:06Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-12T12:49:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨魅力真大，感觉前女友曾颖还喜欢他",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-12T12:49:51Z"
+      },
+      "backtest": {
+        "btc_entry": 46946.3,
+        "btc_ret_24h": 1.54,
+        "btc_ret_7d": null,
+        "trx_entry": 0.27,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -705,7 +743,7 @@
         "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": 0.04,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -743,7 +781,7 @@
         "btc_ret_24h": 1.54,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": 0.04,
+        "trx_ret_24h": 0.63,
         "trx_ret_7d": null
       }
     },
@@ -2714,10 +2752,10 @@
       "backtest": {
         "btc_entry": 43465.2,
         "btc_ret_24h": 3.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 9.68,
         "trx_entry": 0.258,
         "trx_ret_24h": 0.74,
-        "trx_ret_7d": null
+        "trx_ret_7d": 5.31
       }
     },
     {
@@ -4238,6 +4276,51 @@
         "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-11T09:35:46Z"
+      },
+      "backtest": {
+        "btc_entry": 60460.6,
+        "btc_ret_24h": -3.9,
+        "btc_ret_7d": -22.78,
+        "trx_entry": 0.2991,
+        "trx_ret_24h": -1.17,
+        "trx_ret_7d": -12.0
+      }
+    },
+    {
+      "id": 13233,
+      "fingerprint": "9789e6d9f1967646ebee53f4",
+      "title": "Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Delistings",
+      "content": "Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Delistings Kriptofoni",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XNTlRb3M4UXNwOWhHRjVScEhzTFB0ZWRtN1dCZS1zcE1xWk9lblJiazdWcjR0czVyeHlMU1BiZWxYZ2E2X2I3ZUVIcjc3aGN1UEowaWtPYi14ZzVZUTdkbUNwVnBxWFBPX0pfQ2xR?oc=5",
+      "source_name": "Kriptofoni",
+      "source_type": "news",
+      "published_at": "2026-11-29T16:38:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T12:49:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "USD1",
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[宏观观点] 围绕 USD1、WLFI、TRUMP（稳定币/支付 / Meme/情绪热点）：Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Del…",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-12T12:49:51Z"
       },
       "backtest": {
         "btc_entry": 60460.6,
@@ -5912,78 +5995,6 @@
         "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-09T00:50:43Z"
-      },
-      "backtest": {
-        "btc_entry": 61430.2,
-        "btc_ret_24h": -1.63,
-        "btc_ret_7d": -3.34,
-        "trx_entry": 0.3073,
-        "trx_ret_24h": 0.23,
-        "trx_ret_7d": -3.19
-      }
-    },
-    {
-      "id": 6006,
-      "fingerprint": "6612800e035bdc1d4a4e8ab4",
-      "title": "嘲讽刘强东，孙宇晨翻车了",
-      "content": "嘲讽刘强东，孙宇晨翻车了 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOV9COEltV1VaZ1pPZ0k4amJMQ044TjVzVDl6WlhPR2Mxa0s1Nk41bVQtWlF4SE0yZzFPVEM0UnhOREpxVU1zS2l0cVVlOGFJSmdQLVhlWUQwR3RfTFE4NV9QTzlWUWJGYXpRZEtPdzZ1NkpZSjV2R0dzZXVadlAwSFp4VU1qaE5V?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-11-23T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：嘲讽刘强东，孙宇晨翻车了",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 61430.2,
-        "btc_ret_24h": -1.63,
-        "btc_ret_7d": -3.34,
-        "trx_entry": 0.3073,
-        "trx_ret_24h": 0.23,
-        "trx_ret_7d": -3.19
-      }
-    },
-    {
-      "id": 5966,
-      "fingerprint": "e6d1bb85594fce39b88e3a53",
-      "title": "自不量力！孙宇晨嘲讽刘强东，被骂到道歉",
-      "content": "自不量力！孙宇晨嘲讽刘强东，被骂到道歉 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OR2Q0ZWl5bl9qQVVYbmZhVXpRakV3WjA0bzBzNzZiRUV0X0JGbWszRlVTVDNON0dUeVlHN0pHcFJNQ2VKR2x2N2xpQnY?oc=5",
-      "source_name": "凤凰网",
-      "source_type": "news",
-      "published_at": "2026-11-23T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：自不量力！孙宇晨嘲讽刘强东，被骂到道歉",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
         "btc_entry": 61430.2,
