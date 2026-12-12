@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-11T20:55:53Z",
+    "generated_at": "2026-12-12T00:57:40Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 10,
+    "recent_24h_count": 14,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 6
+        "count": 8
       },
       {
         "name": "BTC",
@@ -45,18 +45,18 @@
     "top_narratives": [
       {
         "name": "花边/舆论噪音",
-        "count": 12
+        "count": 9
       },
       {
         "name": "监管/法律博弈",
-        "count": 4
-      },
-      {
-        "name": "宏观/政经周期",
-        "count": 4
+        "count": 5
       },
       {
         "name": "稳定币/支付",
+        "count": 5
+      },
+      {
+        "name": "宏观/政经周期",
         "count": 4
       },
       {
@@ -80,54 +80,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46556.2,
-        "change_24h_pct": -1.62,
+        "price_usd": 47189.7,
+        "change_24h_pct": -0.38,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T20:55:49Z"
+        "updated_at": "2026-12-12T00:57:35Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1437.81,
-        "change_24h_pct": -1.87,
+        "price_usd": 1452.32,
+        "change_24h_pct": -0.82,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T20:55:49Z"
+        "updated_at": "2026-12-12T00:57:35Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.302e-06,
-        "change_24h_pct": 0.06,
+        "change_24h_pct": 0.2,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T20:55:50Z"
+        "updated_at": "2026-12-12T00:57:36Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2687,
-        "change_24h_pct": -0.37,
+        "price_usd": 0.2682,
+        "change_24h_pct": -0.22,
         "source": "Gate.io",
-        "updated_at": "2026-12-11T20:55:50Z"
+        "updated_at": "2026-12-12T00:57:36Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-11T20:55:53Z",
+      "generated_at": "2026-12-12T00:57:40Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 236,
-      "matured_7d_count": 195,
-      "verdict": "已完成 236 条 24h 样本与 195 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 30.4%（均值 -1.94%），BTC 7d 胜率 21.7%（均值 -4.40%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 232,
+      "matured_7d_count": 191,
+      "verdict": "已完成 232 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 29.2%（均值 -1.93%），BTC 7d 胜率 20.8%（均值 -4.36%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 31,
-          "sample_7d": 23,
-          "trx_win_rate_24h": 32.3,
-          "trx_avg_ret_24h": 0.01,
-          "trx_win_rate_7d": 30.4,
-          "trx_avg_ret_7d": -1.94,
-          "btc_win_rate_24h": 48.4,
-          "btc_avg_ret_24h": -0.16,
-          "btc_win_rate_7d": 21.7,
-          "btc_avg_ret_7d": -4.4
+          "sample_24h": 32,
+          "sample_7d": 24,
+          "trx_win_rate_24h": 34.4,
+          "trx_avg_ret_24h": 0.04,
+          "trx_win_rate_7d": 29.2,
+          "trx_avg_ret_7d": -1.93,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": -0.1,
+          "btc_win_rate_7d": 20.8,
+          "btc_avg_ret_7d": -4.36
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -146,35 +146,73 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 180,
-          "sample_7d": 149,
-          "trx_win_rate_24h": 38.3,
-          "trx_avg_ret_24h": -0.51,
-          "trx_win_rate_7d": 24.8,
-          "trx_avg_ret_7d": -3.1,
-          "btc_win_rate_24h": 40.6,
-          "btc_avg_ret_24h": -1.38,
-          "btc_win_rate_7d": 20.1,
-          "btc_avg_ret_7d": -7.39
+          "sample_24h": 177,
+          "sample_7d": 146,
+          "trx_win_rate_24h": 39.5,
+          "trx_avg_ret_24h": -0.46,
+          "trx_win_rate_7d": 20.5,
+          "trx_avg_ret_7d": -3.51,
+          "btc_win_rate_24h": 41.8,
+          "btc_avg_ret_24h": -1.37,
+          "btc_win_rate_7d": 15.8,
+          "btc_avg_ret_7d": -7.94
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 22,
-          "sample_7d": 21,
-          "trx_win_rate_24h": 9.1,
-          "trx_avg_ret_24h": -0.76,
-          "trx_win_rate_7d": 14.3,
-          "trx_avg_ret_7d": -10.28,
-          "btc_win_rate_24h": 45.5,
-          "btc_avg_ret_24h": -0.39,
-          "btc_win_rate_7d": 14.3,
-          "btc_avg_ret_7d": -20.45
+          "sample_24h": 20,
+          "sample_7d": 19,
+          "trx_win_rate_24h": 10.0,
+          "trx_avg_ret_24h": -0.66,
+          "trx_win_rate_7d": 5.3,
+          "trx_avg_ret_7d": -11.67,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": -0.27,
+          "btc_win_rate_7d": 5.3,
+          "btc_avg_ret_7d": -22.65
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 12148,
+      "fingerprint": "36791344dc9c1654949864a8",
+      "title": "Justin Sun and WLFI CEO Clash Over Court Ruling",
+      "content": "Justin Sun and WLFI CEO Clash Over Court Ruling CryptoNinjas",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSW5FenljSVNHUmI3U2Qzekx6MVpyTUhXSDZlVWR5TkZ2TDJkTDRJUDM4OGkzaFl6SnRVak1EZ1FpUkxaNjE5UHctNTlrR3M5WXBKYnBiYnN4WTlTRVdUYlZNWm54RzFkY3RzdVFvRFl0OWlod214aU5LZlFJOFZHZEpJYlcxaUstMHfSAY8BQVVfeXFMUEU5SFV0V09UTThVcjVCcXNMMWYzRi01M25CVGlzb3g5SF93dWVObXpoODNiNWJMUXBqMlB4ejVybF9hNndsWndWS2dzWkJ0SDN1VmZUT3BxMTdRTGtINUZUNXBGVVFrM1VYaHNOa3JsV0NpcmtOM0VaZnU2QTZZbmtRTEQ2Z0Z6cmZFRlNKS3c?oc=5",
+      "source_name": "CryptoNinjas",
+      "source_type": "news",
+      "published_at": "2026-12-11T16:02:42Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T00:57:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and WLFI CEO Clash Over Court Ruling",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-12T00:57:37Z"
+      },
+      "backtest": {
+        "btc_entry": 46648.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2688,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 11585,
       "fingerprint": "30fdc30e5d9a31a1c7f2ee91",
@@ -242,6 +280,80 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-11T17:09:42Z"
+      },
+      "backtest": {
+        "btc_entry": 46706.6,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2687,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 12133,
+      "fingerprint": "7be70b273bf2e9d21cb3312d",
+      "title": "Justin Sun and WLFI Clash Over Court Ruling",
+      "content": "Justin Sun and WLFI Clash Over Court Ruling FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXS0ZDY05SaUJYSHFWb2xDcFFTbnZ5X3c5Sk10aVA0X2dsVVJjNm54TzZPV0h3MzRldnp5aWFjaHZ4V29XenBMTXhWM3NEYV9zLVo5VVZtejFYaUZLaUs2N1B1bjZtYUZ0YTdQR2pUT2t6SjdHdEhQYw?oc=5",
+      "source_name": "FinanceFeeds",
+      "source_type": "news",
+      "published_at": "2026-12-11T13:15:47Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T00:57:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and WLFI Clash Over Court Ruling",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-12T00:57:37Z"
+      },
+      "backtest": {
+        "btc_entry": 46706.6,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2687,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 12130,
+      "fingerprint": "9c6e8f869f8aaded5f67b83c",
+      "title": "Justin Sun and World Liberty clash again as both sides disagree on court ruling",
+      "content": "Justin Sun and World Liberty clash again as both sides disagree on court ruling Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNTV0S1FMbzBodkFMd3dKOVotdy1GV3lUWlh1d255WEdVYk1GU1dycjNDa2NSdTJUclMtYTctek5ZNWZhenpqc1JMM2JIYTktWmVSZWdfZXlMTVZfaWZuSVA5enk0R0Y1YjZOVld3NWZIOV9nd2hxRnhLMFVtb1k?oc=5",
+      "source_name": "Cryptopolitan",
+      "source_type": "news",
+      "published_at": "2026-12-11T11:01:33Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T00:57:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun and World Liberty clash again as both sides disagree on court ruling",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-12T00:57:37Z"
       },
       "backtest": {
         "btc_entry": 46706.6,
@@ -554,6 +666,45 @@
         "btc_ret_24h": null,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 11938,
+      "fingerprint": "6496e8009854ec898c39837d",
+      "title": "孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉",
+      "content": "孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉 CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KR1FsYU14VUlYU1AwcEMwc1FBZ3JUVDNpbFlUN0QzdEYyc084N1JfZnZ1c1BvRHdpQ0tabV9fZlhKUGY2WWoyNUdBc1l4bGxPZTNUYmVHY1RYOGdZ?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-11T05:13:40Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-12T00:57:23Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [],
+        "narratives": [
+          "稳定币/支付",
+          "监管/法律博弈"
+        ],
+        "summary": "[生态发布] 围绕 加密市场整体（稳定币/支付 / 监管/法律博弈）：孙宇晨：联邦法官责令 World Liberty 支付部分费用，其已在加州州法院重诉",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-12T00:57:37Z"
+      },
+      "backtest": {
+        "btc_entry": 46298.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2692,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -2684,10 +2835,10 @@
       "backtest": {
         "btc_entry": 45486.0,
         "btc_ret_24h": -5.28,
-        "btc_ret_7d": 2.36,
+        "btc_ret_7d": 3.25,
         "trx_entry": 0.266,
         "trx_ret_24h": -4.06,
-        "trx_ret_7d": 1.02
+        "trx_ret_7d": 0.64
       }
     },
     {
@@ -4255,6 +4406,50 @@
       }
     },
     {
+      "id": 12137,
+      "fingerprint": "001485f63790bce5e08f8766",
+      "title": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
+      "content": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVRibk9DNXBPelJaNjltV19BaTV2YXU5cGs5MlJrX1hNWXNTb0luQWt1dlFzNzYyb3ItWEpCXzN2N1hQUG5LbkVUNEJ6OTJ1VldEMDlhYmVBYUNBWDZ4NDR6RVJmdHNOckY5eENBcnVTLUw2Q3lFc2pZUjZ6MVkxaUYxZzRrNEJmZ3BNQTJWQnpWa05HRDdJazQ4YVExWWFB?oc=5",
+      "source_name": "Bitcoin News",
+      "source_type": "news",
+      "published_at": "2026-11-28T22:30:20Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T00:57:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 42,
+        "speech_type": "宏观观点",
+        "assets": [
+          "BTC",
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "监管/法律博弈",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 BTC、WLFI、TRUMP（Meme/情绪热点 / 监管/法律博弈）：Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（BTC/WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-12T00:57:37Z"
+      },
+      "backtest": {
+        "btc_entry": 59295.8,
+        "btc_ret_24h": 1.92,
+        "btc_ret_7d": -25.54,
+        "trx_entry": 0.2992,
+        "trx_ret_24h": -0.37,
+        "trx_ret_7d": -13.87
+      }
+    },
+    {
       "id": 591,
       "fingerprint": "b3878f0f376f6d39e33c48e9",
       "title": "WLFI Loses Half Its Value as Justin Sun Alleges Investor Fraud",
@@ -4852,6 +5047,44 @@
         "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-07T05:00:33Z"
+      },
+      "backtest": {
+        "btc_entry": 59236.0,
+        "btc_ret_24h": -0.25,
+        "btc_ret_7d": -26.62,
+        "trx_entry": 0.3006,
+        "trx_ret_24h": -0.96,
+        "trx_ret_7d": -14.17
+      }
+    },
+    {
+      "id": 12151,
+      "fingerprint": "fc708911001100748f8a7a63",
+      "title": "Justin Sun Was 10 Minutes Too Late to Save FTX, Former COO Reveals",
+      "content": "Justin Sun Was 10 Minutes Too Late to Save FTX, Former COO Reveals BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Z09LWHFPTHREeVRuOFo2MVQzNEFfSWRpeFBBNzZRbEd6SVlFYndUR1d4OWp0bUtzaEpwN3FWOWpNVl8zaEFqTmlsTWZoUl9Gc1AtamNuQnhOV01NRFJRR1I2M3RMaEhRVnc?oc=5",
+      "source_name": "BeInCrypto",
+      "source_type": "news",
+      "published_at": "2026-11-28T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-12T00:57:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun Was 10 Minutes Too Late to Save FTX, Former COO Reveals",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-12T00:57:37Z"
       },
       "backtest": {
         "btc_entry": 59236.0,
@@ -5712,56 +5945,20 @@
       }
     },
     {
-      "id": 8787,
-      "fingerprint": "68d7502970775324f0598fbf",
-      "title": "孙宇晨嘲讽京东后道歉，称市值高不代表有价值",
-      "content": "孙宇晨嘲讽京东后道歉，称市值高不代表有价值 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QbWhsSjRCWERJSjEyczBlYVY0MGJvM1huTEhwdHB2aFA2MUxvaWtCdDB1QmZkcDkwMERBVEt5ZnhoNTY4aXI4RzhFZ3B1OFQ0bExmeTUxN0MtWXFEY3FpaGdSdFZNRU5YaFRNWkR3?oc=5",
-      "source_name": "新浪财经",
+      "id": 12043,
+      "fingerprint": "9a954801bfd1b4f26816d19f",
+      "title": "孙宇晨嘲讽京东“市值快没波场高”，被网友骂到滑跪道歉",
+      "content": "孙宇晨嘲讽京东“市值快没波场高”，被网友骂到滑跪道歉 QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOM2wtY25yUDdLUWlnRjFsUG5wTUhfN3Z1bkFRdExKMEstODhDNUg1ZUtmM3Z2NGNERTM4ZDJaeTQxS1dPSW54cHFfY2hBUVJkYlJhZTVB?oc=5",
+      "source_name": "QQ News",
       "source_type": "news",
-      "published_at": "2026-11-19T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-10T13:20:16Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨嘲讽京东后道歉，称市值高不代表有价值",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-10T13:20:30Z"
-      },
-      "backtest": {
-        "btc_entry": 63947.9,
-        "btc_ret_24h": -3.34,
-        "btc_ret_7d": -5.06,
-        "trx_entry": 0.3127,
-        "trx_ret_24h": -1.85,
-        "trx_ret_7d": -2.94
-      }
-    },
-    {
-      "id": 128,
-      "fingerprint": "d28423a953c4fe8ba2c8f513",
-      "title": "京东市值420亿美元，养活90万员工，孙宇晨高调开炮：没有波场高，波场员工500人",
-      "content": "京东市值420亿美元，养活90万员工，孙宇晨高调开炮：没有波场高，波场员工500人 news.qq.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HOU8yUkc0UmNSRl90TU5MdnkxRkVwbGdMUXBBVy1hc29qd0JPbVYyRFZsdnY5THRyYm1aekc3ZUYwb0tDNjQyQkVQcUt5RTJSbTR3SkxR?oc=5",
-      "source_name": "news.qq.com",
-      "source_type": "news",
-      "published_at": "2026-11-18T12:24:18Z",
+      "published_at": "2026-11-20T08:00:00Z",
       "language": "zh",
       "author": "Justin Sun / 孙宇晨",
       "raw_meta": {
         "feed": "Google News 中文 · 市场观点专题"
       },
-      "collected_at": "2026-12-06T09:52:46Z",
+      "collected_at": "2026-12-12T00:57:23Z",
       "analysis": {
         "engine": "rule",
         "sentiment_label": "neutral",
@@ -5771,206 +5968,18 @@
           "TRX"
         ],
         "narratives": [],
-        "summary": "[市场动态] 围绕 TRX（综合行业动态）：京东市值420亿美元，养活90万员工，孙宇晨高调开炮：没有波场高，波场员工500人",
+        "summary": "[市场动态] 围绕 TRX（综合行业动态）：孙宇晨嘲讽京东“市值快没波场高”，被网友骂到滑跪道歉",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
+        "analyzed_at": "2026-12-12T00:57:37Z"
       },
       "backtest": {
-        "btc_entry": 63122.7,
-        "btc_ret_24h": -0.04,
-        "btc_ret_7d": -7.58,
-        "trx_entry": 0.3094,
-        "trx_ret_24h": 0.13,
-        "trx_ret_7d": -1.91
-      }
-    },
-    {
-      "id": 36,
-      "fingerprint": "c70a4702e2288a9b063efa9c",
-      "title": "500人VS 90万员工！孙宇晨碰瓷京东，一场失败的流量套利",
-      "content": "500人VS 90万员工！孙宇晨碰瓷京东，一场失败的流量套利 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04T3BEYmpZejJGb0g5ajM1bW9YbW43cWh2aXFPcjE0eGYwTTRBYUM5QUFINFp2VzR3WjZhZ1BqcUJwZEFnR2lJRDhvV0VaOXlH?oc=5",
-      "source_name": "雪球",
-      "source_type": "news",
-      "published_at": "2026-11-18T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：500人VS 90万员工！孙宇晨碰瓷京东，一场失败的流量套利",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 64234.3,
-        "btc_ret_24h": -0.45,
-        "btc_ret_7d": -8.71,
-        "trx_entry": 0.31,
-        "trx_ret_24h": 0.87,
-        "trx_ret_7d": -0.68
-      }
-    },
-    {
-      "id": 227,
-      "fingerprint": "5380ea1d30d8bd43200d5877",
-      "title": "Justin Sun Says TRON Will Pass JD.com on Market Cap",
-      "content": "Justin Sun Says TRON Will Pass JD.com on Market Cap Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TMzlfb244RG1VSU5nd19kMno0RWx4Wk9NVXotc0RNX3lYRXU5cjJ5anJtLTJGVWROal9yRkxOMFZwd1VjYW56a0o4Ti1XOVRYVWU5ZUFYcDVBQQ?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-11-17T13:49:47Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 TRX（综合行业动态）：Justin Sun Says TRON Will Pass JD.com on Market Cap",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 64114.0,
-        "btc_ret_24h": -1.55,
-        "btc_ret_7d": -6.85,
-        "trx_entry": 0.3079,
-        "trx_ret_24h": 0.49,
-        "trx_ret_7d": -0.23
-      }
-    },
-    {
-      "id": 5109,
-      "fingerprint": "a0da3794a70014a4b04cc6da",
-      "title": "Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Mathematics",
-      "content": "Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Mathematics The Block",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0dfb3hraW9Gb0VvZ1FtdHp1V1kzS3RQdV9hYlFGSkJsYTJ3UmRaTzJiQm84My04Y1VrQmhwakRhbmdUeW0zUElsWlF2eE4xVzlpeEFQWjVKd2NBT3g5cExiSWNWM1JCR1ZwZHMyM2hGQS1iN2xMa3lvRy1DMDJfc28tLWs5OTFQck42TXNGN0VTRlc2Q2Q2MVA2azlLREE0bUhoZDZyanNZNlNmU3Q0YjdRNEpOS1NjUjZOZ1pTMUItVmlmTUthYURYZ1l1cFdSbUI0Yy1fRzAxem5UTG50cw?oc=5",
-      "source_name": "The Block",
-      "source_type": "news",
-      "published_at": "2026-11-16T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-08T16:54:41Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 64,
-        "speech_type": "生态发布",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[生态发布] 围绕 加密市场整体（AI/智能体）：Justin Sun Prize Recognizes New Work on Two Erdős Problems, Highlighting AI's Role in Math…",
-        "market_hint": "偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-08T16:55:18Z"
-      },
-      "backtest": {
-        "btc_entry": 64450.9,
-        "btc_ret_24h": 0.84,
-        "btc_ret_7d": -4.69,
-        "trx_entry": 0.305,
-        "trx_ret_24h": 0.3,
-        "trx_ret_7d": 0.75
-      }
-    },
-    {
-      "id": 212,
-      "fingerprint": "cede9f7a3228a912e65652e6",
-      "title": "TRON to overtake JD.com? Justin Sun points to 500-person team",
-      "content": "TRON to overtake JD.com? Justin Sun points to 500-person team Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxSlQzTUNhcU9wWVJ5cU1lQU1IYXh0TXhPU29lbjc4aVBuZjJDaXl5OW1MdnkzRkRxenNrNno2c0o1Z0hsMExjYlpWRDVxSDVHZWRiNElObEpKeUwtMjNFTEpyVmdtbDVhdUhDUl9WSUFDX3c?oc=5",
-      "source_name": "Crypto News",
-      "source_type": "news",
-      "published_at": "2026-11-16T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 TRX（综合行业动态）：TRON to overtake JD.com? Justin Sun points to 500-person team",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 64450.9,
-        "btc_ret_24h": 0.84,
-        "btc_ret_7d": -4.69,
-        "trx_entry": 0.305,
-        "trx_ret_24h": 0.3,
-        "trx_ret_7d": 0.75
-      }
-    },
-    {
-      "id": 8975,
-      "fingerprint": "4a0810e1d0c8fe894b2bf0e0",
-      "title": "Justin Sun Expects a Drop in Bitcoin — Details of the One-Hour Meeting Have Emerged",
-      "content": "Justin Sun Expects a Drop in Bitcoin — Details of the One-Hour Meeting Have Emerged Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qU3NRc1dPdEdzckFSaEFlQldMbGh5RF8tNERIVV9lX2pIbFVPa0ZVUGZacjladE9xWldnaE5mNVhiMlEwVkQwa3YwakhqNDBqc0Iya1UwV08?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-11-15T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-10T13:20:17Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场预判",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [],
-        "summary": "[市场预判] 围绕 BTC（综合行业动态）：Justin Sun Expects a Drop in Bitcoin — Details of the One-Hour Meeting Have Emerged",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-10T13:20:30Z"
-      },
-      "backtest": {
-        "btc_entry": 65352.9,
-        "btc_ret_24h": -1.38,
-        "btc_ret_7d": -6.55,
-        "trx_entry": 0.3091,
-        "trx_ret_24h": -1.33,
-        "trx_ret_7d": -1.16
+        "btc_entry": 61814.3,
+        "btc_ret_24h": -5.83,
+        "btc_ret_7d": -0.25,
+        "trx_entry": 0.3069,
+        "trx_ret_24h": -1.14,
+        "trx_ret_7d": -0.75
       }
     }
   ]
