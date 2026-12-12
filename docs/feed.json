@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-12T12:49:55Z",
+    "generated_at": "2026-12-12T16:53:04Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 5,
+    "recent_24h_count": 3,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -49,7 +49,7 @@
       },
       {
         "name": "监管/法律博弈",
-        "count": 4
+        "count": 5
       },
       {
         "name": "稳定币/支付",
@@ -81,54 +81,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47674.3,
-        "change_24h_pct": 2.0,
+        "price_usd": 48021.9,
+        "change_24h_pct": 3.28,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T12:49:49Z"
+        "updated_at": "2026-12-12T16:52:59Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1463.33,
-        "change_24h_pct": 0.88,
+        "price_usd": 1467.75,
+        "change_24h_pct": 2.32,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T12:49:50Z"
+        "updated_at": "2026-12-12T16:53:00Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2996e-06,
-        "change_24h_pct": -0.18,
+        "price_usd": 1.3022e-06,
+        "change_24h_pct": 0.01,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T12:49:51Z"
+        "updated_at": "2026-12-12T16:53:01Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2717,
-        "change_24h_pct": 0.77,
+        "price_usd": 0.2727,
+        "change_24h_pct": 1.48,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T12:49:51Z"
+        "updated_at": "2026-12-12T16:53:01Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-12T12:49:55Z",
+      "generated_at": "2026-12-12T16:53:04Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 239,
-      "matured_7d_count": 191,
-      "verdict": "已完成 239 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.6%（均值 -1.49%），BTC 7d 胜率 26.9%（均值 -3.57%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 240,
+      "matured_7d_count": 192,
+      "verdict": "已完成 240 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.89%），BTC 7d 胜率 32.1%（均值 -2.52%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 33,
-          "sample_7d": 26,
+          "sample_7d": 28,
           "trx_win_rate_24h": 36.4,
-          "trx_avg_ret_24h": 0.08,
-          "trx_win_rate_7d": 34.6,
-          "trx_avg_ret_7d": -1.49,
+          "trx_avg_ret_24h": 0.09,
+          "trx_win_rate_7d": 39.3,
+          "trx_avg_ret_7d": -0.89,
           "btc_win_rate_24h": 51.5,
-          "btc_avg_ret_24h": -0.03,
-          "btc_win_rate_7d": 26.9,
-          "btc_avg_ret_7d": -3.57
+          "btc_avg_ret_24h": -0.0,
+          "btc_win_rate_7d": 32.1,
+          "btc_avg_ret_7d": -2.52
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 182,
-          "sample_7d": 143,
-          "trx_win_rate_24h": 40.7,
-          "trx_avg_ret_24h": -0.45,
-          "trx_win_rate_7d": 17.5,
-          "trx_avg_ret_7d": -3.83,
-          "btc_win_rate_24h": 43.4,
-          "btc_avg_ret_24h": -1.33,
-          "btc_win_rate_7d": 14.0,
-          "btc_avg_ret_7d": -8.27
+          "sample_24h": 183,
+          "sample_7d": 142,
+          "trx_win_rate_24h": 41.0,
+          "trx_avg_ret_24h": -0.43,
+          "trx_win_rate_7d": 16.9,
+          "trx_avg_ret_7d": -3.84,
+          "btc_win_rate_24h": 44.8,
+          "btc_avg_ret_24h": -1.24,
+          "btc_win_rate_7d": 14.8,
+          "btc_avg_ret_7d": -8.17
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,80 @@
     }
   },
   "items": [
+    {
+      "id": 13630,
+      "fingerprint": "3ee3772f4132ad2f7776ffe4",
+      "title": "为华裔厨师梁杰财家属筹款的活动已筹得超1200万美元",
+      "content": "PANews 12月12日消息，据《华盛顿邮报》报道，为在纽约布鲁克林地铁袭击事件中身亡的华裔厨师梁杰财发起的GoFundMe募款活动，已收到超过15.6万笔捐款，累计金额超过1200万美元，成为该平台2026年募款金额最高的项目，也是平台历史上金额排名前十的募款项目之一。 此次募款由梁杰财的表亲Jiming Wu发起，旨在帮助其家人，包括11岁的儿子和75岁的母亲。知名捐款者包括滑雪运动员谷爱凌，捐赠11.1111万美元；加密货币企业家孙宇晨捐赠15万美元，目前是该活动的最高单笔捐款者。梁杰财于11月25日遭遇袭击，12月4日不治身亡，目前已有3名青少年因涉嫌参与袭击被起诉。",
+      "url": "https://www.panewslab.com/zh/articles/01a26ae6-a8a4-7484-afd9-399ba346c010",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-12T15:37:11Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-12T16:52:50Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "回应辟谣",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：为华裔厨师梁杰财家属筹款的活动已筹得超1200万美元",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-12T16:53:01Z"
+      },
+      "backtest": {
+        "btc_entry": 48019.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2727,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 13347,
+      "fingerprint": "b452353dc1c56aaa948e1a3d",
+      "title": "孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴",
+      "content": "孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴 希望之声国际广播电台",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fRUdpaU5DMDFyeG4tazR0MGplbnlBaXRZOHlMUFJCSjVGMU5WN3FhZk1qd1B4LVVpMTRXdzd1YUxtSHAzR0VLb2MwMnVIQ2NF?oc=5",
+      "source_name": "希望之声国际广播电台",
+      "source_type": "news",
+      "published_at": "2026-12-12T13:20:29Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-12T16:52:48Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-12T16:53:01Z"
+      },
+      "backtest": {
+        "btc_entry": 48110.2,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2725,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 12640,
       "fingerprint": "86f70ac9ca6dd5561bc0d7ee",
@@ -245,10 +319,10 @@
       },
       "backtest": {
         "btc_entry": 46648.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.94,
         "btc_ret_7d": null,
         "trx_entry": 0.2688,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.45,
         "trx_ret_7d": null
       }
     },
@@ -283,10 +357,10 @@
       },
       "backtest": {
         "btc_entry": 46648.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.94,
         "btc_ret_7d": null,
         "trx_entry": 0.2688,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.45,
         "trx_ret_7d": null
       }
     },
@@ -322,10 +396,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -360,10 +434,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -398,10 +472,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": 2.11,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": 1.15,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -434,10 +508,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": 2.11,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": 1.15,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -472,10 +546,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": 2.11,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": 1.15,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -510,10 +584,10 @@
       },
       "backtest": {
         "btc_entry": 46706.6,
-        "btc_ret_24h": 2.11,
+        "btc_ret_24h": 3.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2687,
-        "trx_ret_24h": 1.15,
+        "trx_ret_24h": 1.41,
         "trx_ret_7d": null
       }
     },
@@ -2628,10 +2702,10 @@
       "backtest": {
         "btc_entry": 43209.1,
         "btc_ret_24h": 8.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.13,
         "trx_entry": 0.2551,
         "trx_ret_24h": 3.18,
-        "trx_ret_7d": null
+        "trx_ret_7d": 6.9
       }
     },
     {
@@ -2668,10 +2742,10 @@
       "backtest": {
         "btc_entry": 43209.1,
         "btc_ret_24h": 8.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.13,
         "trx_entry": 0.2551,
         "trx_ret_24h": 3.18,
-        "trx_ret_7d": null
+        "trx_ret_7d": 6.9
       }
     },
     {
@@ -2708,10 +2782,10 @@
       "backtest": {
         "btc_entry": 43209.1,
         "btc_ret_24h": 8.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.13,
         "trx_entry": 0.2551,
         "trx_ret_24h": 3.18,
-        "trx_ret_7d": null
+        "trx_ret_7d": 6.9
       }
     },
     {
@@ -5927,82 +6001,6 @@
         "trx_entry": 0.308,
         "trx_ret_24h": -0.03,
         "trx_ret_7d": -5.29
-      }
-    },
-    {
-      "id": 285,
-      "fingerprint": "f54bf91c427bd800b3db70dd",
-      "title": "Justin Sun urges Hyperliquid to offer HTX users fair wallet restriction reviews like MEXC users.",
-      "content": "Justin Sun urges Hyperliquid to offer HTX users fair wallet restriction reviews like MEXC users. Pluang",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQll5SC1lTFpUNmV4RDl6MXc4WWpaTVdFMUxXTmhsaHNVcGg4dnQ5ZHoxZm5RdXIyVkFJb0o2bVRXcVZSTC1JTVVWSS1pWU1yVGpRTmxyX2RzWGE4eVJRRzAwRVlHcDJpcXVEM0ZrWHJYeDFiM3hoWjhha1F4NXpFbGduOVhIZTg0Y2JiUHZLOC1pRkhuVnBNM3g1NA?oc=5",
-      "source_name": "Pluang",
-      "source_type": "news",
-      "published_at": "2026-11-24T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "HTX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 HTX（综合行业动态）：Justin Sun urges Hyperliquid to offer HTX users fair wallet restriction reviews like MEXC …",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（HTX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 60426.8,
-        "btc_ret_24h": -2.96,
-        "btc_ret_7d": 1.32,
-        "trx_entry": 0.308,
-        "trx_ret_24h": -0.03,
-        "trx_ret_7d": -5.29
-      }
-    },
-    {
-      "id": 5616,
-      "fingerprint": "4a63d66e4ba79fb33684694a",
-      "title": "孙宇晨奖拟提供200万美元奖励黎曼猜想两项研究成果，推动AI数学研究创新",
-      "content": "孙宇晨奖拟提供200万美元奖励黎曼猜想两项研究成果，推动AI数学研究创新 CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMkNLcTI4VjFaamdjWElRbWE5UjhQd0tQTDdwOXIxWXVSWmx1eVRLTk42U290azRsTlBqdF96X1NvN21wRjRva2xhR3pmMlBJMU5scVBhSWdNVmJpV0E?oc=5",
-      "source_name": "CSDN",
-      "source_type": "news",
-      "published_at": "2026-11-23T08:15:37Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T00:50:29Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：孙宇晨奖拟提供200万美元奖励黎曼猜想两项研究成果，推动AI数学研究创新",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-09T00:50:43Z"
-      },
-      "backtest": {
-        "btc_entry": 61430.2,
-        "btc_ret_24h": -1.63,
-        "btc_ret_7d": -3.34,
-        "trx_entry": 0.3073,
-        "trx_ret_24h": 0.23,
-        "trx_ret_7d": -3.19
       }
     }
   ]
