@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-13T01:07:32Z",
+    "generated_at": "2026-12-13T05:52:31Z",
     "engine": "rule",
-    "pulse_score": 52,
+    "pulse_score": 51,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 3,
+    "recent_24h_count": 4,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -49,7 +49,7 @@
       },
       {
         "name": "监管/法律博弈",
-        "count": 5
+        "count": 6
       },
       {
         "name": "稳定币/支付",
@@ -68,53 +68,53 @@
         "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
     "bullish_signals": [
       "[2026-12-11] Justin Sun Scores Court Win as World Liberty Financial Ordered to → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-09] 在孙宇晨的支持下，屋顶上的韩国人原型人物之一Tony Moon确认参加支持梁杰财活动。 ​ → 偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
-      "当前暂无集中性负面危机发言，但需持续监控监管博弈、稳定币储备及交易所流动性相关动态。"
+      "[2026-12-13] 梁杰才家属发起的募捐已筹得约1233万美元，现已暂停捐款 → 防御/危机公关信号：涉及 TRX 与主流币 及 监管/法律博弈 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47733.5,
-        "change_24h_pct": 0.74,
+        "price_usd": 48452.5,
+        "change_24h_pct": 1.94,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T01:07:29Z"
+        "updated_at": "2026-12-13T05:52:26Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1463.6,
-        "change_24h_pct": 0.48,
+        "price_usd": 1487.94,
+        "change_24h_pct": 1.97,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T01:07:29Z"
+        "updated_at": "2026-12-13T05:52:26Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2999e-06,
-        "change_24h_pct": 0.17,
+        "price_usd": 1.31e-06,
+        "change_24h_pct": 0.95,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T01:07:30Z"
+        "updated_at": "2026-12-13T05:52:28Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2729,
-        "change_24h_pct": 1.75,
+        "price_usd": 0.2749,
+        "change_24h_pct": 2.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T01:07:30Z"
+        "updated_at": "2026-12-13T05:52:27Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-13T01:07:32Z",
+      "generated_at": "2026-12-13T05:52:31Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 240,
-      "matured_7d_count": 192,
-      "verdict": "已完成 240 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.90%），BTC 7d 胜率 32.1%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 238,
+      "matured_7d_count": 190,
+      "verdict": "已完成 238 条 24h 样本与 190 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.90%），BTC 7d 胜率 32.1%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 183,
-          "sample_7d": 142,
-          "trx_win_rate_24h": 41.0,
-          "trx_avg_ret_24h": -0.43,
-          "trx_win_rate_7d": 16.9,
-          "trx_avg_ret_7d": -3.84,
-          "btc_win_rate_24h": 44.8,
-          "btc_avg_ret_24h": -1.24,
-          "btc_win_rate_7d": 14.8,
-          "btc_avg_ret_7d": -8.18
+          "sample_24h": 181,
+          "sample_7d": 140,
+          "trx_win_rate_24h": 39.8,
+          "trx_avg_ret_24h": -0.45,
+          "trx_win_rate_7d": 15.0,
+          "trx_avg_ret_7d": -4.05,
+          "btc_win_rate_24h": 45.3,
+          "btc_avg_ret_24h": -1.23,
+          "btc_win_rate_7d": 15.0,
+          "btc_avg_ret_7d": -8.4
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,82 @@
     }
   },
   "items": [
+    {
+      "id": 14693,
+      "fingerprint": "8dcbd4a310bdaff35ee7f27b",
+      "title": "梁杰才家属发起的募捐已筹得约1233万美元，现已暂停捐款",
+      "content": "PANews 12月13日消息，据 GoFundMe 募捐页面显示，为纽约布鲁克林地铁遇袭身亡华裔厨师梁杰才（Jacky）家属发起的募捐已筹得约1233万美元，超过1110万美元的目标，共约16万笔捐款，目前已暂停捐款。最大金额捐助者仍为 孙宇晨的15万美元 。 梁杰财42岁，来自广东恩平。他11月24日晚在开往康尼岛的D线地铁上遭无端袭击，12月5日01:29（UTC+8）离世。发起人、其表亲 Jiming Wu 于12月9日更新称，检方已以谋杀等罪名起诉一名17岁嫌疑人，最高可判25年至终身监禁。一名13岁嫌疑人被升级指控谋杀，但因年龄限制最多面临18个月处罚。另有一名15岁嫌疑人被控袭击及恐吓。",
+      "url": "https://www.panewslab.com/zh/articles/01a26d78-60a2-7071-af1f-9af9d39c7519",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-13T03:35:35Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-13T05:52:16Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "defensive",
+        "sentiment_score": 38,
+        "speech_type": "回应辟谣",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：梁杰才家属发起的募捐已筹得约1233万美元，现已暂停捐款",
+        "market_hint": "防御/危机公关信号：涉及 TRX 与主流币 及 监管/法律博弈 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-13T05:52:28Z"
+      },
+      "backtest": {
+        "btc_entry": 48455.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.275,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 14405,
+      "fingerprint": "01de73c2e8e34ff1143549ee",
+      "title": "梁杰财善款破1000万美元 孙宇晨捐第一谷爱凌第二",
+      "content": "梁杰财善款破1000万美元 孙宇晨捐第一谷爱凌第二 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kNmx5LThNRjFRc2Vrc1dXdGZkMHNHeldLcmRWWVpiSlVsTGVYT1lUbXgwV0JrMlpXUW5sWmpEUTJsNjJPVE5JQTJOdFRVWmtycWZXcWFGbEZyOGk5TXd4Y1V6M3NFc2xFdUdNaEU5VEVYbUU?oc=5",
+      "source_name": "新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-13T01:05:05Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-13T05:52:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 梁杰财善款破1000万美元 孙宇晨捐第一谷爱凌第二",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-13T05:52:28Z"
+      },
+      "backtest": {
+        "btc_entry": 47961.6,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2741,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 13630,
       "fingerprint": "3ee3772f4132ad2f7776ffe4",
@@ -281,10 +357,10 @@
       },
       "backtest": {
         "btc_entry": 47490.5,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.03,
         "btc_ret_7d": null,
         "trx_entry": 0.27,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.85,
         "trx_ret_7d": null
       }
     },
@@ -4920,6 +4996,48 @@
       }
     },
     {
+      "id": 14648,
+      "fingerprint": "778d6418f1b8fcdfdc5bebab",
+      "title": "New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance and Justin Sun",
+      "content": "New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance and Justin Sun Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dEEyRGRWRDdpRHEtdHI1SzJ5b0RSbm1KVU1DSWwtdS1QaklvVDRhS1RSYVRhQXhKSEc0b1g2aTVPMExNaHQzd19vVUtxYUhFNFdKS2Zn?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-11-28T16:16:07Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-13T05:52:15Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRUMP",
+          "BNB"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 TRUMP、BNB（Meme/情绪热点 / 宏观/政经周期）：New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance an…",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP/BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-13T05:52:28Z"
+      },
+      "backtest": {
+        "btc_entry": 59343.7,
+        "btc_ret_24h": 1.88,
+        "btc_ret_7d": -27.19,
+        "trx_entry": 0.2999,
+        "trx_ret_24h": -0.27,
+        "trx_ret_7d": -14.94
+      }
+    },
+    {
       "id": 9719,
       "fingerprint": "a6763e932701844d1cb75278",
       "title": "Justin Sun Calls for WLFI Token Delisting Amid Legal Dispute with World Liberty",
@@ -5887,120 +6005,6 @@
         "trx_entry": 0.3082,
         "trx_ret_24h": -1.33,
         "trx_ret_7d": -6.39
-      }
-    },
-    {
-      "id": 210,
-      "fingerprint": "100c66d3bc1cd670e3fab245",
-      "title": "Is Justin Sun’s dad selling Tron Inc. shares to Justin Sun’s mom?",
-      "content": "Is Justin Sun’s dad selling Tron Inc. shares to Justin Sun’s mom? Protos | Informed crypto news",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHNyRGtKMEg4THJjSXc1RERSNFh3QURwQnZjMGdDbFAxaTFSdHU5YmtXa1pJZ3lsRnBubkpDWjRRQjhtd21yNk5SaDdJazFSVnJwZkNSYXcta25ObzcweGx1YWJXbEZwSGlBTkthSWJGWEZVeVR1QV9rVXRpeTFOeEp2UWt3N1JH?oc=5",
-      "source_name": "Protos | Informed crypto news",
-      "source_type": "news",
-      "published_at": "2026-11-24T13:07:21Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 TRX（交易所/资金动向）：Is Justin Sun’s dad selling Tron Inc. shares to Justin Sun’s mom?",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 59720.3,
-        "btc_ret_24h": -2.31,
-        "btc_ret_7d": 2.19,
-        "trx_entry": 0.3072,
-        "trx_ret_24h": -1.2,
-        "trx_ret_7d": -5.63
-      }
-    },
-    {
-      "id": 8962,
-      "fingerprint": "d80ade9b78fb6bdd4cea101f",
-      "title": "Justin Sun presses Hyperliquid to review its ban on HTX-linked wallets",
-      "content": "Justin Sun presses Hyperliquid to review its ban on HTX-linked wallets Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NWFZqazltYjlzQVQzV3p4cVJRZU5paW80UmltUTBKYnN0V0c5cHFCcGpyTUs5OEpPZHNEclhpMVNoSm1VdGhGWGZsbjRhQWo2cFVOcDJFbw?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-11-24T12:59:46Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-10T13:20:17Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "HTX"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 HTX（综合行业动态）：Justin Sun presses Hyperliquid to review its ban on HTX-linked wallets",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（HTX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-10T13:20:30Z"
-      },
-      "backtest": {
-        "btc_entry": 59720.3,
-        "btc_ret_24h": -2.31,
-        "btc_ret_7d": 2.19,
-        "trx_entry": 0.3072,
-        "trx_ret_24h": -1.2,
-        "trx_ret_7d": -5.63
-      }
-    },
-    {
-      "id": 9568,
-      "fingerprint": "a2ea4cde00021541d02befe4",
-      "title": "孙宇晨嘲讽刘强东，被骂到道歉",
-      "content": "孙宇晨嘲讽刘强东，被骂到道歉 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hWHJzWVBvUnVBWGpfQldXS0VMMG04VWlHeHd2M1N2WWFZMGtlWTJ2QUpPLUtTVDdISXFLU0xHT0lIZUNBYTNuN3UtcEhGQVlNS2VF?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-11-24T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-10T20:58:17Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨嘲讽刘强东，被骂到道歉",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-10T20:58:29Z"
-      },
-      "backtest": {
-        "btc_entry": 60426.8,
-        "btc_ret_24h": -2.96,
-        "btc_ret_7d": 1.32,
-        "trx_entry": 0.308,
-        "trx_ret_24h": -0.03,
-        "trx_ret_7d": -5.29
       }
     }
   ]
