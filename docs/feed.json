@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-12T20:52:05Z",
+    "generated_at": "2026-12-13T01:07:32Z",
     "engine": "rule",
     "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -81,35 +81,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47817.4,
-        "change_24h_pct": 2.68,
+        "price_usd": 47733.5,
+        "change_24h_pct": 0.74,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T20:52:01Z"
+        "updated_at": "2026-12-13T01:07:29Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1463.54,
-        "change_24h_pct": 1.68,
+        "price_usd": 1463.6,
+        "change_24h_pct": 0.48,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T20:52:01Z"
+        "updated_at": "2026-12-13T01:07:29Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3036e-06,
-        "change_24h_pct": 0.46,
+        "price_usd": 1.2999e-06,
+        "change_24h_pct": 0.17,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T20:52:02Z"
+        "updated_at": "2026-12-13T01:07:30Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2726,
-        "change_24h_pct": 1.48,
+        "price_usd": 0.2729,
+        "change_24h_pct": 1.75,
         "source": "Gate.io",
-        "updated_at": "2026-12-12T20:52:02Z"
+        "updated_at": "2026-12-13T01:07:30Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-12T20:52:04Z",
+      "generated_at": "2026-12-13T01:07:32Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 240,
