@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-13T12:52:23Z",
+    "generated_at": "2026-12-13T16:52:51Z",
     "engine": "rule",
-    "pulse_score": 50,
+    "pulse_score": 51,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 5,
+    "recent_24h_count": 3,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -68,7 +68,7 @@
         "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
     "bullish_signals": [
       "[2026-12-11] Justin Sun Scores Court Win as World Liberty Financial Ordered to → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47735.6,
-        "change_24h_pct": 0.04,
+        "price_usd": 47636.9,
+        "change_24h_pct": -0.82,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T12:52:19Z"
+        "updated_at": "2026-12-13T16:52:48Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1473.03,
-        "change_24h_pct": 0.48,
+        "price_usd": 1469.13,
+        "change_24h_pct": 0.08,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T12:52:19Z"
+        "updated_at": "2026-12-13T16:52:48Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3128e-06,
-        "change_24h_pct": 1.01,
+        "price_usd": 1.3156e-06,
+        "change_24h_pct": 0.87,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T12:52:20Z"
+        "updated_at": "2026-12-13T16:52:49Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2753,
-        "change_24h_pct": 1.32,
+        "price_usd": 0.276,
+        "change_24h_pct": 1.21,
         "source": "Gate.io",
-        "updated_at": "2026-12-13T12:52:19Z"
+        "updated_at": "2026-12-13T16:52:49Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-13T12:52:23Z",
+      "generated_at": "2026-12-13T16:52:51Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
+      "matured_24h_count": 239,
       "matured_7d_count": 190,
-      "verdict": "已完成 237 条 24h 样本与 190 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.90%），BTC 7d 胜率 32.1%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "verdict": "已完成 239 条 24h 样本与 190 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.90%），BTC 7d 胜率 32.1%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 180,
+          "sample_24h": 182,
           "sample_7d": 140,
-          "trx_win_rate_24h": 39.4,
-          "trx_avg_ret_24h": -0.45,
-          "trx_win_rate_7d": 15.7,
-          "trx_avg_ret_7d": -4.0,
-          "btc_win_rate_24h": 45.6,
+          "trx_win_rate_24h": 40.1,
+          "trx_avg_ret_24h": -0.43,
+          "trx_win_rate_7d": 15.0,
+          "trx_avg_ret_7d": -4.01,
+          "btc_win_rate_24h": 45.1,
           "btc_avg_ret_24h": -1.23,
-          "btc_win_rate_7d": 15.7,
-          "btc_avg_ret_7d": -8.35
+          "btc_win_rate_7d": 15.0,
+          "btc_avg_ret_7d": -8.4
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -321,10 +321,10 @@
       },
       "backtest": {
         "btc_entry": 47784.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.3,
         "btc_ret_7d": null,
         "trx_entry": 0.2726,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.25,
         "trx_ret_7d": null
       }
     },
@@ -357,10 +357,10 @@
       },
       "backtest": {
         "btc_entry": 48110.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.52,
         "btc_ret_7d": null,
         "trx_entry": 0.2725,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.58,
         "trx_ret_7d": null
       }
     },
