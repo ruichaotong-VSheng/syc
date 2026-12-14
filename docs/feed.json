@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-14T00:58:38Z",
+    "generated_at": "2026-12-14T05:33:30Z",
     "engine": "rule",
-    "pulse_score": 51,
+    "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 3,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -49,7 +49,7 @@
       },
       {
         "name": "监管/法律博弈",
-        "count": 7
+        "count": 8
       },
       {
         "name": "稳定币/支付",
@@ -68,7 +68,7 @@
         "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
     "bullish_signals": [
       "[2026-12-11] Justin Sun Scores Court Win as World Liberty Financial Ordered to → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-10] 熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？ → 先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。"
@@ -80,54 +80,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47700.2,
-        "change_24h_pct": -0.06,
+        "price_usd": 47272.2,
+        "change_24h_pct": -2.51,
         "source": "Gate.io",
-        "updated_at": "2026-12-14T00:58:32Z"
+        "updated_at": "2026-12-14T05:33:24Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1475.85,
-        "change_24h_pct": 0.83,
+        "price_usd": 1473.58,
+        "change_24h_pct": -0.97,
         "source": "Gate.io",
-        "updated_at": "2026-12-14T00:58:33Z"
+        "updated_at": "2026-12-14T05:33:26Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.314e-06,
-        "change_24h_pct": 1.08,
+        "price_usd": 1.3188e-06,
+        "change_24h_pct": 0.25,
         "source": "Gate.io",
-        "updated_at": "2026-12-14T00:58:34Z"
+        "updated_at": "2026-12-14T05:33:27Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2764,
-        "change_24h_pct": 1.35,
+        "price_usd": 0.2773,
+        "change_24h_pct": 0.98,
         "source": "Gate.io",
-        "updated_at": "2026-12-14T00:58:34Z"
+        "updated_at": "2026-12-14T05:33:26Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-14T00:58:38Z",
+      "generated_at": "2026-12-14T05:33:30Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 239,
-      "matured_7d_count": 189,
-      "verdict": "已完成 239 条 24h 样本与 189 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 39.3%（均值 -0.90%），BTC 7d 胜率 32.1%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 240,
+      "matured_7d_count": 188,
+      "verdict": "已完成 240 条 24h 样本与 188 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 41.4%（均值 -0.86%），BTC 7d 胜率 31.0%（均值 -2.50%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 33,
-          "sample_7d": 28,
-          "trx_win_rate_24h": 36.4,
-          "trx_avg_ret_24h": 0.09,
-          "trx_win_rate_7d": 39.3,
-          "trx_avg_ret_7d": -0.9,
-          "btc_win_rate_24h": 51.5,
-          "btc_avg_ret_24h": -0.0,
-          "btc_win_rate_7d": 32.1,
-          "btc_avg_ret_7d": -2.56
+          "sample_24h": 34,
+          "sample_7d": 29,
+          "trx_win_rate_24h": 35.3,
+          "trx_avg_ret_24h": 0.05,
+          "trx_win_rate_7d": 41.4,
+          "trx_avg_ret_7d": -0.86,
+          "btc_win_rate_24h": 52.9,
+          "btc_avg_ret_24h": 0.02,
+          "btc_win_rate_7d": 31.0,
+          "btc_avg_ret_7d": -2.5
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -146,28 +146,28 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 182,
-          "sample_7d": 139,
-          "trx_win_rate_24h": 41.8,
-          "trx_avg_ret_24h": -0.4,
-          "trx_win_rate_7d": 12.9,
-          "trx_avg_ret_7d": -4.12,
-          "btc_win_rate_24h": 45.1,
-          "btc_avg_ret_24h": -1.22,
-          "btc_win_rate_7d": 12.9,
-          "btc_avg_ret_7d": -8.76
+          "sample_24h": 181,
+          "sample_7d": 137,
+          "trx_win_rate_24h": 40.9,
+          "trx_avg_ret_24h": -0.42,
+          "trx_win_rate_7d": 11.7,
+          "trx_avg_ret_7d": -4.2,
+          "btc_win_rate_24h": 44.8,
+          "btc_avg_ret_24h": -1.25,
+          "btc_win_rate_7d": 11.7,
+          "btc_avg_ret_7d": -9.05
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 21,
+          "sample_24h": 22,
           "sample_7d": 20,
-          "trx_win_rate_24h": 9.5,
-          "trx_avg_ret_24h": -0.6,
+          "trx_win_rate_24h": 13.6,
+          "trx_avg_ret_24h": -0.54,
           "trx_win_rate_7d": 0.0,
           "trx_avg_ret_7d": -12.7,
-          "btc_win_rate_24h": 52.4,
-          "btc_avg_ret_24h": -0.1,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": -0.22,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -24.23
         }
@@ -205,10 +205,10 @@
         "analyzed_at": "2026-12-14T00:58:35Z"
       },
       "backtest": {
-        "btc_entry": 47714.5,
+        "btc_entry": 47367.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2764,
+        "trx_entry": 0.2774,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -244,10 +244,10 @@
       },
       "backtest": {
         "btc_entry": 48652.0,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.82,
         "btc_ret_7d": null,
         "trx_entry": 0.2754,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.73,
         "trx_ret_7d": null
       }
     },
@@ -282,10 +282,10 @@
       },
       "backtest": {
         "btc_entry": 47961.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.24,
         "btc_ret_7d": null,
         "trx_entry": 0.2741,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.2,
         "trx_ret_7d": null
       }
     },
@@ -544,6 +544,44 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-11T17:09:42Z"
+      },
+      "backtest": {
+        "btc_entry": 46706.6,
+        "btc_ret_24h": 3.01,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2687,
+        "trx_ret_24h": 1.41,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 16766,
+      "fingerprint": "c13910bb1103fc8b51d1100f",
+      "title": "Justin Sun refiled his lawsuit against World Li...",
+      "content": "Justin Sun refiled his lawsuit against World Li... Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWpuVl9pdnV2RWpyN1Zua2pTYUxtM3NsQ0VsRmtSVzM5OFlobDhiQVNDb0ZGbHhVRlR1LWJBTWtTaTVYY0prckJDZm1JVk8wOHRhVjRWMGZlMWN0SDgzWkFfMWVZV1FyU0ZhTnhydnVqWWVJZDJUOGoyblF2ZktiYVJJZGhxOXpTN21kSXBpdURvZ2U1VFI5bGN2UXN1NFFEVkRz?oc=5",
+      "source_name": "Pluang",
+      "source_type": "news",
+      "published_at": "2026-12-11T13:28:31Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-14T05:33:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（监管/法律博弈）：Justin Sun refiled his lawsuit against World Li...",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-14T05:33:27Z"
       },
       "backtest": {
         "btc_entry": 46706.6,
@@ -5968,42 +6006,6 @@
         "trx_entry": 0.3046,
         "trx_ret_24h": -1.31,
         "trx_ret_7d": -7.62
-      }
-    },
-    {
-      "id": 10392,
-      "fingerprint": "15924bd88ddf5dc0101d4545",
-      "title": "Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conjecture",
-      "content": "Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conjecture The Block",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVXVKNVJodXkwX1B1Ym1KaW9raElOcUlWanRrNmRBNWpoLU55OXlxeDBmV0JjRzUyX1pFeGJYSE9JWnJBMndlWTM0R0VCbDY5eTFKQ0U1S2VXV0dqbXE1UVhUeW44Z3UzR00xU3prOW9fdGNTX3RHZ1BjUEFmenhyM3NwTEtrYWVSSWNMYkNkUm96ckNLcWJGUWlSU2pZcEkzVmtkbjRjVFVidTdsZlVLMzM2THNTNnVheFl1N3BRbm11aW1zRUNDbzl0d3oyWDF4M05uZ0NhZTNiRkUtLWVDTw?oc=5",
-      "source_name": "The Block",
-      "source_type": "news",
-      "published_at": "2026-11-25T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-11T05:22:47Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 64,
-        "speech_type": "生态发布",
-        "assets": [],
-        "narratives": [],
-        "summary": "[生态发布] 围绕 加密市场整体（综合行业动态）：Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the Poincaré Conje…",
-        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-11T05:23:25Z"
-      },
-      "backtest": {
-        "btc_entry": 58639.4,
-        "btc_ret_24h": 3.54,
-        "btc_ret_7d": 2.36,
-        "trx_entry": 0.3079,
-        "trx_ret_24h": -1.43,
-        "trx_ret_7d": -4.48
       }
     }
   ]
