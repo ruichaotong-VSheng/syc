@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-15T09:46:48Z",
+    "generated_at": "2026-12-15T13:13:27Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -80,40 +80,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 44811.3,
-        "change_24h_pct": -4.36,
+        "price_usd": 45863.6,
+        "change_24h_pct": -1.9,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T09:46:44Z"
+        "updated_at": "2026-12-15T13:13:22Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1373.1,
-        "change_24h_pct": -6.16,
+        "price_usd": 1403.77,
+        "change_24h_pct": -3.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T09:46:45Z"
+        "updated_at": "2026-12-15T13:13:22Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3106e-06,
-        "change_24h_pct": -0.83,
+        "price_usd": 1.3036e-06,
+        "change_24h_pct": -1.28,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T09:46:46Z"
+        "updated_at": "2026-12-15T13:13:24Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2776,
-        "change_24h_pct": -0.03,
+        "price_usd": 0.2775,
+        "change_24h_pct": -0.21,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T09:46:45Z"
+        "updated_at": "2026-12-15T13:13:23Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-15T09:46:48Z",
+      "generated_at": "2026-12-15T13:13:27Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 238,
-      "matured_7d_count": 191,
-      "verdict": "已完成 238 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 46.4%（均值 -0.69%），BTC 7d 胜率 28.6%（均值 -2.76%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_7d_count": 192,
+      "verdict": "已完成 238 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 46.4%（均值 -0.69%），BTC 7d 胜率 28.6%（均值 -2.76%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,15 +147,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 180,
-          "sample_7d": 139,
+          "sample_7d": 140,
           "trx_win_rate_24h": 42.2,
           "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 15.1,
-          "trx_avg_ret_7d": -4.06,
+          "trx_win_rate_7d": 15.7,
+          "trx_avg_ret_7d": -4.0,
           "btc_win_rate_24h": 45.0,
           "btc_avg_ret_24h": -1.23,
-          "btc_win_rate_7d": 10.8,
-          "btc_avg_ret_7d": -9.16
+          "btc_win_rate_7d": 10.7,
+          "btc_avg_ret_7d": -9.1
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -165,11 +165,11 @@
           "trx_win_rate_24h": 13.0,
           "trx_avg_ret_24h": -0.52,
           "trx_win_rate_7d": 9.1,
-          "trx_avg_ret_7d": -11.37,
+          "trx_avg_ret_7d": -11.36,
           "btc_win_rate_24h": 47.8,
           "btc_avg_ret_24h": -0.21,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -22.4
+          "btc_avg_ret_7d": -22.35
         }
       ]
     }
@@ -203,10 +203,10 @@
         "analyzed_at": "2026-12-15T09:46:46Z"
       },
       "backtest": {
-        "btc_entry": 44827.2,
+        "btc_entry": 45349.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2777,
+        "trx_entry": 0.2785,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -2636,10 +2636,10 @@
       "backtest": {
         "btc_entry": 46376.9,
         "btc_ret_24h": 9.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -1.11,
         "trx_entry": 0.2664,
         "trx_ret_24h": 1.95,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.2
       }
     },
     {
@@ -2687,10 +2687,10 @@
       "backtest": {
         "btc_entry": 47873.7,
         "btc_ret_24h": 1.45,
-        "btc_ret_7d": -6.36,
+        "btc_ret_7d": -5.27,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.6,
-        "trx_ret_7d": 3.5
+        "trx_ret_7d": 3.8
       }
     },
     {
