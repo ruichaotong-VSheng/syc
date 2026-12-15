@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-15T05:26:17Z",
+    "generated_at": "2026-12-15T09:46:48Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 0,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -52,20 +52,20 @@
         "count": 8
       },
       {
-        "name": "稳定币/支付",
-        "count": 4
-      },
-      {
         "name": "宏观/政经周期",
         "count": 3
       },
       {
-        "name": "AI/智能体",
+        "name": "稳定币/支付",
         "count": 3
       },
       {
         "name": "交易所/资金动向",
         "count": 3
+      },
+      {
+        "name": "Meme/情绪热点",
+        "count": 2
       }
     ],
     "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRX 及「花边/舆论噪音、监管/法律博弈」主线。",
@@ -80,54 +80,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 44604.4,
-        "change_24h_pct": -5.77,
+        "price_usd": 44811.3,
+        "change_24h_pct": -4.36,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T05:26:11Z"
+        "updated_at": "2026-12-15T09:46:44Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1375.7,
-        "change_24h_pct": -6.76,
+        "price_usd": 1373.1,
+        "change_24h_pct": -6.16,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T05:26:12Z"
+        "updated_at": "2026-12-15T09:46:45Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3102e-06,
-        "change_24h_pct": -0.41,
+        "price_usd": 1.3106e-06,
+        "change_24h_pct": -0.83,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T05:26:13Z"
+        "updated_at": "2026-12-15T09:46:46Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2778,
-        "change_24h_pct": 0.07,
+        "price_usd": 0.2776,
+        "change_24h_pct": -0.03,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T05:26:12Z"
+        "updated_at": "2026-12-15T09:46:45Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-15T05:26:17Z",
+      "generated_at": "2026-12-15T09:46:48Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 240,
-      "matured_7d_count": 192,
-      "verdict": "已完成 240 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 44.8%（均值 -0.62%），BTC 7d 胜率 27.6%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 238,
+      "matured_7d_count": 191,
+      "verdict": "已完成 238 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 46.4%（均值 -0.69%），BTC 7d 胜率 28.6%（均值 -2.76%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 33,
-          "sample_7d": 29,
-          "trx_win_rate_24h": 36.4,
-          "trx_avg_ret_24h": 0.07,
-          "trx_win_rate_7d": 44.8,
-          "trx_avg_ret_7d": -0.62,
-          "btc_win_rate_24h": 51.5,
-          "btc_avg_ret_24h": -0.02,
-          "btc_win_rate_7d": 27.6,
-          "btc_avg_ret_7d": -2.56
+          "sample_24h": 32,
+          "sample_7d": 28,
+          "trx_win_rate_24h": 37.5,
+          "trx_avg_ret_24h": 0.08,
+          "trx_win_rate_7d": 46.4,
+          "trx_avg_ret_7d": -0.69,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": -0.04,
+          "btc_win_rate_7d": 28.6,
+          "btc_avg_ret_7d": -2.76
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -146,35 +146,71 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 181,
-          "sample_7d": 140,
-          "trx_win_rate_24h": 42.0,
+          "sample_24h": 180,
+          "sample_7d": 139,
+          "trx_win_rate_24h": 42.2,
           "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 15.0,
-          "trx_avg_ret_7d": -4.04,
-          "btc_win_rate_24h": 44.8,
+          "trx_win_rate_7d": 15.1,
+          "trx_avg_ret_7d": -4.06,
+          "btc_win_rate_24h": 45.0,
           "btc_avg_ret_24h": -1.23,
-          "btc_win_rate_7d": 10.7,
-          "btc_avg_ret_7d": -9.11
+          "btc_win_rate_7d": 10.8,
+          "btc_avg_ret_7d": -9.16
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
           "sample_24h": 23,
-          "sample_7d": 21,
+          "sample_7d": 22,
           "trx_win_rate_24h": 13.0,
           "trx_avg_ret_24h": -0.52,
-          "trx_win_rate_7d": 4.8,
-          "trx_avg_ret_7d": -12.08,
+          "trx_win_rate_7d": 9.1,
+          "trx_avg_ret_7d": -11.37,
           "btc_win_rate_24h": 47.8,
           "btc_avg_ret_24h": -0.21,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -23.17
+          "btc_avg_ret_7d": -22.4
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 18851,
+      "fingerprint": "5e6196826c68680833cb2b61",
+      "title": "左右打脸，“装杯”难堪！孙宇晨：删抖音红果游戏，否则一事无成",
+      "content": "左右打脸，“装杯”难堪！孙宇晨：删抖音红果游戏，否则一事无成 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFo0ZnUwYWZVU2RvNk5BOVowWG9SYlBoV1A3UTdwa1VSQ2YyU0Zla2ZyS19ja3N4LTdrNDZKaV9FZTNER09zMzhaVUZhaG1JRGJ2cHRJYnlEMDlwbmlGU2o0aXpnbDFreEVKWmJuOFB1ZVBHbnpPTEpUV1QtRmxZVFVVYzQ1RDhueGJv?oc=5",
+      "source_name": "Sohu",
+      "source_type": "news",
+      "published_at": "2026-12-15T06:09:11Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-15T09:46:10Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：左右打脸，“装杯”难堪！孙宇晨：删抖音红果游戏，否则一事无成",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-15T09:46:46Z"
+      },
+      "backtest": {
+        "btc_entry": 44827.2,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2777,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 16169,
       "fingerprint": "1821bbcfedaddd7737320505",
@@ -2651,10 +2687,10 @@
       "backtest": {
         "btc_entry": 47873.7,
         "btc_ret_24h": 1.45,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.36,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.6,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.5
       }
     },
     {
@@ -2690,10 +2726,10 @@
       "backtest": {
         "btc_entry": 47616.2,
         "btc_ret_24h": 1.37,
-        "btc_ret_7d": -6.39,
+        "btc_ret_7d": -7.31,
         "trx_entry": 0.2666,
         "trx_ret_24h": 1.05,
-        "trx_ret_7d": 4.16
+        "trx_ret_7d": 3.83
       }
     },
     {
@@ -3520,6 +3556,44 @@
         "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-06T09:55:27Z"
+      },
+      "backtest": {
+        "btc_entry": 52515.2,
+        "btc_ret_24h": -2.65,
+        "btc_ret_7d": -8.14,
+        "trx_entry": 0.2843,
+        "trx_ret_24h": -1.02,
+        "trx_ret_7d": -4.61
+      }
+    },
+    {
+      "id": 18964,
+      "fingerprint": "c5bdef96d2b8244606736b67",
+      "title": "孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设施安全",
+      "content": "孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设施安全 CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ISUZBWmg2aW9wb3dNakMwTWlYLWRMRFkwTWk3QzhkVWs2c1JraFBHREd6czJZTTZ6WVRydkRKRFRCRXhQNVprS3M3WEZWME5vdjZQWE04LWVWNlZ3?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-03T08:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-15T09:46:10Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场预判",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场预判] 围绕 加密市场整体（AI/智能体）：孙宇晨：市场对 AI 密码学进展反应过度，现有密码学工具足以保障未来三年加密基础设施安全",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-15T09:46:46Z"
       },
       "backtest": {
         "btc_entry": 52515.2,
@@ -5929,82 +6003,6 @@
         "trx_entry": 0.3006,
         "trx_ret_24h": -0.96,
         "trx_ret_7d": -14.17
-      }
-    },
-    {
-      "id": 10022,
-      "fingerprint": "388ea5d8e873d36e8a8b7683",
-      "title": "Justin Sun Urges WLFI Delisting After 50% Token Crash",
-      "content": "Justin Sun Urges WLFI Delisting After 50% Token Crash FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDN3QTNtblVKcXhMY2dwWHcxSjhRVTN5cmFtdTlOWkwtVnRORFVzbDhReWpoeE5nUy1WT1BTVkNzLXVZNkU0d0xtNFZxejZSNFotZ1ZnczdGeG5aaXB4T0pJTDI5b0ppQzAtR2RaZGo3WGh1d3VkMThocWVfdzd4a1RJX2IwR3BIMGdyenlqT0J0YXVjaUJKNQ?oc=5",
-      "source_name": "FinanceFeeds",
-      "source_type": "news",
-      "published_at": "2026-11-27T13:37:02Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-11T00:55:38Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 38,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 WLFI（交易所/资金动向）：Justin Sun Urges WLFI Delisting After 50% Token Crash",
-        "market_hint": "偏空/风险暴露信号：与 WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-11T00:55:50Z"
-      },
-      "backtest": {
-        "btc_entry": 60118.7,
-        "btc_ret_24h": -1.03,
-        "btc_ret_7d": -14.92,
-        "trx_entry": 0.3013,
-        "trx_ret_24h": -0.46,
-        "trx_ret_7d": -7.07
-      }
-    },
-    {
-      "id": 107,
-      "fingerprint": "fa08ac4d8a56de951cacb2b0",
-      "title": "孙宇晨的争议是真的吗？从福布斯封面到太空之旅，一位区块链企业家的真实履历",
-      "content": "孙宇晨的争议是真的吗？从福布斯封面到太空之旅，一位区块链企业家的真实履历 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNEw1a18tM2ZkSzY5ZWstRWltWjMyTDR6YUlRVEVDMmNUNDk5Y2pqX0hEWjA0VGJTYW9qb0szaUpwNGFQampCTlRLN1lfSTF1c2xPRVFILWtzSlB4RnZOYVVNZ1hNc2RJdXBR?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-11-27T08:03:55Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T09:52:46Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 48,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨的争议是真的吗？从福布斯封面到太空之旅，一位区块链企业家的真实履历",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 61661.0,
-        "btc_ret_24h": -3.93,
-        "btc_ret_7d": -17.09,
-        "trx_entry": 0.3046,
-        "trx_ret_24h": -1.31,
-        "trx_ret_7d": -7.62
       }
     }
   ]
