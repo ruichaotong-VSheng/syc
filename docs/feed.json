@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-15T01:01:21Z",
+    "generated_at": "2026-12-15T05:26:17Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -80,40 +80,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45617.3,
-        "change_24h_pct": -4.45,
+        "price_usd": 44604.4,
+        "change_24h_pct": -5.77,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T01:01:13Z"
+        "updated_at": "2026-12-15T05:26:11Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1388.56,
-        "change_24h_pct": -5.96,
+        "price_usd": 1375.7,
+        "change_24h_pct": -6.76,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T01:01:14Z"
+        "updated_at": "2026-12-15T05:26:12Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3145e-06,
-        "change_24h_pct": -0.19,
+        "price_usd": 1.3102e-06,
+        "change_24h_pct": -0.41,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T01:01:17Z"
+        "updated_at": "2026-12-15T05:26:13Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2784,
-        "change_24h_pct": 0.68,
+        "price_usd": 0.2778,
+        "change_24h_pct": 0.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-15T01:01:16Z"
+        "updated_at": "2026-12-15T05:26:12Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-15T01:01:21Z",
+      "generated_at": "2026-12-15T05:26:17Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 240,
-      "matured_7d_count": 191,
-      "verdict": "已完成 240 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 44.8%（均值 -0.62%），BTC 7d 胜率 27.6%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_7d_count": 192,
+      "verdict": "已完成 240 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 44.8%（均值 -0.62%），BTC 7d 胜率 27.6%（均值 -2.56%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,15 +147,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 181,
-          "sample_7d": 139,
+          "sample_7d": 140,
           "trx_win_rate_24h": 42.0,
           "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 14.4,
-          "trx_avg_ret_7d": -4.01,
+          "trx_win_rate_7d": 15.0,
+          "trx_avg_ret_7d": -4.04,
           "btc_win_rate_24h": 44.8,
-          "btc_avg_ret_24h": -1.25,
-          "btc_win_rate_7d": 10.8,
-          "btc_avg_ret_7d": -8.96
+          "btc_avg_ret_24h": -1.23,
+          "btc_win_rate_7d": 10.7,
+          "btc_avg_ret_7d": -9.11
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -206,10 +206,10 @@
       },
       "backtest": {
         "btc_entry": 47367.8,
-        "btc_ret_24h": -3.8,
+        "btc_ret_24h": -4.6,
         "btc_ret_7d": null,
         "trx_entry": 0.2774,
-        "trx_ret_24h": 0.36,
+        "trx_ret_24h": 0.54,
         "trx_ret_7d": null
       }
     },
@@ -2690,10 +2690,10 @@
       "backtest": {
         "btc_entry": 47616.2,
         "btc_ret_24h": 1.37,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.39,
         "trx_entry": 0.2666,
         "trx_ret_24h": 1.05,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.16
       }
     },
     {
@@ -2728,10 +2728,10 @@
       "backtest": {
         "btc_entry": 47063.8,
         "btc_ret_24h": 0.81,
-        "btc_ret_7d": -3.18,
+        "btc_ret_7d": -3.98,
         "trx_entry": 0.266,
         "trx_ret_24h": 0.86,
-        "trx_ret_7d": 4.66
+        "trx_ret_7d": 4.85
       }
     },
     {
@@ -5645,6 +5645,48 @@
       }
     },
     {
+      "id": 18715,
+      "fingerprint": "b77ee73e03504e5f5ad10e00",
+      "title": "Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%",
+      "content": "Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53% Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTTNhaHl1VDdvcG5rWFZfaGpqYXZmZW9BdnpheDd0dHVoQ25FZHdNX1lGWnFRU19SMnZ2MldIeEx1Tl83WTQ3dVlmd2V0aXU1elpKcjZqR2ttNHpDVTU1Vg?oc=5",
+      "source_name": "Crypto News",
+      "source_type": "news",
+      "published_at": "2026-11-28T08:00:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-15T05:26:01Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1",
+          "WLFI"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "交易所/资金动向"
+        ],
+        "summary": "[生态发布] 围绕 USD1、WLFI（稳定币/支付 / 交易所/资金动向）：Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-15T05:26:13Z"
+      },
+      "backtest": {
+        "btc_entry": 59236.0,
+        "btc_ret_24h": -0.25,
+        "btc_ret_7d": -26.62,
+        "trx_entry": 0.3006,
+        "trx_ret_24h": -0.96,
+        "trx_ret_7d": -14.17
+      }
+    },
+    {
       "id": 12151,
       "fingerprint": "fc708911001100748f8a7a63",
       "title": "Justin Sun Was 10 Minutes Too Late to Save FTX, Former COO Reveals",
@@ -5954,47 +5996,6 @@
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨的争议是真的吗？从福布斯封面到太空之旅，一位区块链企业家的真实履历",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 61661.0,
-        "btc_ret_24h": -3.93,
-        "btc_ret_7d": -17.09,
-        "trx_entry": 0.3046,
-        "trx_ret_24h": -1.31,
-        "trx_ret_7d": -7.62
-      }
-    },
-    {
-      "id": 223,
-      "fingerprint": "4ead882af689e32bdaaa98e7",
-      "title": "Justin Sun promotes USDD collateralized lending as Sky closes five legacy Ethereum vaults",
-      "content": "Justin Sun promotes USDD collateralized lending as Sky closes five legacy Ethereum vaults Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkcFJQZUg4cXFaMW51MEdPb05kc0R0MUh0Z09YMWp3QlZ3cGoweDk4bGJ0bHBoOWlUT2dBQ3kwYWFpdS1WemhOY0RsaTVQajQ5X1RwZFFVQkJkSGthNUFnMkUxRGZobG9zUHhYSFFTZjQxOWg3WFhUcA?oc=5",
-      "source_name": "Crypto News",
-      "source_type": "news",
-      "published_at": "2026-11-27T08:00:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "生态发布",
-        "assets": [
-          "ETH",
-          "USDD"
-        ],
-        "narratives": [
-          "稳定币/支付"
-        ],
-        "summary": "[生态发布] 围绕 ETH、USDD（稳定币/支付）：Justin Sun promotes USDD collateralized lending as Sky closes five legacy Ethereum vaults",
-        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（ETH/USDD），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
         "analyzed_at": "2026-12-06T09:55:27Z"
       },
       "backtest": {
