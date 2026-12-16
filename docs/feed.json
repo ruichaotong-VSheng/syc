@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-16T00:49:06Z",
+    "generated_at": "2026-12-16T04:31:16Z",
     "engine": "rule",
     "pulse_score": 51,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
+    "recent_24h_count": 3,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -80,54 +80,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 44490.5,
-        "change_24h_pct": -2.78,
+        "price_usd": 45083.2,
+        "change_24h_pct": 0.67,
         "source": "Gate.io",
-        "updated_at": "2026-12-16T00:48:59Z"
+        "updated_at": "2026-12-16T04:31:12Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1388.92,
-        "change_24h_pct": 0.0,
+        "price_usd": 1408.58,
+        "change_24h_pct": 2.32,
         "source": "Gate.io",
-        "updated_at": "2026-12-16T00:49:00Z"
+        "updated_at": "2026-12-16T04:31:12Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3097e-06,
-        "change_24h_pct": -0.03,
+        "price_usd": 1.3058e-06,
+        "change_24h_pct": -0.31,
         "source": "Gate.io",
-        "updated_at": "2026-12-16T00:49:01Z"
+        "updated_at": "2026-12-16T04:31:13Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2793,
-        "change_24h_pct": 0.25,
+        "price_usd": 0.2805,
+        "change_24h_pct": 0.93,
         "source": "Gate.io",
-        "updated_at": "2026-12-16T00:49:00Z"
+        "updated_at": "2026-12-16T04:31:13Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-16T00:49:06Z",
+      "generated_at": "2026-12-16T04:31:16Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
-      "matured_7d_count": 198,
-      "verdict": "已完成 237 条 24h 样本与 198 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 42.3%（均值 -0.80%），BTC 7d 胜率 30.8%（均值 -2.92%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
+      "matured_24h_count": 236,
+      "matured_7d_count": 203,
+      "verdict": "已完成 236 条 24h 样本与 203 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 44.4%（均值 -0.62%），BTC 7d 胜率 29.6%（均值 -3.05%）； 「高调造势」组 24h TRX 均值 +0.18%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 30,
-          "sample_7d": 26,
+          "sample_7d": 27,
           "trx_win_rate_24h": 40.0,
           "trx_avg_ret_24h": 0.12,
-          "trx_win_rate_7d": 42.3,
-          "trx_avg_ret_7d": -0.8,
+          "trx_win_rate_7d": 44.4,
+          "trx_avg_ret_7d": -0.62,
           "btc_win_rate_24h": 53.3,
           "btc_avg_ret_24h": -0.01,
-          "btc_win_rate_7d": 30.8,
-          "btc_avg_ret_7d": -2.92
+          "btc_win_rate_7d": 29.6,
+          "btc_avg_ret_7d": -3.05
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -146,16 +146,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 180,
-          "sample_7d": 147,
-          "trx_win_rate_24h": 42.8,
+          "sample_24h": 179,
+          "sample_7d": 151,
+          "trx_win_rate_24h": 43.0,
           "trx_avg_ret_24h": -0.39,
-          "trx_win_rate_7d": 19.7,
-          "trx_avg_ret_7d": -3.6,
-          "btc_win_rate_24h": 44.4,
-          "btc_avg_ret_24h": -1.25,
-          "btc_win_rate_7d": 10.9,
-          "btc_avg_ret_7d": -8.85
+          "trx_win_rate_7d": 21.9,
+          "trx_avg_ret_7d": -3.37,
+          "btc_win_rate_24h": 44.1,
+          "btc_avg_ret_24h": -1.26,
+          "btc_win_rate_7d": 10.6,
+          "btc_avg_ret_7d": -8.81
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -175,6 +175,42 @@
     }
   },
   "items": [
+    {
+      "id": 20579,
+      "fingerprint": "973368aaf7a8c8b68fed7170",
+      "title": "景甜红唇亮相，看似大女主，其实还没从尴尬里走出来|孙宇晨|景甜|大女主|小作文_新浪新闻",
+      "content": "景甜红唇亮相，看似大女主，其实还没从尴尬里走出来|孙宇晨|景甜|大女主|小作文_新浪新闻 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyYXNqVFotRUVoX2lrZXNyNUwyUnF5VndCdVdHZ3g2NUc1QlRXSW1IVEVBaUpJRFY1Q0J3ZU9XOENjQkw5RnpQdUZvNkdacnFLZ001Uk16aDJhR0NLdHBJdUtjNA?oc=5",
+      "source_name": "手机新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-15T16:07:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-16T04:31:00Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：景甜红唇亮相，看似大女主，其实还没从尴尬里走出来|孙宇晨|景甜|大女主|小作文_新浪新闻",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-16T04:31:13Z"
+      },
+      "backtest": {
+        "btc_entry": 45470.8,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2802,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 19745,
       "fingerprint": "fe8585239d898b6959335f35",
@@ -1999,10 +2035,10 @@
       "backtest": {
         "btc_entry": 48266.7,
         "btc_ret_24h": 0.44,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.58,
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.12
       }
     },
     {
@@ -2035,10 +2071,10 @@
       "backtest": {
         "btc_entry": 48266.7,
         "btc_ret_24h": 0.44,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.58,
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.12
       }
     },
     {
@@ -2071,10 +2107,10 @@
       "backtest": {
         "btc_entry": 48266.7,
         "btc_ret_24h": 0.44,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.58,
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.12
       }
     },
     {
@@ -2109,10 +2145,10 @@
       "backtest": {
         "btc_entry": 48266.7,
         "btc_ret_24h": 0.44,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.58,
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.12
       }
     },
     {
@@ -2160,10 +2196,10 @@
       "backtest": {
         "btc_entry": 48266.7,
         "btc_ret_24h": 0.44,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.58,
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.12
       }
     },
     {
@@ -2196,10 +2232,10 @@
       "backtest": {
         "btc_entry": 47444.0,
         "btc_ret_24h": 3.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.51,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.7
       }
     },
     {
@@ -2232,10 +2268,10 @@
       "backtest": {
         "btc_entry": 47444.0,
         "btc_ret_24h": 3.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.51,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.7
       }
     },
     {
@@ -2270,10 +2306,10 @@
       "backtest": {
         "btc_entry": 47444.0,
         "btc_ret_24h": 3.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.51,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.7
       }
     },
     {
@@ -2308,10 +2344,10 @@
       "backtest": {
         "btc_entry": 47444.0,
         "btc_ret_24h": 3.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.51,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.7
       }
     },
     {
@@ -2346,10 +2382,10 @@
       "backtest": {
         "btc_entry": 47444.0,
         "btc_ret_24h": 3.07,
-        "btc_ret_7d": -6.21,
+        "btc_ret_7d": -5.51,
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.1
+        "trx_ret_7d": 4.7
       }
     },
     {
@@ -5945,42 +5981,6 @@
         "market_hint": "偏空/风险暴露信号：与 USD1/WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
         "confidence": 0.85,
         "analyzed_at": "2026-12-11T09:35:46Z"
-      },
-      "backtest": {
-        "btc_entry": 59236.0,
-        "btc_ret_24h": -0.25,
-        "btc_ret_7d": -26.62,
-        "trx_entry": 0.3006,
-        "trx_ret_24h": -0.96,
-        "trx_ret_7d": -14.17
-      }
-    },
-    {
-      "id": 5988,
-      "fingerprint": "9f2b46e6cd7d2ee8fb7edaca",
-      "title": "孙宇晨奖开放100万美元奖励申领",
-      "content": "孙宇晨奖开放100万美元奖励申领 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVk1jQVVMMk9GV1RFTXg4LUJqY3R6MTJ2NkJxWS1FLWd5RFI5bEs0b0YxVjN0a1VPUTNwempOT1VXaFR2R2dVb0FwckNnTlg0RklvSGJ4cFNVOGkwUFBhczFHWkYycm9vMU1aSmxEY2lIRXNJeXM2a0RZWS1lWjFnTExLcE5pQlltWFg4VmZyQ1dhd3VYUU1SM1hZcmVmLTIwbU40dW9aaENxZFZTSDEtU3BBWDJSMWs0ZEMtYXZjclZKQzlnVDBYbDRGZ2o4aWUyTzItQWtBZFRMek1pX2JreUhaZTBaRzJyMks3YTNwXzZydmJFR19kQkNKNmJYdDlfclBEWFVMdUM?oc=5",
-      "source_name": "星島頭條",
-      "source_type": "news",
-      "published_at": "2026-11-28T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨奖开放100万美元奖励申领",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
         "btc_entry": 59236.0,
