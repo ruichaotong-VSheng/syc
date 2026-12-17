@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-17T04:31:08Z",
+    "generated_at": "2026-12-17T08:38:04Z",
     "engine": "rule",
     "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 9,
+    "recent_24h_count": 7,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -75,40 +75,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45071.9,
-        "change_24h_pct": 0.0,
+        "price_usd": 45204.2,
+        "change_24h_pct": 1.69,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T04:31:05Z"
+        "updated_at": "2026-12-17T08:38:00Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1398.55,
-        "change_24h_pct": -0.71,
+        "price_usd": 1409.0,
+        "change_24h_pct": 1.73,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T04:31:05Z"
+        "updated_at": "2026-12-17T08:38:01Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3086e-06,
-        "change_24h_pct": 0.22,
+        "price_usd": 1.2877e-06,
+        "change_24h_pct": -1.37,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T04:31:06Z"
+        "updated_at": "2026-12-17T08:38:02Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2798,
-        "change_24h_pct": -0.24,
+        "price_usd": 0.2797,
+        "change_24h_pct": -1.2,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T04:31:05Z"
+        "updated_at": "2026-12-17T08:38:01Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-17T04:31:08Z",
+      "generated_at": "2026-12-17T08:38:04Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 230,
-      "matured_7d_count": 203,
-      "verdict": "已完成 230 条 24h 样本与 203 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.8%（均值 -0.76%），BTC 7d 胜率 34.8%（均值 -3.70%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
+      "matured_24h_count": 232,
+      "matured_7d_count": 204,
+      "verdict": "已完成 232 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.8%（均值 -0.76%），BTC 7d 胜率 34.8%（均值 -3.70%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -128,29 +128,29 @@
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
           "sample_24h": 2,
-          "sample_7d": 1,
+          "sample_7d": 2,
           "trx_win_rate_24h": 50.0,
           "trx_avg_ret_24h": 0.38,
-          "trx_win_rate_7d": 0.0,
-          "trx_avg_ret_7d": -1.74,
+          "trx_win_rate_7d": 50.0,
+          "trx_avg_ret_7d": 0.69,
           "btc_win_rate_24h": 50.0,
           "btc_avg_ret_24h": -0.45,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -3.5
+          "btc_avg_ret_7d": -4.9
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 176,
+          "sample_24h": 178,
           "sample_7d": 153,
-          "trx_win_rate_24h": 43.8,
-          "trx_avg_ret_24h": -0.39,
+          "trx_win_rate_24h": 42.7,
+          "trx_avg_ret_24h": -0.41,
           "trx_win_rate_7d": 23.5,
-          "trx_avg_ret_7d": -3.23,
-          "btc_win_rate_24h": 42.6,
-          "btc_avg_ret_24h": -1.41,
+          "trx_avg_ret_7d": -3.22,
+          "btc_win_rate_24h": 43.3,
+          "btc_avg_ret_24h": -1.35,
           "btc_win_rate_7d": 10.5,
-          "btc_avg_ret_7d": -9.35
+          "btc_avg_ret_7d": -9.38
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -471,10 +471,10 @@
       },
       "backtest": {
         "btc_entry": 43970.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2826,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.03,
         "trx_ret_7d": null
       }
     },
@@ -507,10 +507,46 @@
       },
       "backtest": {
         "btc_entry": 43970.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2826,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.03,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 23008,
+      "fingerprint": "d1a7c54e3cf74e29d5d4086f",
+      "title": "孙宇晨最新三大预言",
+      "content": "孙宇晨最新三大预言 虎扑体育网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXamE5QXozZU14VTBxXzAtZ3ZhR0I5UlItQkhVZm9Oa3U1OXFoZVkwR0R0anJHQ1lQY0FQeWJ1RFBLRDZtTVNKT1lHRQ?oc=5",
+      "source_name": "虎扑体育网",
+      "source_type": "news",
+      "published_at": "2026-12-16T04:56:28Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-17T08:37:48Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨最新三大预言",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-17T08:38:02Z"
+      },
+      "backtest": {
+        "btc_entry": 44574.6,
+        "btc_ret_24h": 1.46,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2828,
+        "trx_ret_24h": -1.27,
         "trx_ret_7d": null
       }
     },
@@ -1739,10 +1775,10 @@
       "backtest": {
         "btc_entry": 48242.3,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.3,
         "trx_entry": 0.2712,
         "trx_ret_24h": -0.44,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.13
       }
     },
     {
@@ -1779,10 +1815,10 @@
       "backtest": {
         "btc_entry": 48481.1,
         "btc_ret_24h": -4.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -6.71,
         "trx_entry": 0.2715,
         "trx_ret_24h": -0.85,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.84
       }
     },
     {
@@ -1815,10 +1851,10 @@
       "backtest": {
         "btc_entry": 48481.1,
         "btc_ret_24h": -4.5,
-        "btc_ret_7d": -7.05,
+        "btc_ret_7d": -6.71,
         "trx_entry": 0.2715,
         "trx_ret_24h": -0.85,
-        "trx_ret_7d": 3.06
+        "trx_ret_7d": 2.84
       }
     },
     {
@@ -1851,10 +1887,10 @@
       "backtest": {
         "btc_entry": 48481.1,
         "btc_ret_24h": -4.5,
-        "btc_ret_7d": -7.05,
+        "btc_ret_7d": -6.71,
         "trx_entry": 0.2715,
         "trx_ret_24h": -0.85,
-        "trx_ret_7d": 3.06
+        "trx_ret_7d": 2.84
       }
     },
     {
@@ -5902,47 +5938,6 @@
         ],
         "summary": "[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun calls for Trump family-linked WLFI token to be delisted",
         "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 59497.0,
-        "btc_ret_24h": 0.82,
-        "btc_ret_7d": -28.95,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.2,
-        "trx_ret_7d": -14.84
-      }
-    },
-    {
-      "id": 232,
-      "fingerprint": "276b2e656e9d72ce30868dc9",
-      "title": "Justin Sun Alleges Fraud at World Liberty Financial as WLFI Token Halves and USD1 Stablecoin Breaks Its Dollar Peg",
-      "content": "Justin Sun Alleges Fraud at World Liberty Financial as WLFI Token Halves and USD1 Stablecoin Breaks Its Dollar Peg BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xbko2QmJlWURSN0R4NFI1XzRNbHVxejhUM1JkeEE4UnUtb1BOUmxiYmFDQjhtcTV2NzFKQ3ZlM2k0QkdHWGdHT0F3VWxQaHJGUmhnYU5weE1uN1hQMlVFakpQYzZoeXU0Nk1hYk5LQlpBdlBTZFE?oc=5",
-      "source_name": "BigGo Finance",
-      "source_type": "news",
-      "published_at": "2026-11-28T12:05:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 38,
-        "speech_type": "生态发布",
-        "assets": [
-          "USD1",
-          "WLFI"
-        ],
-        "narratives": [
-          "稳定币/支付"
-        ],
-        "summary": "[生态发布] 围绕 USD1、WLFI（稳定币/支付）：Justin Sun Alleges Fraud at World Liberty Financial as WLFI Token Halves and USD1 Stableco…",
-        "market_hint": "偏空/风险暴露信号：与 USD1/WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-06T09:55:27Z"
       },
