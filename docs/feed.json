@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-17T16:27:52Z",
+    "generated_at": "2026-12-17T20:23:32Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
+    "recent_24h_count": 3,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -33,7 +33,7 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 10
+        "count": 9
       },
       {
         "name": "花边/舆论噪音",
@@ -48,12 +48,12 @@
         "count": 2
       },
       {
-        "name": "稳定币/支付",
+        "name": "Meme/情绪热点",
         "count": 2
       },
       {
-        "name": "Meme/情绪热点",
-        "count": 2
+        "name": "稳定币/支付",
+        "count": 1
       }
     ],
     "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRUMP 及「监管/法律博弈、花边/舆论噪音」主线。",
@@ -68,40 +68,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45624.9,
-        "change_24h_pct": 6.79,
+        "price_usd": 46104.2,
+        "change_24h_pct": 5.39,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T16:27:47Z"
+        "updated_at": "2026-12-17T20:23:28Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1467.82,
-        "change_24h_pct": 11.79,
+        "price_usd": 1494.04,
+        "change_24h_pct": 10.52,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T16:27:47Z"
+        "updated_at": "2026-12-17T20:23:28Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2895e-06,
-        "change_24h_pct": -1.1,
+        "price_usd": 1.2981e-06,
+        "change_24h_pct": -0.17,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T16:27:49Z"
+        "updated_at": "2026-12-17T20:23:29Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2809,
-        "change_24h_pct": 0.68,
+        "price_usd": 0.2811,
+        "change_24h_pct": 0.57,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T16:27:48Z"
+        "updated_at": "2026-12-17T20:23:29Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-17T16:27:52Z",
+      "generated_at": "2026-12-17T20:23:32Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 236,
-      "matured_7d_count": 205,
-      "verdict": "已完成 236 条 24h 样本与 205 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 36.0%（均值 -0.92%），BTC 7d 胜率 32.0%（均值 -4.37%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
+      "matured_24h_count": 235,
+      "matured_7d_count": 204,
+      "verdict": "已完成 235 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 36.0%（均值 -0.92%），BTC 7d 胜率 32.0%（均值 -4.37%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -134,16 +134,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 181,
-          "sample_7d": 152,
-          "trx_win_rate_24h": 43.6,
-          "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 23.7,
-          "trx_avg_ret_7d": -3.21,
-          "btc_win_rate_24h": 45.9,
-          "btc_avg_ret_24h": -1.07,
-          "btc_win_rate_7d": 9.2,
-          "btc_avg_ret_7d": -9.51
+          "sample_24h": 180,
+          "sample_7d": 151,
+          "trx_win_rate_24h": 43.9,
+          "trx_avg_ret_24h": -0.43,
+          "trx_win_rate_7d": 24.5,
+          "trx_avg_ret_7d": -3.23,
+          "btc_win_rate_24h": 45.6,
+          "btc_avg_ret_24h": -1.14,
+          "btc_win_rate_7d": 9.3,
+          "btc_avg_ret_7d": -9.71
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -163,6 +163,42 @@
     }
   },
   "items": [
+    {
+      "id": 24241,
+      "fingerprint": "b5e2e53feb2f4cbe88ca6b54",
+      "title": "Justin Sun Sues Art Dealers Who Brokered Disputed Giacometti Deal With David Geffen",
+      "content": "Justin Sun Sues Art Dealers Who Brokered Disputed Giacometti Deal With David Geffen ARTnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkV3dVI3dDYzS1p5ZEVsOVJLdUpUR0lqX25QTUFfbkQzUVJsRUNCUzBMV3kwQkZlNnRfMlFuckxqRUZqelNlU3dlZk5jMmVDX0hGVHZnRGxYMGtWTnFRVHJVX1JUOWdwZFpaa3piaG9nckRRYTBJaXFveXdXeHJKc2FwWVlTa3RaNEhjbFFXTEdxVDlaTHJtMzlQckw5NTlZSlBRLUF0cXY?oc=5",
+      "source_name": "ARTnews.com",
+      "source_type": "news",
+      "published_at": "2026-12-17T20:09:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-17T20:23:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun Sues Art Dealers Who Brokered Disputed Giacometti Deal With David Geffen",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-17T20:23:29Z"
+      },
+      "backtest": {
+        "btc_entry": 46092.1,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2811,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 23546,
       "fingerprint": "be81b69b8c6fc7301cbcbf98",
@@ -282,7 +318,7 @@
       },
       "backtest": {
         "btc_entry": 43790.7,
-        "btc_ret_24h": 4.14,
+        "btc_ret_24h": 4.78,
         "btc_ret_7d": null,
         "trx_entry": 0.2796,
         "trx_ret_24h": 0.46,
@@ -3222,6 +3258,43 @@
       }
     },
     {
+      "id": 24337,
+      "fingerprint": "da10ee55255b2742a36e1516",
+      "title": "孙宇晨向布鲁克林遇袭身亡华人厨师家属捐赠15万美元",
+      "content": "孙宇晨向布鲁克林遇袭身亡华人厨师家属捐赠15万美元 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdmNONklBOHBqZ3VuMFZuUnRqU0VTblJMSlY5ODRUekVvUlp3SVNiUTZteE1Sdng3ajdmbFRjRFZ6YkNxNFhJQkg2cUhsd0dUbTJTVFZ3?oc=5",
+      "source_name": "X · 腾讯新闻",
+      "source_type": "x",
+      "published_at": "2026-12-08T08:00:00Z",
+      "language": "zh",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "x_index",
+        "query": "X 推文中文追踪"
+      },
+      "collected_at": "2026-12-17T20:23:25Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向布鲁克林遇袭身亡华人厨师家属捐赠15万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-17T20:23:29Z"
+      },
+      "backtest": {
+        "btc_entry": 47873.7,
+        "btc_ret_24h": 1.45,
+        "btc_ret_7d": -5.27,
+        "trx_entry": 0.2683,
+        "trx_ret_24h": 0.6,
+        "trx_ret_7d": 3.8
+      }
+    },
+    {
       "id": 4116,
       "fingerprint": "f179438735235ba04f46c74d",
       "title": "孙宇晨12小时前向Poloniex转移100枚WBTC和500万枚USDC",
@@ -4547,6 +4620,46 @@
       }
     },
     {
+      "id": 24362,
+      "fingerprint": "46a9d16d653f4c4107cf44b6",
+      "title": "孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上...",
+      "content": "孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上... 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ac3VTcGZvckhzQnJlZDdlWmFxcWpzRVlVOWdyc1JwdEhqTmlIVXJXa3FtNkNZOTMycGNtemxJanluSXV1RHFUd2JxSXRNZU91?oc=5",
+      "source_name": "访谈/视频 · 雪球",
+      "source_type": "youtube",
+      "published_at": "2026-12-02T08:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "adapter": "interview_index",
+        "video_id": "",
+        "has_transcript": false
+      },
+      "collected_at": "2026-12-17T20:23:26Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "人物访谈",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[人物访谈] 围绕 加密市场整体（AI/智能体）：孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上...",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-17T20:23:29Z"
+      },
+      "backtest": {
+        "btc_entry": 60024.8,
+        "btc_ret_24h": -12.51,
+        "btc_ret_7d": -19.09,
+        "trx_entry": 0.2941,
+        "trx_ret_24h": -3.33,
+        "trx_ret_7d": -8.23
+      }
+    },
+    {
       "id": 23983,
       "fingerprint": "4f2f98ac829851d2d8f81294",
       "title": "“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴",
@@ -5816,128 +5929,6 @@
         "market_hint": "偏空/风险暴露信号：与 WLFI/TRUMP 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-10T13:20:29Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 211,
-      "fingerprint": "96b97d0fc6f2baf12b5b7d87",
-      "title": "Justin Sun Calls for Exchanges to Delist WLFI as Token Plunges More Than 50%",
-      "content": "Justin Sun Calls for Exchanges to Delist WLFI as Token Plunges More Than 50% Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWE5yYUE3c0J5ZVJfQ0d2dERLNld4UjRtWWY5UmZFS1dGeXBneS05TEN1b0RsbU85dGt6SDBQVWJ3LVNFYzIzNmJZbDBZZk9iNFA1ODVmNlVVWU92VzFmZkFvMEwzRnR1dkFPSVJlVk55OHRMOFVlajhCak13MlBvMkJRWkQ3cjBUVGFndE1qYXptaFRWNDNqWUZiblR4Z1E?oc=5",
-      "source_name": "Yahoo Finance",
-      "source_type": "news",
-      "published_at": "2026-11-28T16:40:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 39,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 WLFI（交易所/资金动向）：Justin Sun Calls for Exchanges to Delist WLFI as Token Plunges More Than 50%",
-        "market_hint": "偏空/风险暴露信号：与 WLFI 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 14648,
-      "fingerprint": "778d6418f1b8fcdfdc5bebab",
-      "title": "New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance and Justin Sun",
-      "content": "New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance and Justin Sun Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dEEyRGRWRDdpRHEtdHI1SzJ5b0RSbm1KVU1DSWwtdS1QaklvVDRhS1RSYVRhQXhKSEc0b1g2aTVPMExNaHQzd19vVUtxYUhFNFdKS2Zn?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-11-28T16:16:07Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-13T05:52:15Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "宏观观点",
-        "assets": [
-          "TRUMP",
-          "BNB"
-        ],
-        "narratives": [
-          "Meme/情绪热点",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 TRUMP、BNB（Meme/情绪热点 / 宏观/政经周期）：New Crisis in the Trump Family’s Cryptocurrency Project: Tensions Escalate with Binance an…",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP/BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-13T05:52:28Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 9719,
-      "fingerprint": "a6763e932701844d1cb75278",
-      "title": "Justin Sun Calls for WLFI Token Delisting Amid Legal Dispute with World Liberty",
-      "content": "Justin Sun Calls for WLFI Token Delisting Amid Legal Dispute with World Liberty KuCoin",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1JJY2pkVTcyM1pDTHhQS2w0WWtIQUFBZktVbHNXNzJJQlFUNGMweDkwTXF4ZDRaWE5TQlh2eXc2QVBId1JVYmZMMFIySXZGM3BpdVZ1UnR6Y3ZQS1R5VXBKVmJLaXZ4X0R4X2ROZTIwRnVqdTVxeGhySVFVZnZTUHU2WXVaV2t5SnFfOW9yWUd0bGJpTzdnajFKMzV3MU5YNEw5YUNNQlRnUElCNUVhZVhBRQ?oc=5",
-      "source_name": "KuCoin",
-      "source_type": "news",
-      "published_at": "2026-11-28T14:43:54Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-10T20:58:17Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 WLFI（交易所/资金动向）：Justin Sun Calls for WLFI Token Delisting Amid Legal Dispute with World Liberty",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-10T20:58:29Z"
       },
       "backtest": {
         "btc_entry": 59343.7,
