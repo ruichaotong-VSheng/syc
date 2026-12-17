@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-17T12:27:24Z",
+    "generated_at": "2026-12-17T16:27:52Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 6,
+    "recent_24h_count": 2,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -68,54 +68,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45840.3,
-        "change_24h_pct": 4.06,
+        "price_usd": 45624.9,
+        "change_24h_pct": 6.79,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T12:27:19Z"
+        "updated_at": "2026-12-17T16:27:47Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1443.22,
-        "change_24h_pct": 5.23,
+        "price_usd": 1467.82,
+        "change_24h_pct": 11.79,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T12:27:19Z"
+        "updated_at": "2026-12-17T16:27:47Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2955e-06,
-        "change_24h_pct": 0.0,
+        "price_usd": 1.2895e-06,
+        "change_24h_pct": -1.1,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T12:27:21Z"
+        "updated_at": "2026-12-17T16:27:49Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.279,
-        "change_24h_pct": -0.92,
+        "price_usd": 0.2809,
+        "change_24h_pct": 0.68,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T12:27:20Z"
+        "updated_at": "2026-12-17T16:27:48Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-17T12:27:24Z",
+      "generated_at": "2026-12-17T16:27:52Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 233,
-      "matured_7d_count": 204,
-      "verdict": "已完成 233 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -0.61%），BTC 7d 胜率 33.3%（均值 -3.76%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
+      "matured_24h_count": 236,
+      "matured_7d_count": 205,
+      "verdict": "已完成 236 条 24h 样本与 205 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 36.0%（均值 -0.92%），BTC 7d 胜率 32.0%（均值 -4.37%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 25,
-          "sample_7d": 24,
-          "trx_win_rate_24h": 44.0,
-          "trx_avg_ret_24h": 0.15,
-          "trx_win_rate_7d": 37.5,
-          "trx_avg_ret_7d": -0.61,
-          "btc_win_rate_24h": 44.0,
-          "btc_avg_ret_24h": -0.09,
-          "btc_win_rate_7d": 33.3,
-          "btc_avg_ret_7d": -3.76
+          "sample_24h": 26,
+          "sample_7d": 25,
+          "trx_win_rate_24h": 42.3,
+          "trx_avg_ret_24h": 0.02,
+          "trx_win_rate_7d": 36.0,
+          "trx_avg_ret_7d": -0.92,
+          "btc_win_rate_24h": 42.3,
+          "btc_avg_ret_24h": -0.57,
+          "btc_win_rate_7d": 32.0,
+          "btc_avg_ret_7d": -4.37
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -134,16 +134,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 179,
+          "sample_24h": 181,
           "sample_7d": 152,
-          "trx_win_rate_24h": 41.3,
-          "trx_avg_ret_24h": -0.44,
-          "trx_win_rate_7d": 23.0,
-          "trx_avg_ret_7d": -3.24,
-          "btc_win_rate_24h": 44.1,
-          "btc_avg_ret_24h": -1.22,
-          "btc_win_rate_7d": 10.5,
-          "btc_avg_ret_7d": -9.45
+          "trx_win_rate_24h": 43.6,
+          "trx_avg_ret_24h": -0.41,
+          "trx_win_rate_7d": 23.7,
+          "trx_avg_ret_7d": -3.21,
+          "btc_win_rate_24h": 45.9,
+          "btc_avg_ret_24h": -1.07,
+          "btc_win_rate_7d": 9.2,
+          "btc_avg_ret_7d": -9.51
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -193,10 +193,10 @@
         "analyzed_at": "2026-12-17T12:27:21Z"
       },
       "backtest": {
-        "btc_entry": 45829.5,
+        "btc_entry": 45533.5,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.279,
+        "trx_entry": 0.2806,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -282,10 +282,10 @@
       },
       "backtest": {
         "btc_entry": 43790.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2796,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.46,
         "trx_ret_7d": null
       }
     },
@@ -320,10 +320,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.47,
         "trx_ret_7d": null
       }
     },
@@ -358,10 +358,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.47,
         "trx_ret_7d": null
       }
     },
@@ -394,10 +394,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.47,
         "trx_ret_7d": null
       }
     },
@@ -435,10 +435,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": 6.97,
+        "btc_ret_24h": 6.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": -0.11,
+        "trx_ret_24h": 0.47,
         "trx_ret_7d": null
       }
     },
@@ -476,10 +476,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": 6.97,
+        "btc_ret_24h": 6.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": -0.11,
+        "trx_ret_24h": 0.47,
         "trx_ret_7d": null
       }
     },
@@ -1719,10 +1719,10 @@
       "backtest": {
         "btc_entry": 47242.0,
         "btc_ret_24h": -1.13,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -3.62,
         "trx_entry": 0.2703,
         "trx_ret_24h": -0.59,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.81
       }
     },
     {
@@ -4547,6 +4547,43 @@
       }
     },
     {
+      "id": 23983,
+      "fingerprint": "4f2f98ac829851d2d8f81294",
+      "title": "“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴",
+      "content": "“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic3hTcWNkOFVBU1JIWk1sSy1vRE5IUlFoTVpZVG9sT1NhVEdCUzVRS2xVRVgydmNjYTdQRUpQY0oxSE5KcnFLa1FmRC1LaEJmcEdMY0Rn?oc=5",
+      "source_name": "X · 腾讯新闻",
+      "source_type": "x",
+      "published_at": "2026-12-02T08:00:00Z",
+      "language": "zh",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "x_index",
+        "query": "X 推文中文追踪"
+      },
+      "collected_at": "2026-12-17T16:27:44Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 60,
+        "speech_type": "热点造势",
+        "assets": [],
+        "narratives": [],
+        "summary": "[热点造势] 围绕 加密市场整体（综合行业动态）：“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴",
+        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-17T16:27:49Z"
+      },
+      "backtest": {
+        "btc_entry": 60024.8,
+        "btc_ret_24h": -12.51,
+        "btc_ret_7d": -19.09,
+        "trx_entry": 0.2941,
+        "trx_ret_24h": -3.33,
+        "trx_ret_7d": -8.23
+      }
+    },
+    {
       "id": 22260,
       "fingerprint": "9ecc9d84dc5d2830474ff754",
       "title": "孙宇晨悼念巴菲特：深感悲痛， 将秉持教诲继续投资",
@@ -5901,44 +5938,6 @@
         "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-10T20:58:29Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 10753,
-      "fingerprint": "629264aa42dbf1dd1f6ba72c",
-      "title": "Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the Exchange",
-      "content": "Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the Exchange Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiaFN2dC1ZekNmNXByX29lMWc4VnltaHNXbGp0dzVtNTNMWkJreVhQV1cybU5vOXZsckNDbXRsdFh5ajBFcC1XMDVyQlJwUlBkOUU4OHkwSQ?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-11-28T14:41:07Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-11T09:35:33Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Former FTX Executive Reveals for the First Time: Justin Sun Offered $4 Billion to Save the…",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-11T09:35:46Z"
       },
       "backtest": {
         "btc_entry": 59343.7,
