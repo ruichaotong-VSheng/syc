@@ -1,21 +1,17 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-17T08:38:04Z",
+    "generated_at": "2026-12-17T12:27:24Z",
     "engine": "rule",
-    "pulse_score": 49,
+    "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 7,
+    "recent_24h_count": 6,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 14
-      },
-      {
-        "name": "TRX",
-        "count": 2
+        "count": 15
       },
       {
         "name": "BTC",
@@ -23,18 +19,14 @@
       },
       {
         "name": "TRUMP",
+        "count": 2
+      },
+      {
+        "name": "USD1",
         "count": 1
       },
       {
-        "name": "ETH",
-        "count": 1
-      },
-      {
-        "name": "USDT",
-        "count": 1
-      },
-      {
-        "name": "BNB",
+        "name": "TRX",
         "count": 1
       }
     ],
@@ -52,77 +44,78 @@
         "count": 4
       },
       {
+        "name": "AI/智能体",
+        "count": 2
+      },
+      {
         "name": "稳定币/支付",
         "count": 2
       },
       {
         "name": "Meme/情绪热点",
-        "count": 1
-      },
-      {
-        "name": "AI/智能体",
-        "count": 1
+        "count": 2
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 49/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、TRX、BTC 及「监管/法律博弈、花边/舆论噪音」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、TRUMP 及「监管/法律博弈、花边/舆论噪音」主线。",
     "bullish_signals": [
       "[2026-12-11] Justin Sun Scores Court Win as World Liberty Financial Ordered to → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
+      "[2026-12-17] 财富蒸发 40 亿，特朗普家族的加密版图正在瓦解 → 防御/危机公关信号：涉及 BTC/USD1/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
       "[2026-12-13] 梁杰才家属发起的募捐已筹得约1233万美元，现已暂停捐款 → 防御/危机公关信号：涉及 TRX 与主流币 及 监管/法律博弈 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45204.2,
-        "change_24h_pct": 1.69,
+        "price_usd": 45840.3,
+        "change_24h_pct": 4.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T08:38:00Z"
+        "updated_at": "2026-12-17T12:27:19Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1409.0,
-        "change_24h_pct": 1.73,
+        "price_usd": 1443.22,
+        "change_24h_pct": 5.23,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T08:38:01Z"
+        "updated_at": "2026-12-17T12:27:19Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2877e-06,
-        "change_24h_pct": -1.37,
+        "price_usd": 1.2955e-06,
+        "change_24h_pct": 0.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T08:38:02Z"
+        "updated_at": "2026-12-17T12:27:21Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2797,
-        "change_24h_pct": -1.2,
+        "price_usd": 0.279,
+        "change_24h_pct": -0.92,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T08:38:01Z"
+        "updated_at": "2026-12-17T12:27:20Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-17T08:38:04Z",
+      "generated_at": "2026-12-17T12:27:24Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 232,
+      "matured_24h_count": 233,
       "matured_7d_count": 204,
-      "verdict": "已完成 232 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 34.8%（均值 -0.76%），BTC 7d 胜率 34.8%（均值 -3.70%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
+      "verdict": "已完成 233 条 24h 样本与 204 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 37.5%（均值 -0.61%），BTC 7d 胜率 33.3%（均值 -3.76%）； 「高调造势」组 24h TRX 均值 +0.38%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 25,
-          "sample_7d": 23,
+          "sample_7d": 24,
           "trx_win_rate_24h": 44.0,
           "trx_avg_ret_24h": 0.15,
-          "trx_win_rate_7d": 34.8,
-          "trx_avg_ret_7d": -0.76,
+          "trx_win_rate_7d": 37.5,
+          "trx_avg_ret_7d": -0.61,
           "btc_win_rate_24h": 44.0,
           "btc_avg_ret_24h": -0.09,
-          "btc_win_rate_7d": 34.8,
-          "btc_avg_ret_7d": -3.7
+          "btc_win_rate_7d": 33.3,
+          "btc_avg_ret_7d": -3.76
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -132,25 +125,25 @@
           "trx_win_rate_24h": 50.0,
           "trx_avg_ret_24h": 0.38,
           "trx_win_rate_7d": 50.0,
-          "trx_avg_ret_7d": 0.69,
+          "trx_avg_ret_7d": 0.49,
           "btc_win_rate_24h": 50.0,
           "btc_avg_ret_24h": -0.45,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -4.9
+          "btc_avg_ret_7d": -4.33
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 178,
-          "sample_7d": 153,
-          "trx_win_rate_24h": 42.7,
-          "trx_avg_ret_24h": -0.41,
-          "trx_win_rate_7d": 23.5,
-          "trx_avg_ret_7d": -3.22,
-          "btc_win_rate_24h": 43.3,
-          "btc_avg_ret_24h": -1.35,
+          "sample_24h": 179,
+          "sample_7d": 152,
+          "trx_win_rate_24h": 41.3,
+          "trx_avg_ret_24h": -0.44,
+          "trx_win_rate_7d": 23.0,
+          "trx_avg_ret_7d": -3.24,
+          "btc_win_rate_24h": 44.1,
+          "btc_avg_ret_24h": -1.22,
           "btc_win_rate_7d": 10.5,
-          "btc_avg_ret_7d": -9.38
+          "btc_avg_ret_7d": -9.45
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -170,6 +163,94 @@
     }
   },
   "items": [
+    {
+      "id": 23546,
+      "fingerprint": "be81b69b8c6fc7301cbcbf98",
+      "title": "Crypto billionaire Justin Sun behind ousted bid for Character.AI data",
+      "content": "Crypto billionaire Justin Sun behind ousted bid for Character.AI data 9fin",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NOWVlVkFOZW9FaVFSSkR4VHdDVzJIM1FTVS1xMl9BU2I0azZSajJHbGdyTGNYZExuMXB0aFFSRDY3ak5ldVljSVBkUGR1LUFucU4zNlhiblhTSUlfb19HRVJIRQ?oc=5",
+      "source_name": "9fin",
+      "source_type": "news",
+      "published_at": "2026-12-17T11:29:31Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-17T12:27:10Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：Crypto billionaire Justin Sun behind ousted bid for Character.AI data",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-17T12:27:21Z"
+      },
+      "backtest": {
+        "btc_entry": 45829.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.279,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 23634,
+      "fingerprint": "a22cd8271c5f4178b102fbf3",
+      "title": "财富蒸发 40 亿，特朗普家族的加密版图正在瓦解",
+      "content": "撰文：Luke Fountain，CNBC 编译：Luffy，Foresight News 美国总统特朗普家族发行的稳定币跌破了 1 美元。家族的旗舰加密项目紧急筹措现金，以避免强制清算。他的媒体公司不得不借钱还债。而以他命名的 Meme 币，以及他两个长子支持的比特币矿企，今年都跌了 80% 以上。(相关阅读：《 加密总统转身，走向了核聚变》) 这个把特朗普家族推上前所未有财富高度的庞大帝国，正在瓦解。 据 CNBC 对财务披露、公司记录和 FactSet 数据的分析，今年截至 12 月 8 日，特朗普家族三大核心加密资产 ——World Liberty 的 WLFI 代币、Truth Social 母公司特朗普媒体集团（股票代码 DJT）和比特币矿企 American Bitcoin（股票代码 ABTC）—— 已有近 40 亿美元账面财富蒸发，从约 45 亿美元降至 5.4 亿美元，跌幅 88%。感恩节前一天以来，已有近 7 亿美元消失。 该分析使用截至 11 月可获得的财务披露、公司文件和链上记录中的持股信息，估算特朗普家族持仓的价值变化，并假设此后持股没有变动。分析不包括特朗普的 Meme 币，因为特朗普家族在其中的确切持仓不够清晰。 即便在一个因对 AI 和量子计算进展的担忧而阴云密布的加密市场里，与特朗普相关的资产也格外扎眼：包括总统的 Meme 币在内，这四种资产今年截至 12 月 8 日的跌幅在 75% 到 95% 之间，而比特币同期跌了 46%。 「特朗普家族旗下那些实体公司正在崩盘。」 加密怀疑论者 Molly White 说。她一直在追踪这个家族的加密业务，并经营着付费通讯 Citation Needed。她指出特朗普家族的收入来自代币销售、股权交易和稳定币收入。 「看起来存在一场持续不断的圈钱把戏，靠把总统职位变现来维持，」Richard Painter 说。他曾是乔治·布什总统任内的白宫首席伦理律师，现在是明尼苏达大学的企业法教授。 白宫发言人 Davis Ingle 把关于利益冲突的指控斥为 「不负责任」。 「特朗普总统只为美国公众的最大利益行事。这也是为什么尽管多年来针对他和他的企业有种种谎言和不实指控，美国人民仍以压倒性多数再次选他担任这一职务。」Ingle 说。 Ingle 表示，特朗普的股票和债券组合由他人独立管理，但他没有回应 CNBC 就特朗普家族加密业务提出的具体问题。 American Bitcoin 发言人 Karina Flanagan 让 CNBC 参考该公司向 SEC 提交的公开文件。Trump Organization、World Liberty Financial、AI Financial、Trump Media 以及特朗普 Meme 币的代表，均未回应置评请求。 但今年的数十亿美元账面亏损，并不能抹掉特朗普家族已经赚到手的钱。仅总统本人，2025 年就报告了约 14 亿美元收入，这部分得益于一些商业安排：无论这些加密货币后来表现如何，家族都能从代币销售中获利。买家此后承受了惨重损失，而特朗普家族早已把销售所得收进囊中。 数十亿美元蒸发 特朗普家族加密业务崩塌的核心，是特朗普和他的儿子们 2024 年帮助创办的 World Liberty Financial。 据 CNBC 分析显示，其代币 WLFI 从年初约 14 美分跌到 12 月 8 日的不到 1 美分，特朗普家族持仓估值从近 30 亿美元降至约 1.45 亿美元。这一暴跌大约占家族三项持仓估计账面损失的 70%。 特朗普家族持有的代币受 World Liberty Financial 和交易所施加的交易限制，CNBC 的估值基于可自由交易代币的市场价格。 损失还在加速。自 2026 年第三季度末以来，特朗普家族在 WLFI、特朗普媒体集团和 American Bitcoin（由特朗普两个长子支持的比特币矿企）的持仓估计缩水 17 亿美元，相当于这些持仓价值的四分之三。 Eric Trump 在 American Bitcoin 的股份，在 2025 年 9 月上市首日峰值时价值近 10 亿美元。到 12 月 8 日，按 CNBC 基于证券文件和股价的估算（并假设自 4 月披露持仓以来既未买入也未卖出），这部分只值 2300 万美元。 「代币价格完全取决于政治事件。」 加密数据公司 Kaiko 的研究分析师 Andrew Yang 说，他指出中期选举后出现了急剧抛售。 福布斯 11 月 30 日估计特朗普净资产为 61 亿美元，当月减少近 3 亿美元，但仍远高于其在 2024 年大选前的估值。 部分原因是，特朗普家族可以通过卖币赚钱。 以 World Liberty Financial 为例，据该公司披露，与特朗普关联的公司 DT Marks DEFI 有权从某些代币销售中获益，而买家主要依赖 WLFI 升值。CNBC 根据原始买入价和 12 月 8 日 WLFI 市价估算，该项目前两次公开发行售出、以及被 AI Financial（WLFI 财库公司）买入的代币，价值已蒸发近 18 亿美元。 许多早期买家仍持有原始持仓的 80%。据一份 4 月的治理文件，接受新释放时间表的投资者，这些代币将在 2028 年 5 月到 2030 年 5 月之间逐步解锁。 「必须立即采取行动。」 加密富豪 Justin Sun 在 X 上发文，呼吁将 WLFI 下架。他是 World Liberty Financial 最大的早期支持者之一。 Sun 此前投资了 WLFI，并在 4 月起诉该公司，指控其对自己的持仓施加不当限制；公司否认了他的指控，并于 5 月在佛罗里达州法院反诉其诽谤。 AI Financial 的麻烦不止于代币持仓。2025 年 8 月 13 日，Eric Trump 和 Donald Trump Jr. 为庆祝公司与 World Liberty Financial 15 亿美元的合作、以及该公司囤积 WLFI 的计划，敲响了纳斯达克开市钟。到 12 月 8 日，其股价已几乎跌至谷底，两天后公司实施反向拆股，以避免从纳斯达克退市。它必须在期限内恢复符合交易所的最低股价要求。 以总统命名的 Meme 币也是同样的故事。根据特朗普的披露，这枚代币在 2025 年为他赚了 6.35 亿美元，但其价格已从 70 多美元的峰值暴跌至 12 月 8 日的约 75 美分。 亏损加剧之际，国会民主党人正在加大对特朗普加密业务的审查。康涅狄格州参议员 Richard Blumenthal 已要求 World Liberty Financial 和特朗普 Meme 币背后的公司，在 1 月 4 日前交出他调查中要求的记录。 2025 年 8 月 13 日，纽约，Eric Trump（右）与兄弟 Donald Trump Jr.（左）、World Liberty Financial 联合创始人兼 CEO Zach Witkoff（中）共同敲响纳斯达克开市钟，庆祝双方 15 亿美元合作。 账面亏损之外 加密货币暴跌加剧，如今正威胁着该家族赖以积累财富的部分收入来源。 以 World Liberty Financial 的稳定币为例。它被设计为锚定 1 美元，靠储备赚取利息，这使 World Liberty Financial 即便在加密价格下跌时也能赚钱。 但自 9 月底以来，USD1 的流通量减少了一半以上，到 12 月 8 日为 21 亿美元。据 CNBC 基于该稳定币流通量和政府货币市场基金收益率估算，其潜在年化储备利息收入几乎减半，降至 8300 万美元。对这项业务来说，这是个挫折。据特朗普的年度财务披露，他去年报告了与股权交易相关的近 1.97 亿美元收益。 压力还在加大。11 月 USD1 一度跌破 1 美元，引发监管审查，也让外界更关注 World Liberty Financial 申请银行牌照一事。WLFI 暴跌迫使这家公司紧急筹措现金，偿还 12 月 1 日到期的一笔以自家加密货币为抵押的贷款。 以比特币作抵押借款，也让特朗普媒体集团承受更多财务压力。据 CNBC 分析，特朗普在该公司的持股今年已缩水超过 11 亿美元。 11 月 30 日，特朗普媒体集团不得不支付近 8.84 亿美元，因为所有为该公司 2025 年加密货币战略提供资金的剩余投资者都选择套现。 为了支付这笔账，特朗普媒体集团做了再融资：从 Coinbase 子公司借 2.5 亿美元，从 Blockchain.com 关联方借 2 亿美元。据联邦选举委员会记录，Coinbase 在 2026 年选举上花了近 5800 万美元， Blockchain.com 则向特朗普的主要超级政治行动委员会捐了 500 万美元。 Blockchain.com 此前告诉 CNBC，这笔贷款符合其标准放贷流程；Coinbase 表示，过去一年它发放了数百笔贷款，其机构贷款均有充分抵押。 这次再融资缓解了特朗普媒体集团眼前的现金紧张。但据 CNBC 按初始借款利率计算，原本无息的债务现在每年要付约 3000 万美元利息。按年化金额算，一个月的利息几乎等于公司整个第三季度的营收。 比特币若继续下跌，可能迫使 特朗普媒体集团追加抵押品。据路透社 12 月 4 日报道，拿到贷款几天内，公司就不得不转出 2500 万美元，以满足 Blockchain.com 的保证金追缴要求。 White 说：「该公司解决了一个流动性问题，又制造了另一个。他们没有带来足以支撑股价的可观收入，而且他们的商业战略也显得步履维艰。」",
+      "url": "https://www.panewslab.com/zh/articles/01a28330-63fb-7434-9b54-d22cad6ee522",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-17T08:48:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-17T12:27:11Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "defensive",
+        "sentiment_score": 25,
+        "speech_type": "回应辟谣",
+        "assets": [
+          "BTC",
+          "USD1",
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "AI/智能体",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[回应辟谣] 围绕 BTC、USD1、WLFI、TRUMP（稳定币/支付 / Meme/情绪热点）：财富蒸发 40 亿，特朗普家族的加密版图正在瓦解",
+        "market_hint": "防御/危机公关信号：涉及 BTC/USD1/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-17T12:27:21Z"
+      },
+      "backtest": {
+        "btc_entry": 45758.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2786,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 21813,
       "fingerprint": "e4d96a24b49cfe379940f02d",
@@ -354,10 +435,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.97,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -395,10 +476,10 @@
       },
       "backtest": {
         "btc_entry": 42842.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.97,
         "btc_ret_7d": null,
         "trx_entry": 0.2793,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -435,10 +516,10 @@
       },
       "backtest": {
         "btc_entry": 43970.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2826,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.42,
         "trx_ret_7d": null
       }
     },
@@ -471,10 +552,10 @@
       },
       "backtest": {
         "btc_entry": 43970.7,
-        "btc_ret_24h": 2.8,
+        "btc_ret_24h": 4.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2826,
-        "trx_ret_24h": -1.03,
+        "trx_ret_24h": -1.42,
         "trx_ret_7d": null
       }
     },
@@ -507,10 +588,10 @@
       },
       "backtest": {
         "btc_entry": 43970.7,
-        "btc_ret_24h": 2.8,
+        "btc_ret_24h": 4.07,
         "btc_ret_7d": null,
         "trx_entry": 0.2826,
-        "trx_ret_24h": -1.03,
+        "trx_ret_24h": -1.42,
         "trx_ret_7d": null
       }
     },
@@ -1689,10 +1770,10 @@
       "backtest": {
         "btc_entry": 48242.3,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.15,
         "trx_entry": 0.2712,
         "trx_ret_24h": -0.44,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.73
       }
     },
     {
@@ -1725,10 +1806,10 @@
       "backtest": {
         "btc_entry": 48242.3,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -5.15,
         "trx_entry": 0.2712,
         "trx_ret_24h": -0.44,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.73
       }
     },
     {
@@ -1775,10 +1856,10 @@
       "backtest": {
         "btc_entry": 48242.3,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": -6.3,
+        "btc_ret_7d": -5.15,
         "trx_entry": 0.2712,
         "trx_ret_24h": -0.44,
-        "trx_ret_7d": 3.13
+        "trx_ret_7d": 2.73
       }
     },
     {
@@ -5866,88 +5947,6 @@
         "trx_entry": 0.2999,
         "trx_ret_24h": -0.27,
         "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 12301,
-      "fingerprint": "ab6dd06884ea9d4a14e6bc20",
-      "title": "FTX前COO：孙宇晨曾提出40亿美元流动性支持，但未能赶上破产进程",
-      "content": "FTX前COO：孙宇晨曾提出40亿美元流动性支持，但未能赶上破产进程 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWWZFNjVVMW5FRXJPWU1VVTNCbmxsQVJiUDlFcFFITVVvdE1BZng2cGxsaFBkVFFVa0x1U1FjRGdyRVh6Z2lVblZTbHU2Y0Y3cDZSb1ZZZGc1Yl9MLS1IOFFqaTM4Zw?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-28T14:09:43Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-12T05:07:10Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 37,
-        "speech_type": "生态发布",
-        "assets": [],
-        "narratives": [
-          "监管/法律博弈",
-          "DeFi/生态质押",
-          "交易所/资金动向"
-        ],
-        "summary": "[生态发布] 围绕 加密市场整体（监管/法律博弈 / DeFi/生态质押）：FTX前COO：孙宇晨曾提出40亿美元流动性支持，但未能赶上破产进程",
-        "market_hint": "偏空/风险暴露信号：与 TRX 与主流币 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-12T05:07:20Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
-      }
-    },
-    {
-      "id": 216,
-      "fingerprint": "67866a4ac9de12e79ad36d07",
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "content": "Justin Sun calls for Trump family-linked WLFI token to be delisted TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPck1GS3hyRVdGa0xLOWpuU2JNdklwbHFoVm4wOERpYWNaQVVrLUtEbTZhSkp0Z001T0lEbFpKLTNZTlhSVVBKdlZlTG5JYkNzNEw0RUtPeTdQNGpRRy03Y3NpTENFSVB0d2szWllHUzc1WDUzb0xORjlKWnZVRmJBVzhOUVJ6cVJxVURJODVCYTVibndzS1FHV0pmcldwZUsweXotVFI5WUVlWlVrMkhkcndCUzFVVkoxWXRmdE5CVXdVUFJXMVloTDhn?oc=5",
-      "source_name": "TradingView",
-      "source_type": "news",
-      "published_at": "2026-11-28T13:28:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "宏观观点",
-        "assets": [
-          "WLFI",
-          "TRUMP"
-        ],
-        "narratives": [
-          "Meme/情绪热点",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun calls for Trump family-linked WLFI token to be delisted",
-        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 59497.0,
-        "btc_ret_24h": 0.82,
-        "btc_ret_7d": -28.95,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.2,
-        "trx_ret_7d": -14.84
       }
     }
   ]
