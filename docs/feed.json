@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-17T20:23:32Z",
+    "generated_at": "2026-12-18T00:24:39Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -68,35 +68,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46104.2,
-        "change_24h_pct": 5.39,
+        "price_usd": 45204.0,
+        "change_24h_pct": 2.98,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T20:23:28Z"
+        "updated_at": "2026-12-18T00:24:35Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1494.04,
-        "change_24h_pct": 10.52,
+        "price_usd": 1449.26,
+        "change_24h_pct": 6.83,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T20:23:28Z"
+        "updated_at": "2026-12-18T00:24:36Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2981e-06,
-        "change_24h_pct": -0.17,
+        "price_usd": 1.3e-06,
+        "change_24h_pct": -0.03,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T20:23:29Z"
+        "updated_at": "2026-12-18T00:24:36Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2811,
-        "change_24h_pct": 0.57,
+        "price_usd": 0.2795,
+        "change_24h_pct": -0.24,
         "source": "Gate.io",
-        "updated_at": "2026-12-17T20:23:29Z"
+        "updated_at": "2026-12-18T00:24:36Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-17T20:23:32Z",
+      "generated_at": "2026-12-18T00:24:39Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 235,
@@ -134,30 +134,30 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 180,
-          "sample_7d": 151,
-          "trx_win_rate_24h": 43.9,
-          "trx_avg_ret_24h": -0.43,
-          "trx_win_rate_7d": 24.5,
-          "trx_avg_ret_7d": -3.23,
-          "btc_win_rate_24h": 45.6,
-          "btc_avg_ret_24h": -1.14,
+          "sample_24h": 179,
+          "sample_7d": 150,
+          "trx_win_rate_24h": 44.1,
+          "trx_avg_ret_24h": -0.42,
+          "trx_win_rate_7d": 24.7,
+          "trx_avg_ret_7d": -3.24,
+          "btc_win_rate_24h": 45.3,
+          "btc_avg_ret_24h": -1.13,
           "btc_win_rate_7d": 9.3,
-          "btc_avg_ret_7d": -9.71
+          "btc_avg_ret_7d": -9.77
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 27,
-          "sample_7d": 26,
-          "trx_win_rate_24h": 11.1,
-          "trx_avg_ret_24h": -0.62,
-          "trx_win_rate_7d": 7.7,
-          "trx_avg_ret_7d": -11.65,
-          "btc_win_rate_24h": 44.4,
-          "btc_avg_ret_24h": -0.09,
+          "sample_24h": 28,
+          "sample_7d": 27,
+          "trx_win_rate_24h": 10.7,
+          "trx_avg_ret_24h": -0.68,
+          "trx_win_rate_7d": 7.4,
+          "trx_avg_ret_7d": -11.6,
+          "btc_win_rate_24h": 46.4,
+          "btc_avg_ret_24h": 0.04,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -22.75
+          "btc_avg_ret_7d": -22.61
         }
       ]
     }
@@ -191,10 +191,10 @@
         "analyzed_at": "2026-12-17T20:23:29Z"
       },
       "backtest": {
-        "btc_entry": 46092.1,
+        "btc_entry": 44839.0,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2811,
+        "trx_entry": 0.2786,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -5298,6 +5298,48 @@
       }
     },
     {
+      "id": 24640,
+      "fingerprint": "3df6d8b7e5418f51005ab279",
+      "title": "Justin Sun Turns Against Trump’s Crypto Venture as WLFI Plunges 69%",
+      "content": "Justin Sun Turns Against Trump’s Crypto Venture as WLFI Plunges 69% Crypto News Australia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSjUwMVROYlJjdmN1ZjQxOTUtdHBEUWRMZHlpTDV6VFRGdWhCc2NnZGtfeFUyR3V0VzlmMmJWNDlCYkNERnB2a0puWlB0cFlHejZ4OHFkODJzajF0c3ZreTVtS0Z5bzFFcjJ2NHFyZFpMcHMwenRIUTVjX1ZlaThBNnF5Z2ZFMmREcl8zMmJFSnM2SEdJM0NTem92cVVPQ255RjBpdGhEQQ?oc=5",
+      "source_name": "Crypto News Australia",
+      "source_type": "news",
+      "published_at": "2026-11-30T12:56:24Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-18T00:24:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bearish",
+        "sentiment_score": 39,
+        "speech_type": "宏观观点",
+        "assets": [
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun Turns Against Trump’s Crypto Venture as WLFI Plunges 69%",
+        "market_hint": "偏空/风险暴露信号：与 WLFI/TRUMP 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-18T00:24:36Z"
+      },
+      "backtest": {
+        "btc_entry": 58895.3,
+        "btc_ret_24h": 3.62,
+        "btc_ret_7d": -19.14,
+        "trx_entry": 0.2962,
+        "trx_ret_24h": -2.13,
+        "trx_ret_7d": -10.26
+      }
+    },
+    {
       "id": 21522,
       "fingerprint": "6c503524c3119475aaccd603",
       "title": "Justin Sun Accuses WLFI of Insider Selling as Keel Infrastructure Dumps $192.2M Bitcoin Treasury for AI Pivot",
@@ -5895,48 +5937,6 @@
         "trx_entry": 0.2996,
         "trx_ret_24h": -0.4,
         "trx_ret_7d": -14.82
-      }
-    },
-    {
-      "id": 8966,
-      "fingerprint": "6f33e12384aa5576ed4c6ac7",
-      "title": "Justin Sun Calls for Trump's WLFI Coin to Be Delisted as Its Price Crashes 50%",
-      "content": "Justin Sun Calls for Trump's WLFI Coin to Be Delisted as Its Price Crashes 50% Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1NqMFF1Q09lbTcyMi1YUlY2X1lPT054RURwaUplc3UxdkY2b1ljZlR5cXcwdk15YU5WLWlqbmUteGVGSUlQSkZyMHlTcnI5bG5KTW1ONUhHN1ZIZDBRZEx2RUo4U1VLWm0xeXJsdXlkcmJWWnBiNmtjTGxGRk4zYzFXcTY3TmNLOHpPRDl3WlVuSlBfcXRBVXZxZ3pnUXVOMDZZY3hiYjk5QQ?oc=5",
-      "source_name": "Coinpaper",
-      "source_type": "news",
-      "published_at": "2026-11-28T17:06:25Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-10T13:20:17Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 38,
-        "speech_type": "宏观观点",
-        "assets": [
-          "WLFI",
-          "TRUMP"
-        ],
-        "narratives": [
-          "Meme/情绪热点",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun Calls for Trump's WLFI Coin to Be Delisted as Its Price Crashes 50%",
-        "market_hint": "偏空/风险暴露信号：与 WLFI/TRUMP 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-10T13:20:29Z"
-      },
-      "backtest": {
-        "btc_entry": 59343.7,
-        "btc_ret_24h": 1.88,
-        "btc_ret_7d": -27.19,
-        "trx_entry": 0.2999,
-        "trx_ret_24h": -0.27,
-        "trx_ret_7d": -14.94
       }
     }
   ]
