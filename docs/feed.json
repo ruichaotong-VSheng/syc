@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-19T12:21:54Z",
+    "generated_at": "2026-12-19T16:20:51Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 18,
+    "recent_24h_count": 11,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -19,7 +19,7 @@
       },
       {
         "name": "BTC",
-        "count": 6
+        "count": 7
       },
       {
         "name": "TRUMP",
@@ -45,7 +45,7 @@
       },
       {
         "name": "AI/智能体",
-        "count": 8
+        "count": 7
       },
       {
         "name": "宏观/政经周期",
@@ -79,52 +79,52 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47199.6,
-        "change_24h_pct": 5.99,
+        "price_usd": 47221.4,
+        "change_24h_pct": 4.27,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T12:21:51Z"
+        "updated_at": "2026-12-19T16:20:47Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1564.37,
-        "change_24h_pct": 8.57,
+        "price_usd": 1564.24,
+        "change_24h_pct": 4.85,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T12:21:51Z"
+        "updated_at": "2026-12-19T16:20:48Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2907e-06,
-        "change_24h_pct": -0.43,
+        "price_usd": 1.3031e-06,
+        "change_24h_pct": 0.51,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T12:21:52Z"
+        "updated_at": "2026-12-19T16:20:49Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2831,
-        "change_24h_pct": 0.56,
+        "price_usd": 0.2832,
+        "change_24h_pct": 0.89,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T12:21:52Z"
+        "updated_at": "2026-12-19T16:20:48Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-19T12:21:54Z",
+      "generated_at": "2026-12-19T16:20:51Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 221,
-      "matured_7d_count": 180,
-      "verdict": "已完成 221 条 24h 样本与 180 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
+      "matured_24h_count": 228,
+      "matured_7d_count": 181,
+      "verdict": "已完成 228 条 24h 样本与 181 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 23,
+          "sample_24h": 25,
           "sample_7d": 20,
-          "trx_win_rate_24h": 47.8,
-          "trx_avg_ret_24h": -0.16,
+          "trx_win_rate_24h": 52.0,
+          "trx_avg_ret_24h": -0.1,
           "trx_win_rate_7d": 50.0,
           "trx_avg_ret_7d": 0.03,
-          "btc_win_rate_24h": 47.8,
-          "btc_avg_ret_24h": 0.09,
+          "btc_win_rate_24h": 52.0,
+          "btc_avg_ret_24h": 0.33,
           "btc_win_rate_7d": 30.0,
           "btc_avg_ret_7d": -5.01
         },
@@ -145,16 +145,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 170,
-          "sample_7d": 134,
-          "trx_win_rate_24h": 53.5,
-          "trx_avg_ret_24h": -0.34,
-          "trx_win_rate_7d": 37.3,
-          "trx_avg_ret_7d": -2.88,
-          "btc_win_rate_24h": 47.6,
-          "btc_avg_ret_24h": -0.8,
-          "btc_win_rate_7d": 7.5,
-          "btc_avg_ret_7d": -11.1
+          "sample_24h": 175,
+          "sample_7d": 135,
+          "trx_win_rate_24h": 55.4,
+          "trx_avg_ret_24h": -0.32,
+          "trx_win_rate_7d": 38.5,
+          "trx_avg_ret_7d": -2.79,
+          "btc_win_rate_24h": 49.1,
+          "btc_avg_ret_24h": -0.67,
+          "btc_win_rate_7d": 7.4,
+          "btc_avg_ret_7d": -11.0
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -174,6 +174,44 @@
     }
   },
   "items": [
+    {
+      "id": 27866,
+      "fingerprint": "344190d4f07df0d79b4b3deb",
+      "title": "孙宇晨：一枚比特币会涨到100万美元",
+      "content": "孙宇晨：一枚比特币会涨到100万美元 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHZFd0pzbUZ6SXFEd0pmdnNiZ0R3ajlsRVhzd0MtY2JnbHVTa3ZWT2JLclM5QVMwMzhZOFMyRmU4cVdZMUtPVTYtVDBXX3VaMXVScVdYZzc5Q3o0RWdoVUFHdVZ2ZkRZSzhkRFVQTHhlR1RCSnVpYUdneERIYWRMdVZfQ3RCZFlH?oc=5",
+      "source_name": "Sohu",
+      "source_type": "news",
+      "published_at": "2026-12-19T12:49:11Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-19T16:20:36Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "BTC"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 BTC（综合行业动态）：孙宇晨：一枚比特币会涨到100万美元",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-19T16:20:49Z"
+      },
+      "backtest": {
+        "btc_entry": 47246.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.283,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 27722,
       "fingerprint": "9e4752e0fa0d2eeb8dab0cf6",
@@ -204,10 +242,10 @@
         "analyzed_at": "2026-12-19T12:21:52Z"
       },
       "backtest": {
-        "btc_entry": 47200.4,
+        "btc_entry": 47246.9,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2831,
+        "trx_entry": 0.283,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -615,10 +653,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -653,10 +691,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -689,10 +727,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -727,10 +765,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -769,10 +807,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -807,10 +845,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -848,10 +886,10 @@
       },
       "backtest": {
         "btc_entry": 45782.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2818,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.5,
         "trx_ret_7d": null
       }
     },
@@ -886,10 +924,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -924,10 +962,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -964,10 +1002,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1004,10 +1042,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1040,10 +1078,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1076,10 +1114,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1118,10 +1156,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1159,10 +1197,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1197,10 +1235,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -1237,10 +1275,10 @@
       },
       "backtest": {
         "btc_entry": 45366.9,
-        "btc_ret_24h": 4.04,
+        "btc_ret_24h": 4.14,
         "btc_ret_7d": null,
         "trx_entry": 0.2815,
-        "trx_ret_24h": 0.57,
+        "trx_ret_24h": 0.53,
         "trx_ret_7d": null
       }
     },
@@ -2548,10 +2586,10 @@
       "backtest": {
         "btc_entry": 47784.0,
         "btc_ret_24h": 0.4,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -1.18,
         "trx_entry": 0.2726,
         "trx_ret_24h": 1.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.89
       }
     },
     {
@@ -2584,10 +2622,10 @@
       "backtest": {
         "btc_entry": 48110.2,
         "btc_ret_24h": -0.52,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -1.79,
         "trx_entry": 0.2725,
         "trx_ret_24h": 1.58,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.85
       }
     },
     {
@@ -5945,50 +5983,6 @@
         "trx_entry": 0.2907,
         "trx_ret_24h": -3.23,
         "trx_ret_7d": -6.81
-      }
-    },
-    {
-      "id": 204,
-      "fingerprint": "f20700dc7fbd878d86fa3b0a",
-      "title": "Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker",
-      "content": "Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTWFZeGVnTFhZekZ3bTBLTlp5MFdpRXRTNFhDanJPdzIwYnZoeV9zVlJNWVNwRFIxWlRoRjloRFZORzFFamI2am51TGtKYmI4RFdMY1k2VE9PR0xQWVZxdWRaTkFmY0ZKVWUzS1Y3eVg?oc=5",
-      "source_name": "BeInCrypto",
-      "source_type": "news",
-      "published_at": "2026-12-02T21:10:06Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bearish",
-        "sentiment_score": 39,
-        "speech_type": "宏观观点",
-        "assets": [
-          "WLFI",
-          "TRUMP",
-          "BNB"
-        ],
-        "narratives": [
-          "Meme/情绪热点",
-          "监管/法律博弈",
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 WLFI、TRUMP、BNB（Meme/情绪热点 / 监管/法律博弈）：Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker",
-        "market_hint": "偏空/风险暴露信号：与 WLFI/TRUMP/BNB 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 58932.2,
-        "btc_ret_24h": -10.33,
-        "btc_ret_7d": -14.42,
-        "trx_entry": 0.2913,
-        "trx_ret_24h": -2.88,
-        "trx_ret_7d": -6.73
       }
     }
   ]
