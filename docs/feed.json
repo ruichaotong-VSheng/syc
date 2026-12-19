@@ -1,109 +1,118 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-19T00:23:42Z",
+    "generated_at": "2026-12-19T04:27:54Z",
     "engine": "rule",
-    "pulse_score": 51,
+    "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 30,
+    "recent_24h_count": 32,
     "recent_7d_count": 40,
     "top_assets": [
       {
-        "name": "WLFI",
-        "count": 12
+        "name": "USD1",
+        "count": 13
       },
       {
-        "name": "USD1",
+        "name": "WLFI",
         "count": 11
       },
       {
         "name": "BTC",
-        "count": 6
+        "count": 7
       },
       {
         "name": "TRUMP",
-        "count": 3
+        "count": 4
       },
       {
         "name": "TRX",
-        "count": 3
+        "count": 2
+      },
+      {
+        "name": "ETH",
+        "count": 1
+      },
+      {
+        "name": "USDT",
+        "count": 1
       }
     ],
     "top_narratives": [
       {
         "name": "稳定币/支付",
-        "count": 12
+        "count": 15
       },
       {
         "name": "AI/智能体",
-        "count": 9
+        "count": 10
       },
       {
         "name": "宏观/政经周期",
-        "count": 5
+        "count": 6
       },
       {
         "name": "监管/法律博弈",
         "count": 5
       },
       {
-        "name": "Meme/情绪热点",
-        "count": 3
+        "name": "DeFi/生态质押",
+        "count": 4
       },
       {
-        "name": "DeFi/生态质押",
-        "count": 3
+        "name": "Meme/情绪热点",
+        "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「稳定币/支付、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 USD1、WLFI、BTC 及「稳定币/支付、AI/智能体」主线。",
     "bullish_signals": [
       "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-18] TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Tra → 偏多催化信号：聚焦 AI/智能体，留意 TRX 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-18] 孙宇晨：AI与加密货币的算法冲突是金融基础设施升级的必经过程，加密货币有望成为AI时代的核心金融底座 → 偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
-      "[2026-12-18] Justin Sun urges USD1 holders to move to other stablecoins, citin → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-      "[2026-12-17] 财富蒸发 40 亿，特朗普家族的加密版图正在瓦解 → 防御/危机公关信号：涉及 BTC/USD1/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
+      "[2026-12-19] Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malic → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+      "[2026-12-19] 一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深 → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+      "[2026-12-18] Justin Sun urges USD1 holders to move to other stablecoins, citin → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45749.0,
-        "change_24h_pct": 1.07,
+        "price_usd": 46969.1,
+        "change_24h_pct": 4.93,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T00:23:38Z"
+        "updated_at": "2026-12-19T04:27:50Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1520.4,
-        "change_24h_pct": 4.67,
+        "price_usd": 1557.21,
+        "change_24h_pct": 8.9,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T00:23:39Z"
+        "updated_at": "2026-12-19T04:27:51Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3042e-06,
-        "change_24h_pct": 0.81,
+        "price_usd": 1.3001e-06,
+        "change_24h_pct": 1.14,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T00:23:40Z"
+        "updated_at": "2026-12-19T04:27:52Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.281,
-        "change_24h_pct": 0.5,
+        "price_usd": 0.2823,
+        "change_24h_pct": 0.85,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T00:23:39Z"
+        "updated_at": "2026-12-19T04:27:51Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-19T00:23:42Z",
+      "generated_at": "2026-12-19T04:27:54Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 209,
-      "matured_7d_count": 187,
-      "verdict": "已完成 209 条 24h 样本与 187 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
+      "matured_24h_count": 207,
+      "matured_7d_count": 183,
+      "verdict": "已完成 207 条 24h 样本与 183 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -136,16 +145,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 160,
-          "sample_7d": 141,
-          "trx_win_rate_24h": 45.6,
-          "trx_avg_ret_24h": -0.48,
-          "trx_win_rate_7d": 34.8,
-          "trx_avg_ret_7d": -2.83,
-          "btc_win_rate_24h": 44.4,
+          "sample_24h": 158,
+          "sample_7d": 137,
+          "trx_win_rate_24h": 47.5,
+          "trx_avg_ret_24h": -0.45,
+          "trx_win_rate_7d": 35.8,
+          "trx_avg_ret_7d": -2.88,
+          "btc_win_rate_24h": 43.7,
           "btc_avg_ret_24h": -1.28,
-          "btc_win_rate_7d": 7.1,
-          "btc_avg_ret_7d": -10.77
+          "btc_win_rate_7d": 7.3,
+          "btc_avg_ret_7d": -10.98
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -165,6 +174,176 @@
     }
   },
   "items": [
+    {
+      "id": 27017,
+      "fingerprint": "03bebb9fb0682cbf01991761",
+      "title": "Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks",
+      "content": "Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXhtaF83SlFFQlVFNWFEZ3VyRkRTYVpjUXJtQi1yTzFDb3MtU1ByMXhfaFl0YUVZTE9sNEdicFhjZXRZWVhKcHl1ei1tQ0lLZEJSbW1uUWtQX3owMWdWdUp4ejdpN3FqelVCN1MtREk3OEVIOEM5N0Y4WHpMRk9oN3lCVWFBdWlQb3JlMXNhOGRsLTB6eldQMUkyZDFhVS1GUkFoQUZ1TmQwVTBPaG5nZUR5S1F1bVNTYWc?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:44:37Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T04:27:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bearish",
+        "sentiment_score": 33,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1"
+        ],
+        "narratives": [
+          "稳定币/支付"
+        ],
+        "summary": "[生态发布] 围绕 USD1（稳定币/支付）：Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks",
+        "market_hint": "偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-19T04:27:52Z"
+      },
+      "backtest": {
+        "btc_entry": 46937.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2824,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 27097,
+      "fingerprint": "f03928edc6029251035f197d",
+      "title": "一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深",
+      "content": "PANews编者按：PANews精选了一周的优质内容，帮助大家利用周末时间查漏补缺，点击标题即可阅读。 AI热下的产物 AI 跑付浪潮：币圈大军，集体转向卖 Token 币圈撸毛人成建制涌入跑付：低价区订阅号池经逆向网关拆成Token按日结USDT，买方是蒸馏与大厂编程的溢价采购，散户多未回本。 GPT-6.3 冲击波，又让这几个行业开始震颤了 GPT-6.3 Astra写Blender脚本，10分钟1.75美元生成3D霸王龙，能力外溢冲击游戏、特效与工业设计，垂直模型价值转向真实数据闭环与结果验证。 OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司 苹果与OpenAI诉讼升级，涉案商业秘密从104项扩至至少481项；OpenAI称400名苹果员工已跳槽，首款AI硬件由立讯精密独家代工。 锤子 TNT 梦想中的自己，被OpenAI做出来了 Skydive把文字与语音直接变成电脑操作，默认响应比现有ChatGPT电脑操作快17倍，单任务约2分钟，奥特曼比作多点触控革命。 Anthropic扔出重磅报告：5300员工养了4.3万AI分身，一下午干完一个月活 Anthropic内部5300人对应4.3万个Agent，主代码库超90%改动由Agent提交，10月一个下午工作量等于3月整月，并提出团队扩展因子。 宏观洞察 AI全面崩盘、主权债危机、网络攻击风暴…盘点2027年十大潜在“黑天鹅” 彭博经济学列出2027年十大尾部风险：AI投资崩溃若演变为信贷紧缩，全球增速或被削减近3个百分点；另有AI网络攻击、法国大选与美债上限僵局。 2026年全球资产年终盘点：不到四成资产上涨，股市冲高回落、加密垫底 PANews统计153项资产，仅57项上涨；台股涨24.8%领涨，印尼股市跌40.8%垫底，主流币15跌1涨，比特币跌49.5%。 日元套利交易退潮，比特币会成为下一个风险出口吗？ 短观景气创1991年来新高，文章认为关键不在单次加息，而在日元套利反向循环：融资成本、汇率与杠杆若同步恶化，比特币或成风险出口。 英国给稳定币戴上“紧箍咒”：400亿英镑发行上限背后，传统银行真正担心什么？ 英国央行定案：单款系统性英镑稳定币限400亿英镑，至少30%储备存央行无息账户，禁止持币生息、24小时内完成赎回，防的是存款搬家。 机构和名人脑洞 比特币熊市大拷问：VanEck警告机构正在投降，经济学家为何预言BTC将跌破1万美元 当宏观流动性收紧、机构资金撤退、企业杠杆承压以及底层密码学面临挑战时，比特币还能依靠什么重新获得市场信任？ Arthur Hayes：美联储重启印钞，加密市场将迎“圣诞行情” Hayes认为美联储RMP重启是印钞绿灯，TGA消耗让美元流动性顺风延续到明年3月下旬，Maelstrom已重新加仓，点名UNI、ENA、HYPE与ZEC。 Tom Lee最新访谈：美股与加密市场已具备复苏条件 Tom Lee认为鹰派加息多为安抚市场的表演，通胀或在6个月内回落，缩量下跌与VIX回落显示卖方枯竭，当下已具备赚20%回报的条件。 巴菲特遗嘱细节曝光：给妻子留1亿，总部员工每人获赠10万美元 遗嘱细节：妻子1亿美元、三名子女各2000万美元、奥马哈总部员工至少10万美元；约1570亿美元伯克希尔股票将捐入家族基金会。 财富蒸发 40 亿，特朗普家族的加密版图正在瓦解 特朗普家族三大加密资产今年账面蒸发近40亿美元、跌88%，WLFI跌破1美分、USD1一度脱锚，媒体集团靠借款还债。 孙宇晨谈AI与加密：当AI开始替人类管理财富，比特币将成为“数字黄金” 孙宇晨称自己百分之百持加密资产，预测比特币最终到100万美元；因代币冻结起诉曾投资4500万美元的World Liberty Financial。 捕捉先机 2027年RWA赛道大爆发：十大预判与五大风险 作者给出2027年RWA十五条预判：总规模破1000亿美元、稳定币超4000亿、代币化股票钱包破2000万，并预警周末踩踏清算与首例信贷违约。 a16z Frontier 2027 前瞻：Agent协作、生物计算与 AI 驱动的数学革命 智能体按领域专业化并催生任务匹配市场，集群只在前沿有用，跨企业可验证委托成为企业AI基础层。 赌场搬到华尔街？NBA球队被做成期货，甚至会有ETF 芝商所12月15日推出首个NBA球队指数期货，指数以7500点为赛季初始基准随每场实时数据浮动，LeagueShares已申报覆盖30队的ETF。 Principia Research: 从 Psyche 到 Hermes Agent，Nous Research 的去 Web3 化 押注去中心化训练的Psyche未破圈，剥离Web3外壳的Hermes Agent却拿下26万GitHub Stars、登顶OpenRouter消耗榜。 Web3那些事儿 以太坊基金会启动战时模式，Vitalik罕见喊单 ETH较高点跌70.3%、质押退出超144万枚，Vitalik称即便净值缩水90%也不卖，基金会把PQAI列为所有团队首要任务并进入战时模式。 被黑客掏空近3亿美元，Drift换皮重启后又黯然退场 Drift更名Velocity重启数月后关停，承诺的近1.5亿美元营收挂钩资金未注入，恢复池仅311万美元，DFX每枚兑付约0.0104 USDT。 微策略的（3,3）博弈：从无限飞轮到死亡螺旋 微策略上半年发STRC募约70亿美元买币，此后卖BTC套现4.32亿美元、增发MSTR近88%用于回购STRC，四条自救路径相互挤压。 取回质押要排队30天？拆解以太坊质押“退出潮” 退出队列首次超过进入队列，Lido与交易所占待提取ETH的55.6%，Coinbase Prime托管客户约占15%；抛压被摊薄到近一个月。 20条公链的抗量子竞赛，谁跑在最前面？ Zcash、Sui、Bittensor抗量子交易已上主网，以太坊启动Hegotá开发网，比特币仍在提案；约630万枚BTC公钥暴露，存量迁移无时间表。 重点资讯 日本央行如期加息25个基点，利率创31年来新高 Glassnode：约4200万枚ETH的公钥已在链上暴露，占总供应量的34.4% 摩根大通据悉力争明年7月采用后量子加密技术，应对AI威胁 拉加德：欧洲央行正加快后量子加密系统建设，应对AI技术带来的安全威胁 比特币开发者Pieter Wuille提出密码学升级新提案Waystone，拟引入抗量子及混合签名方案 Uniswap创始人提出后量子资产恢复方案，拟通过哈希提交与揭示机制避免暴露公钥 Circle推出后量子密钥注册系统，支持现有钱包地址关联后量子密钥 速汇金在Stellar主网完成后量子签名交易 OpenAI首份公益报告：周活达12亿，今年曾两次暂停前沿模型训练 49家美国新闻出版商联合起诉OpenAI与微软侵犯版权 Coinbase CEO宣布公司转向代理金融业务，目标打造面向AI代理的金融账户 Sui主网上线AI代理支付功能公测版，支持使用USDC自主支付50余种API服务 报告：2026年超100个加密项目宣布关停，DeFi TVL较年初已腰斩至560亿美元 法国零售巨头家乐福使用Circle的USDC进行首次跨境金融转账 美国合众银行完成首笔通过USDC进行的机构基金认购交易 Bitget 获迪拜 VASP（虚拟资产服务商）牌照，将构建中东及北非创新枢纽 越南发布加密资产市场信息披露和报告新规，12月18日起生效 摩洛哥拟于12月24日审议首部加密货币监管法案，暂缓向Revolut发放经营许可 Aave DAO 12月收入已达1756万美元创历史新高，近八成来自清算相关收入 Eigen Labs提议终止代币通胀，并缩减加密业务规模以聚焦AI",
+      "url": "https://www.panewslab.com/zh/articles/01a288a0-8d60-755a-8932-ae821571bb1a",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:30:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-19T04:27:40Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "defensive",
+        "sentiment_score": 45,
+        "speech_type": "回应辟谣",
+        "assets": [
+          "BTC",
+          "ETH",
+          "USDT"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[回应辟谣] 围绕 BTC、ETH、USDT（稳定币/支付 / AI/智能体）：一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深",
+        "market_hint": "防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-19T04:27:52Z"
+      },
+      "backtest": {
+        "btc_entry": 46937.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2824,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 27003,
+      "fingerprint": "8030744bb3a9d5e02a3ac064",
+      "title": "Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal",
+      "content": "Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal Law360",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yZlpwWlZKNUNpM20wenFEVnFTWWprREh1ZERkeThRVzVNWTRqMnRucVhQTjJoU21naTd1NGxOQ3YwejJIeGlySTh3cnppTFdlQ2pRY3ZB0gFWQVVfeXFMT3JmWnBaVko1Q2kzbTB6cURWcVNZamtESHVkRGR5OFFXNU1ZNGoydG5xWFBOMmhTbWdpN3U0bE5DdjB6Mkh4aXJJOHdyemlMV2VDalFjdkE?oc=5",
+      "source_name": "Law360",
+      "source_type": "news",
+      "published_at": "2026-12-19T01:21:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T04:27:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-19T04:27:52Z"
+      },
+      "backtest": {
+        "btc_entry": 46937.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2824,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 27009,
+      "fingerprint": "a9631fcf2a2de34c7dd2ab44",
+      "title": "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back",
+      "content": "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUhFY00yTUtZQnRKdDljbktJaFhpVjIzdEJGdGIzbDZPNWhrcE5NVE0wRkQyVTlud3pOTGlLZS1tamRJS3pRSXZMS0pJX2ZfVTRobmR2OUZQeHBmaGZyUW5MNGFOUU9DQlZUU3pBQTlqN0xYZlprTUxiSFBTLTluV3NMWWtqeUJlbl9NbWl4X1BrT0paMDZQR2RxeHlpYUd2ZC1OcFEtcHFPNVB6T2c?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-19T00:05:39Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T04:27:39Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1"
+        ],
+        "narratives": [
+          "稳定币/支付"
+        ],
+        "summary": "[生态发布] 围绕 USD1（稳定币/支付）：Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-19T04:27:52Z"
+      },
+      "backtest": {
+        "btc_entry": 46937.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2824,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 26665,
       "fingerprint": "7ad0f02586b085ab3ab22ce7",
@@ -1302,10 +1481,10 @@
       },
       "backtest": {
         "btc_entry": 44830.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.77,
         "btc_ret_7d": null,
         "trx_entry": 0.2807,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.57,
         "trx_ret_7d": null
       }
     },
@@ -1340,10 +1519,10 @@
       },
       "backtest": {
         "btc_entry": 44830.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.77,
         "btc_ret_7d": null,
         "trx_entry": 0.2807,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.57,
         "trx_ret_7d": null
       }
     },
@@ -2331,10 +2510,10 @@
       "backtest": {
         "btc_entry": 47490.5,
         "btc_ret_24h": 2.45,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -1.1,
         "trx_entry": 0.27,
         "trx_ret_24h": 2.0,
-        "trx_ret_7d": null
+        "trx_ret_7d": 4.56
       }
     },
     {
@@ -5802,154 +5981,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 782,
-      "fingerprint": "2cae29b4a068ed9275233cc2",
-      "title": "巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」",
-      "content": "巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOV1Z1eXBiSHhVNFhWMTVZdDlpYmYzSWtJUDB2MHk0RUNUdVlnYUk4TWVfSmtra2NnMFd6QlN0OGNMQzFzSHM1RWxEZ2VHNXRnMWY2QjA0Ui1zc0kxMVV6MjljejhSM2g5bzJPNGlicGpKWUlHbmpHQlpURERTVG1wOUZCcUViSFR1eFBWbTAzV3JrNHl6NFpRaVJPdWZlUHRybmJGWWFVd0xvUERRazhUYXF0RkdpVmduUFJTM2NLLVNWZ2N6cXpuX3FjdklISGdrZUFtT3dFVTRPdjEza0pib2EtN0lnQi1XNUZMeFdMd3h5S013YUMxazJSNFo5NE1fT3pyaU41ZG5sWmJCaHdRMWs5dTI2ZmpOXzdlM2tBUExjRWlKRVU3S2VlOVN6aF9ERFUzSy1kWmhtR3hsZE90OFMwRkZBdTlGQ2gyUHlramFUQmJIWmRGOEw1Wndlb09hZ3pwOWdTRklBNGZBSzJLcFpCdlk3RG8xQS1BZWljVllYSU1PeTdYLUR0RmJBRUdGSUhkMVVtZTJJdG1PelJIa0lRV1lWZ0QxTVh1TU5ucUU5NklOM2VHWVpoRkdOaEJXZmRXUFBrMWRicWU3R1ZqeXZ4eTg0NURQdWZFalhUWjZuMnVyWXZkWDZrRzNhT29EeWZmS2VwZGFQRXM?oc=5",
-      "source_name": "星島頭條",
-      "source_type": "news",
-      "published_at": "2026-12-02T09:17:14Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T16:33:21Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：巴菲特离世｜孙宇晨忆天价饭局获股神教诲 谈投资也谈人生 「复利不只属于资本」",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T16:33:35Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 206,
-      "fingerprint": "81878ca4b815c944b16c9b79",
-      "title": "Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner",
-      "content": "Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMzJRNk1iNHp6a2E5NGdKUVlnMzRHbkZkVjE3WmhSLWZ6SEE5c2FmNUNBY1hMMTB2Q1V2aGVsV1dNZ05DNERtMV8tOGt0cmxpbW80ejVuSEZ1d3VWTV9BMzFrUkE2WmFSV2JLWHhRUnVLSUZLZi11Yg?oc=5",
-      "source_name": "Crypto News",
-      "source_type": "news",
-      "published_at": "2026-12-02T08:08:04Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 56,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun pays tribute to Warren Buffett, recalling their $4.57 million charity dinner",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 209,
-      "fingerprint": "b6a8882056120f7afe257868",
-      "title": "Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000",
-      "content": "Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000 深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBteTZVZTNSTFdfVGxZaXBVUEktWWJlOENodGpVSFdpcUIwcXNsdkt2SWxtMkEwVzBscTg2aUtoMkZjekFYTm1vVTFRcHV5QV9xZjRicEFiYWo4ZHBTRk5ISDFUUUc0NU9zOF9meDdOaw?oc=5",
-      "source_name": "深潮TechFlow",
-      "source_type": "news",
-      "published_at": "2026-12-02T08:00:22Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Crypto Asset Buffett Declined: Justin Sun’s $40,000 Gift Is Now Worth $620,000",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 24362,
-      "fingerprint": "46a9d16d653f4c4107cf44b6",
-      "title": "孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上...",
-      "content": "孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上... 雪球",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ac3VTcGZvckhzQnJlZDdlWmFxcWpzRVlVOWdyc1JwdEhqTmlIVXJXa3FtNkNZOTMycGNtemxJanluSXV1RHFUd2JxSXRNZU91?oc=5",
-      "source_name": "访谈/视频 · 雪球",
-      "source_type": "youtube",
-      "published_at": "2026-12-02T08:00:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "adapter": "interview_index",
-        "video_id": "",
-        "has_transcript": false
-      },
-      "collected_at": "2026-12-17T20:23:26Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "人物访谈",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[人物访谈] 围绕 加密市场整体（AI/智能体）：孙宇晨在最新访谈中谈到，AI 在纯数字领域的“低垂果实”已经摘完，接下来要走进现实世界，但眼下卡在了缺真实数据和难赚钱上...",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-17T20:23:29Z"
       },
       "backtest": {
         "btc_entry": 60024.8,
