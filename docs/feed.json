@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-18T20:23:07Z",
+    "generated_at": "2026-12-19T00:23:42Z",
     "engine": "rule",
-    "pulse_score": 50,
+    "pulse_score": 51,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 27,
+    "recent_24h_count": 30,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -22,12 +22,12 @@
         "count": 6
       },
       {
-        "name": "TRX",
+        "name": "TRUMP",
         "count": 3
       },
       {
-        "name": "TRUMP",
-        "count": 1
+        "name": "TRX",
+        "count": 3
       }
     ],
     "top_narratives": [
@@ -40,24 +40,25 @@
         "count": 9
       },
       {
-        "name": "监管/法律博弈",
-        "count": 7
-      },
-      {
         "name": "宏观/政经周期",
-        "count": 4
+        "count": 5
       },
       {
-        "name": "交易所/资金动向",
-        "count": 2
+        "name": "监管/法律博弈",
+        "count": 5
+      },
+      {
+        "name": "Meme/情绪热点",
+        "count": 3
       },
       {
         "name": "DeFi/生态质押",
-        "count": 2
+        "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「稳定币/支付、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「稳定币/支付、AI/智能体」主线。",
     "bullish_signals": [
+      "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-18] TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Tra → 偏多催化信号：聚焦 AI/智能体，留意 TRX 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-18] 孙宇晨：AI与加密货币的算法冲突是金融基础设施升级的必经过程，加密货币有望成为AI时代的核心金融底座 → 偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。"
     ],
@@ -69,40 +70,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45641.6,
-        "change_24h_pct": -0.97,
+        "price_usd": 45749.0,
+        "change_24h_pct": 1.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-18T20:23:01Z"
+        "updated_at": "2026-12-19T00:23:38Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1498.0,
-        "change_24h_pct": 0.28,
+        "price_usd": 1520.4,
+        "change_24h_pct": 4.67,
         "source": "Gate.io",
-        "updated_at": "2026-12-18T20:23:02Z"
+        "updated_at": "2026-12-19T00:23:39Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3001e-06,
-        "change_24h_pct": 0.0,
+        "price_usd": 1.3042e-06,
+        "change_24h_pct": 0.81,
         "source": "Gate.io",
-        "updated_at": "2026-12-18T20:23:03Z"
+        "updated_at": "2026-12-19T00:23:40Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2821,
-        "change_24h_pct": 0.39,
+        "price_usd": 0.281,
+        "change_24h_pct": 0.5,
         "source": "Gate.io",
-        "updated_at": "2026-12-18T20:23:03Z"
+        "updated_at": "2026-12-19T00:23:39Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-18T20:23:07Z",
+      "generated_at": "2026-12-19T00:23:42Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 212,
-      "matured_7d_count": 190,
-      "verdict": "已完成 212 条 24h 样本与 190 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
+      "matured_24h_count": 209,
+      "matured_7d_count": 187,
+      "verdict": "已完成 209 条 24h 样本与 187 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -135,16 +136,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 163,
-          "sample_7d": 144,
-          "trx_win_rate_24h": 44.8,
-          "trx_avg_ret_24h": -0.49,
-          "trx_win_rate_7d": 34.0,
-          "trx_avg_ret_7d": -2.79,
-          "btc_win_rate_24h": 45.4,
-          "btc_avg_ret_24h": -1.22,
-          "btc_win_rate_7d": 6.9,
-          "btc_avg_ret_7d": -10.62
+          "sample_24h": 160,
+          "sample_7d": 141,
+          "trx_win_rate_24h": 45.6,
+          "trx_avg_ret_24h": -0.48,
+          "trx_win_rate_7d": 34.8,
+          "trx_avg_ret_7d": -2.83,
+          "btc_win_rate_24h": 44.4,
+          "btc_avg_ret_24h": -1.28,
+          "btc_win_rate_7d": 7.1,
+          "btc_avg_ret_7d": -10.77
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -164,6 +165,48 @@
     }
   },
   "items": [
+    {
+      "id": 26665,
+      "fingerprint": "7ad0f02586b085ab3ab22ce7",
+      "title": "Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs",
+      "content": "Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUJ6SmVhRm1kU201U3FZUFYtSVY3VjBLUjJONkZ4cVJvbEF3aVpQREJxR1ZYUGY3dnJidU1HVS1QcW1ITld0WkFTczRuN1Zsa2tCd05fV0Zhd25wMGY3Mk5wSGhGcUhiWHdsYjhPakJnZXd0ckNneS13YlNXNVVBMHl0aEdCeW5qYmd3djVoLVBycGZJejlVcVVCdEhyQkNnWktxNg?oc=5",
+      "source_name": "FinanceFeeds",
+      "source_type": "news",
+      "published_at": "2026-12-18T21:38:14Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T00:23:27Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "WLFI",
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs",
+        "market_hint": "中性观察信号：信息聚焦 Meme/情绪热点（WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-19T00:23:40Z"
+      },
+      "backtest": {
+        "btc_entry": 45741.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2811,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 26306,
       "fingerprint": "d7aaf8f559bea34df322a918",
@@ -196,10 +239,10 @@
         "analyzed_at": "2026-12-18T20:23:03Z"
       },
       "backtest": {
-        "btc_entry": 45641.3,
+        "btc_entry": 45741.9,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2821,
+        "trx_entry": 0.2811,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -437,6 +480,48 @@
       }
     },
     {
+      "id": 26676,
+      "fingerprint": "93dc4c3ecc9e4ae48b9643e1",
+      "title": "Trump Family DeFi Platform World Liberty Settles With Justin Sun, Agrees to Pay NT$1.2 Million in Legal Fees",
+      "content": "Trump Family DeFi Platform World Liberty Settles With Justin Sun, Agrees to Pay NT$1.2 Million in Legal Fees BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSEwzZXk0YzJHMnFwWlhMQzRqNVJDUW9tcERWRWRpREptTWlJRk83SXFxYWtsNlJ0ZW5TS0E2dDdaT3B1R1M3RTBmTlU2ajZHVWJ6Nm5kUHVGcUhCa19CcDIzTTRfWHBpSEdVM3J0dFAtZ3NCZ1E?oc=5",
+      "source_name": "BigGo Finance",
+      "source_type": "news",
+      "published_at": "2026-12-18T14:35:00Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T00:23:27Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 61,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRUMP"
+        ],
+        "narratives": [
+          "Meme/情绪热点",
+          "DeFi/生态质押",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 TRUMP（Meme/情绪热点 / DeFi/生态质押）：Trump Family DeFi Platform World Liberty Settles With Justin Sun, Agrees to Pay NT$1.2 Mil…",
+        "market_hint": "偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-19T00:23:40Z"
+      },
+      "backtest": {
+        "btc_entry": 45782.2,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2818,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 26328,
       "fingerprint": "cdfbaf8fadbef4a95256977b",
       "title": "World Liberty Financial To Cover $36.5K Of Justin Sun Legal Fees",
@@ -543,6 +628,44 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-18T16:24:05Z"
+      },
+      "backtest": {
+        "btc_entry": 45366.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2815,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 26688,
+      "fingerprint": "0ae29e444d5c803cb91729f0",
+      "title": "World Liberty Financial Agrees to Pay $36.5k in Justin Sun’s Legal Team Fees",
+      "content": "World Liberty Financial Agrees to Pay $36.5k in Justin Sun’s Legal Team Fees CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVhnekF5N0M2ZWs1ZERrZjJqcTVWZUtLb2lEWFo2RF95S25BS01jWlBpMjgweVREdGVSNENTZFRjMThiN05WbGNUclFfVUdqdXd2SnBHejJMaUhWQTJDamNyYnMzU0FBOHg4QkxPSnJEd2lFSDNhTXBtU1ZYM2U0cWRyY3ZRWFdIc2locXE3Qy0yTEV2cEVJa2dYdGc?oc=5",
+      "source_name": "CoinGape",
+      "source_type": "news",
+      "published_at": "2026-12-18T12:16:08Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-19T00:23:27Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：World Liberty Financial Agrees to Pay $36.5k in Justin Sun’s Legal Team Fees",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-19T00:23:40Z"
       },
       "backtest": {
         "btc_entry": 45366.9,
@@ -1253,10 +1376,10 @@
       },
       "backtest": {
         "btc_entry": 44839.0,
-        "btc_ret_24h": 1.79,
+        "btc_ret_24h": 2.01,
         "btc_ret_7d": null,
         "trx_entry": 0.2786,
-        "trx_ret_24h": 1.26,
+        "trx_ret_24h": 0.9,
         "trx_ret_7d": null
       }
     },
@@ -5827,116 +5950,6 @@
         "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-17T20:23:29Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 23983,
-      "fingerprint": "4f2f98ac829851d2d8f81294",
-      "title": "“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴",
-      "content": "“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic3hTcWNkOFVBU1JIWk1sSy1vRE5IUlFoTVpZVG9sT1NhVEdCUzVRS2xVRVgydmNjYTdQRUpQY0oxSE5KcnFLa1FmRC1LaEJmcEdMY0Rn?oc=5",
-      "source_name": "X · 腾讯新闻",
-      "source_type": "x",
-      "published_at": "2026-12-02T08:00:00Z",
-      "language": "zh",
-      "author": "@justinsuntron",
-      "raw_meta": {
-        "adapter": "x_index",
-        "query": "X 推文中文追踪"
-      },
-      "collected_at": "2026-12-17T16:27:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 60,
-        "speech_type": "热点造势",
-        "assets": [],
-        "narratives": [],
-        "summary": "[热点造势] 围绕 加密市场整体（综合行业动态）：“先生已去，他的理念不会退场”！孙宇晨发文悼念巴菲特，其2019年456.78万美元拍下午餐，创当时纪录，因肾结石推迟见面，2020年初在奥马哈低调完成晚宴",
-        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-17T16:27:49Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 22260,
-      "fingerprint": "9ecc9d84dc5d2830474ff754",
-      "title": "孙宇晨悼念巴菲特：深感悲痛， 将秉持教诲继续投资",
-      "content": "孙宇晨悼念巴菲特：深感悲痛， 将秉持教诲继续投资 cnBeta.COM",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oOTRZMDRRS2cxSE5SZlJyWmM3bFhoUkNFSGJmSHhIb05VMzEzb1FXTzF5NlJhT2c1R1N0WFJIVmRKRWRzemVpUVRiWS03QVJINmpmTk1zcw?oc=5",
-      "source_name": "X · cnBeta.COM",
-      "source_type": "x",
-      "published_at": "2026-12-02T08:00:00Z",
-      "language": "zh",
-      "author": "@justinsuntron",
-      "raw_meta": {
-        "adapter": "x_index",
-        "query": "X 推文中文追踪"
-      },
-      "collected_at": "2026-12-16T20:23:29Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨悼念巴菲特：深感悲痛， 将秉持教诲继续投资",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-16T20:23:32Z"
-      },
-      "backtest": {
-        "btc_entry": 60024.8,
-        "btc_ret_24h": -12.51,
-        "btc_ret_7d": -19.09,
-        "trx_entry": 0.2941,
-        "trx_ret_24h": -3.33,
-        "trx_ret_7d": -8.23
-      }
-    },
-    {
-      "id": 21,
-      "fingerprint": "53a211cf30c10c6de6d6ff65",
-      "title": "巴菲特拒绝的加密资产：孙宇晨的 4 万美元礼物，如今价值 62 万美元",
-      "content": "巴菲特拒绝的加密资产：孙宇晨的 4 万美元礼物，如今价值 62 万美元 深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SjJBS3JHaFZqRS02V1Z1akJJU0V0Zmk1Y25lTlJPTWMtTnVLeEVhcnp5b2JnYjFNWGdvMV9JZEpIUERYelJoeHFMSmM2a3owUUZFUkxMWHRmMUxMQU15WUJ3bHdwUHc?oc=5",
-      "source_name": "深潮TechFlow",
-      "source_type": "news",
-      "published_at": "2026-12-02T07:24:20Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：巴菲特拒绝的加密资产：孙宇晨的 4 万美元礼物，如今价值 62 万美元",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
       },
       "backtest": {
         "btc_entry": 60024.8,
