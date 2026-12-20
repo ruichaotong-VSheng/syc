@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-20T16:41:51Z",
+    "generated_at": "2026-12-20T20:27:59Z",
     "engine": "rule",
     "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 9,
+    "recent_24h_count": 10,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -27,7 +27,7 @@
       },
       {
         "name": "ETH",
-        "count": 1
+        "count": 2
       },
       {
         "name": "USDT",
@@ -73,54 +73,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46556.3,
-        "change_24h_pct": -1.36,
+        "price_usd": 46841.3,
+        "change_24h_pct": -0.33,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T16:41:48Z"
+        "updated_at": "2026-12-20T20:27:55Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1540.2,
-        "change_24h_pct": -1.54,
+        "price_usd": 1553.32,
+        "change_24h_pct": 0.35,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T16:41:48Z"
+        "updated_at": "2026-12-20T20:27:55Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2978e-06,
-        "change_24h_pct": -0.61,
+        "price_usd": 1.2954e-06,
+        "change_24h_pct": -0.79,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T16:41:49Z"
+        "updated_at": "2026-12-20T20:27:56Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2806,
-        "change_24h_pct": -0.91,
+        "price_usd": 0.282,
+        "change_24h_pct": -0.52,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T16:41:49Z"
+        "updated_at": "2026-12-20T20:27:56Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-20T16:41:51Z",
+      "generated_at": "2026-12-20T20:27:59Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 230,
-      "matured_7d_count": 175,
-      "verdict": "已完成 230 条 24h 样本与 175 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 61.1%（均值 +0.50%），BTC 7d 胜率 38.9%（均值 -3.17%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 229,
+      "matured_7d_count": 174,
+      "verdict": "已完成 229 条 24h 样本与 174 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 64.7%（均值 +0.60%），BTC 7d 胜率 41.2%（均值 -2.97%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 23,
-          "sample_7d": 18,
-          "trx_win_rate_24h": 56.5,
-          "trx_avg_ret_24h": -0.08,
-          "trx_win_rate_7d": 61.1,
-          "trx_avg_ret_7d": 0.5,
-          "btc_win_rate_24h": 56.5,
-          "btc_avg_ret_24h": 0.38,
-          "btc_win_rate_7d": 38.9,
-          "btc_avg_ret_7d": -3.17
+          "sample_24h": 22,
+          "sample_7d": 17,
+          "trx_win_rate_24h": 59.1,
+          "trx_avg_ret_24h": -0.02,
+          "trx_win_rate_7d": 64.7,
+          "trx_avg_ret_7d": 0.6,
+          "btc_win_rate_24h": 59.1,
+          "btc_avg_ret_24h": 0.46,
+          "btc_win_rate_7d": 41.2,
+          "btc_avg_ret_7d": -2.97
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -144,7 +144,7 @@
           "trx_win_rate_24h": 56.9,
           "trx_avg_ret_24h": -0.29,
           "trx_win_rate_7d": 43.0,
-          "trx_avg_ret_7d": -2.77,
+          "trx_avg_ret_7d": -2.76,
           "btc_win_rate_24h": 48.9,
           "btc_avg_ret_24h": -0.63,
           "btc_win_rate_7d": 7.8,
@@ -168,6 +168,44 @@
     }
   },
   "items": [
+    {
+      "id": 30336,
+      "fingerprint": "33fa919de4c8539ee82b1458",
+      "title": "Justin Sun: \"trypoly\" on Polymarket (0x176F...d0a132, Ethereum)",
+      "content": "Justin Sun: \"trypoly\" on Polymarket (0x176F...d0a132, Ethereum) Arkham",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5",
+      "source_name": "Arkham",
+      "source_type": "news",
+      "published_at": "2026-12-20T14:38:52Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T20:27:44Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "ETH"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 ETH（综合行业动态）：Justin Sun: \"trypoly\" on Polymarket (0x176F...d0a132, Ethereum)",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-20T20:27:56Z"
+      },
+      "backtest": {
+        "btc_entry": 46875.6,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2821,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 29994,
       "fingerprint": "0944349081738506008d8678",
@@ -200,10 +238,10 @@
         "analyzed_at": "2026-12-20T16:41:49Z"
       },
       "backtest": {
-        "btc_entry": 46554.9,
+        "btc_entry": 46875.6,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2805,
+        "trx_entry": 0.2821,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -2777,10 +2815,10 @@
       "backtest": {
         "btc_entry": 47974.6,
         "btc_ret_24h": -2.44,
-        "btc_ret_7d": -2.96,
+        "btc_ret_7d": -2.29,
         "trx_entry": 0.2766,
         "trx_ret_24h": 0.72,
-        "trx_ret_7d": 1.41
+        "trx_ret_7d": 1.99
       }
     },
     {
@@ -5939,46 +5977,6 @@
         "trx_entry": 0.2603,
         "trx_ret_24h": -0.46,
         "trx_ret_7d": 3.73
-      }
-    },
-    {
-      "id": 5721,
-      "fingerprint": "7dae84b99846491f468064da",
-      "title": "孙宇晨透露，波场TRON正在测试网上部署抗量子签名技术，计划... | OKX Orbit",
-      "content": "孙宇晨透露，波场TRON正在测试网上部署抗量子签名技术，计划... | OKX Orbit OKX",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nVHg0RG5TR2tDLUdYTkIzeHVPTzN1SFFUeG9GU2VQZElhdVM5M0hTb1Z5MV96cWg2WkpWaTBRLUpud09GLXpuazg2UmRtOG9tRU9kd2FsSlNKMHlfbVNlYg?oc=5",
-      "source_name": "OKX",
-      "source_type": "news",
-      "published_at": "2026-12-04T18:40:00Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-09T00:50:30Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "抗量子/底层安全"
-        ],
-        "summary": "[市场动态] 围绕 TRX（抗量子/底层安全）：孙宇晨透露，波场TRON正在测试网上部署抗量子签名技术，计划... | OKX Orbit",
-        "market_hint": "中性观察信号：信息聚焦 抗量子/底层安全（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-09T00:50:43Z"
-      },
-      "backtest": {
-        "btc_entry": 45486.0,
-        "btc_ret_24h": -5.28,
-        "btc_ret_7d": 3.25,
-        "trx_entry": 0.266,
-        "trx_ret_24h": -4.06,
-        "trx_ret_7d": 0.64
       }
     }
   ]

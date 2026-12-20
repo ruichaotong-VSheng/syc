@@ -1,9 +1,9 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-21 00:41 (UTC+8)
+- **更新时间**：2026-12-21 04:27 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**49 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `9` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `10` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
@@ -22,171 +22,171 @@
 
 ## 二、高频提及标的与叙事热度
 
-- **高频标的**：`$WLFI` (14) · `$USD1` (11) · `$BTC` (4) · `$TRUMP` (3) · `$ETH` (1) · `$USDT` (1)
+- **高频标的**：`$WLFI` (14) · `$USD1` (11) · `$BTC` (4) · `$TRUMP` (3) · `$ETH` (2) · `$USDT` (1)
 - **核心赛道**：`稳定币/支付` (13) · `监管/法律博弈` (9) · `DeFi/生态质押` (5) · `宏观/政经周期` (5) · `AI/智能体` (3) · `Meme/情绪热点` (3)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 230 条 24h 样本与 175 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 61.1%（均值 +0.50%），BTC 7d 胜率 38.9%（均值 -3.17%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。
+> 已完成 229 条 24h 样本与 174 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 64.7%（均值 +0.60%），BTC 7d 胜率 41.2%（均值 -2.97%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
-| 先行看多 / 预判信号 | 23/18 | 56.5% (-0.08%) | 61.1% (+0.50%) | 56.5% (+0.38%) | 38.9% (-3.17%) |
+| 先行看多 / 预判信号 | 22/17 | 59.1% (-0.02%) | 64.7% (+0.60%) | 59.1% (+0.46%) | 41.2% (-2.97%) |
 | 高调造势 / 亢奋极值 | 2/2 | 0.0% (-1.20%) | 50.0% (-3.88%) | 50.0% (+0.21%) | 0.0% (-12.50%) |
-| 中性生态 / 常规动态 | 174/128 | 56.9% (-0.29%) | 43.0% (-2.77%) | 48.9% (-0.63%) | 7.8% (-10.84%) |
+| 中性生态 / 常规动态 | 174/128 | 56.9% (-0.29%) | 43.0% (-2.76%) | 48.9% (-0.63%) | 7.8% (-10.84%) |
 | 争议辟谣 / 风险防御 | 31/27 | 16.1% (-0.56%) | 7.4% (-11.94%) | 45.2% (-0.09%) | 0.0% (-23.51%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
-### 1. [Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRExUbFhENFlYeFFHb1RKWGpKY3gwN1dHeVk4SEZvTEU2VUx1cUwtaVMzQ0NkbjUxV05LcEdDVG5MUmJuRmM0MkFkVjlpeEhZeWZtV3o4RVB0aGFNMEJqMm1yYTkzbllXQi1weFFnREc3cHUzRUllb1RzSV9lYlVGX0V6dFNDMFphNWpFN1NiY3VvUFNIWVNtbTVnbUJqOHR0QU95N2laTldZZGt4bUVhZkM4a3FFUDhSMXBIcndqOWEwcFk?oc=5)
+### 1. [Justin Sun: "trypoly" on Polymarket (0x176F...d0a132, Ethereum)](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5)
+- **时间**：2026-12-20 22:38 (UTC+8) | **来源**：Arkham (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
+- **要点**：[市场动态] 围绕 ETH（综合行业动态）：Justin Sun: "trypoly" on Polymarket (0x176F...d0a132, Ethereum)
+- **市场提示**：中性观察信号：信息聚焦 情绪主线（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：`$ETH`
+
+### 2. [Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRExUbFhENFlYeFFHb1RKWGpKY3gwN1dHeVk4SEZvTEU2VUx1cUwtaVMzQ0NkbjUxV05LcEdDVG5MUmJuRmM0MkFkVjlpeEhZeWZtV3o4RVB0aGFNMEJqMm1yYTkzbllXQi1weFFnREc3cHUzRUllb1RzSV9lYlVGX0V6dFNDMFphNWpFN1NiY3VvUFNIWVNtbTVnbUJqOHR0QU95N2laTldZZGt4bUVhZkM4a3FFUDhSMXBIcndqOWEwcFk?oc=5)
 - **时间**：2026-12-20 22:04 (UTC+8) | **来源**：WEEX (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
 - **要点**：[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 2. [Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in Legal Costs](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVZvdkFRY3NXZUZTLXVoQnlycFVBUkJIQ2ZNQ2VOTXlRX1UtdWtBUlZid1BzUjRCRFJ4VnRJdkhFQWw3dzk0a2lqOEs1Q2haWFE4YnhnQmVrTk9yVldYbnVqb1FjOExDWldGU29VSVZOSjF1OFNhTUpqa2pOdGx2a2JVd3RseFoyQmRCQkhuQ3pBZG1IU1llMFhTZ3lnZWhwNkJBb2hCWThTYlU?oc=5)
+### 3. [Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in Legal Costs](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVZvdkFRY3NXZUZTLXVoQnlycFVBUkJIQ2ZNQ2VOTXlRX1UtdWtBUlZid1BzUjRCRFJ4VnRJdkhFQWw3dzk0a2lqOEs1Q2haWFE4YnhnQmVrTk9yVldYbnVqb1FjOExDWldGU29VSVZOSjF1OFNhTUpqa2pOdGx2a2JVd3RseFoyQmRCQkhuQ3pBZG1IU1llMFhTZ3lnZWhwNkJBb2hCWThTYlU?oc=5)
 - **时间**：2026-12-20 21:02 (UTC+8) | **来源**：PrimeXBT (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
 - **要点**：[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in…
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 3. [孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iOE9NeHR2VS1uLVVJWFByaWdLMGRJOTBsTDdKb2VONTVWTW9uUldiVkpnS3RrcEhtek93YlFhQTRlVDJ6cHUxZXJEMXM1Rmc2anpwZGJtdDVObDhhZHR6bENQaGhjdw?oc=5)
+### 4. [孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iOE9NeHR2VS1uLVVJWFByaWdLMGRJOTBsTDdKb2VONTVWTW9uUldiVkpnS3RrcEhtek93YlFhQTRlVDJ6cHUxZXJEMXM1Rmc2anpwZGJtdDVObDhhZHR6bENQaGhjdw?oc=5)
 - **时间**：2026-12-20 20:55 (UTC+8) | **来源**：TradingView (`news`) | **类型**：回应辟谣 | **情绪**：`neutral` (52/100)
 - **要点**：[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 4. [Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement](https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMmlsVld2UnFtQlJGNElNSmJrRy1oMnJ6U3ZRQUJwSFdIM21uemRUNDVfbTlxbS1iWDNNdDRtN0JGTFNwaUFFOE4zQzM5M240Y0I4XzhuZWpYbk0xU3hqTllUZ085Q2NoNXNLU1V5T1lweUVJekE?oc=5)
+### 5. [Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement](https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMmlsVld2UnFtQlJGNElNSmJrRy1oMnJ6U3ZRQUJwSFdIM21uemRUNDVfbTlxbS1iWDNNdDRtN0JGTFNwaUFFOE4zQzM5M240Y0I4XzhuZWpYbk0xU3hqTllUZ085Q2NoNXNLU1V5T1lweUVJekE?oc=5)
 - **时间**：2026-12-20 20:44 (UTC+8) | **来源**：Crypto News (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
 - **要点**：[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 5. [Justin Sun: Lawsuit against World Liberty moves forward in California state court](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDhRWVVLVVdPa0hmcjhfS1E1aVprM0taNDNyZS1wOUZXV2tMRldmZGdlbExHQzFITjBrZmdrRzd5eVFYeEdxQ3ZGYjFDS1pHRTVaSWxPT3c0cS1BclNxdHNsN3JKdTJVNlJtX1lQRjdPMzRWdzkxNXpKMV9NTEZzSlM0STRJSlR0TzlRa19B?oc=5)
+### 6. [Justin Sun: Lawsuit against World Liberty moves forward in California state court](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDhRWVVLVVdPa0hmcjhfS1E1aVprM0taNDNyZS1wOUZXV2tMRldmZGdlbExHQzFITjBrZmdrRzd5eVFYeEdxQ3ZGYjFDS1pHRTVaSWxPT3c0cS1BclNxdHNsN3JKdTJVNlJtX1lQRjdPMzRWdzkxNXpKMV9NTEZzSlM0STRJSlR0TzlRa19B?oc=5)
 - **时间**：2026-12-20 20:39 (UTC+8) | **来源**：Traders Union (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
 - **要点**：[市场动态] 围绕 加密市场整体（监管/法律博弈）：Justin Sun: Lawsuit against World Liberty moves forward in California state court
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 6. [孙宇晨向Symbiotic存入价值867万美元ETH，占Spark质押池份额逾四成](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTB1TkNWWWRGTW1wV0JwUWxJZTE2UGJsQzljVzE1RzRQZk9iUU1PUktsMDVNU2cxX1ZMZkNqdEJJQTJvaml0ZUdQeVdFQTdPZm1mRHNsOWN2eDJ3M3RoX29WUEFDd3BlYlJjRUZmZ3lxYVpvX3E2Z3NsbjBxSnJCRWN3eFdaaVJweEZUMFI4Q2dpOGstblhIWmU4SVBkMDZK?oc=5)
+### 7. [孙宇晨向Symbiotic存入价值867万美元ETH，占Spark质押池份额逾四成](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTB1TkNWWWRGTW1wV0JwUWxJZTE2UGJsQzljVzE1RzRQZk9iUU1PUktsMDVNU2cxX1ZMZkNqdEJJQTJvaml0ZUdQeVdFQTdPZm1mRHNsOWN2eDJ3M3RoX29WUEFDd3BlYlJjRUZmZ3lxYVpvX3E2Z3NsbjBxSnJCRWN3eFdaaVJweEZUMFI4Q2dpOGstblhIWmU4SVBkMDZK?oc=5)
 - **时间**：2026-12-20 19:59 (UTC+8) | **来源**：富途牛牛 (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 加密市场整体（DeFi/生态质押）：孙宇晨向Symbiotic存入价值867万美元ETH，占Spark质押池份额逾四成
 - **市场提示**：中性观察信号：信息聚焦 DeFi/生态质押（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 7. [孙宇晨向 Symbiotic 上的 Spark 质押池存入 5.92 亿枚 SPK，占比 41.39%](https://www.panewslab.com/zh/articles/01a29350-ef50-719b-a700-1c2e4737fd12)
+### 8. [孙宇晨向 Symbiotic 上的 Spark 质押池存入 5.92 亿枚 SPK，占比 41.39%](https://www.panewslab.com/zh/articles/01a29350-ef50-719b-a700-1c2e4737fd12)
 - **时间**：2026-12-20 19:58 (UTC+8) | **来源**：PANews (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 加密市场整体（AI/智能体 / DeFi/生态质押）：孙宇晨向 Symbiotic 上的 Spark 质押池存入 5.92 亿枚 SPK，占比 41.39%
 - **市场提示**：中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 8. [World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1BjdVlWZTF5REJLcHNwRm8wVGZPa1ZNdHIwOGE0ZmJzQ21xbHdnMll4cW5XQkh6RGp3ZVEwSllGZWkyblZsSEF4WjgwZGZlMF9YMzlJV21NLXZuSlFaTWhxQlI1eHlqUFVnUmhvNGlzcVNrQU80Q0Z2QUN4LUpzbDlfYzVMV1J2NW9DbmFSRV82Sk5kZGVTbQ?oc=5)
+### 9. [World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1BjdVlWZTF5REJLcHNwRm8wVGZPa1ZNdHIwOGE0ZmJzQ21xbHdnMll4cW5XQkh6RGp3ZVEwSllGZWkyblZsSEF4WjgwZGZlMF9YMzlJV21NLXZuSlFaTWhxQlI1eHlqUFVnUmhvNGlzcVNrQU80Q0Z2QUN4LUpzbDlfYzVMV1J2NW9DbmFSRV82Sk5kZGVTbQ?oc=5)
 - **时间**：2026-12-20 16:45 (UTC+8) | **来源**：Yahoo Finance (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'Yo…
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1`
 
-### 9. [Justin Sun takes his World Liberty fight to state court](https://news.google.com/rss/articles/CBMieEFVX3lxTE4teU1QS3YwR3I5d3o4T2xMUEF6MDE4Qks5OWduS0xrcGRzQUxaQlZORWlHZXU5dUhrTlpjVXJsS0MzRlJRZHR6dzBLZXVHRmxoZHJYVllKN0dMNkw2VTJaRl9LSS0tMFcxdGZSZGcxaXA2QlhMYU9YcA?oc=5)
+### 10. [Justin Sun takes his World Liberty fight to state court](https://news.google.com/rss/articles/CBMieEFVX3lxTE4teU1QS3YwR3I5d3o4T2xMUEF6MDE4Qks5OWduS0xrcGRzQUxaQlZORWlHZXU5dUhrTlpjVXJsS0MzRlJRZHR6dzBLZXVHRmxoZHJYVllKN0dMNkw2VTJaRl9LSS0tMFcxdGZSZGcxaXA2QlhMYU9YcA?oc=5)
 - **时间**：2026-12-20 05:39 (UTC+8) | **来源**：Citation Needed by Molly White (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun takes his World Liberty fight to state court
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 10. [孙宇晨：一枚比特币会涨到100万美元](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHZFd0pzbUZ6SXFEd0pmdnNiZ0R3ajlsRVhzd0MtY2JnbHVTa3ZWT2JLclM5QVMwMzhZOFMyRmU4cVdZMUtPVTYtVDBXX3VaMXVScVdYZzc5Q3o0RWdoVUFHdVZ2ZkRZSzhkRFVQTHhlR1RCSnVpYUdneERIYWRMdVZfQ3RCZFlH?oc=5)
+### 11. [孙宇晨：一枚比特币会涨到100万美元](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHZFd0pzbUZ6SXFEd0pmdnNiZ0R3ajlsRVhzd0MtY2JnbHVTa3ZWT2JLclM5QVMwMzhZOFMyRmU4cVdZMUtPVTYtVDBXX3VaMXVScVdYZzc5Q3o0RWdoVUFHdVZ2ZkRZSzhkRFVQTHhlR1RCSnVpYUdneERIYWRMdVZfQ3RCZFlH?oc=5)
 - **时间**：2026-12-19 20:49 (UTC+8) | **来源**：Sohu (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 BTC（综合行业动态）：孙宇晨：一枚比特币会涨到100万美元
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 11. [World Liberty Financial to Pay $36K in Justin Sun’s Legal Costs](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXlwTFVEWW5PYUVza3hKdG1oMndvUk5Hc2tNUTVoZ242MV9tTGFvWlpvTm5ncWsteGRiejNTMmEzLWRVVHZDUzVuV0F1d3lUTVR2YUNUcFBWQldabGxpOGhxeUJVclhpSjFEcnhxUGNrc2o5SFk0R0NycC1pd3VZQXctX2h4UmZMRUFRdHNtbDRYV1pSeDZCbFJxM0gyVmtaVVRzel8yN0VrdlE?oc=5)
+### 12. [World Liberty Financial to Pay $36K in Justin Sun’s Legal Costs](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXlwTFVEWW5PYUVza3hKdG1oMndvUk5Hc2tNUTVoZ242MV9tTGFvWlpvTm5ncWsteGRiejNTMmEzLWRVVHZDUzVuV0F1d3lUTVR2YUNUcFBWQldabGxpOGhxeUJVclhpSjFEcnhxUGNrc2o5SFk0R0NycC1pd3VZQXctX2h4UmZMRUFRdHNtbDRYV1pSeDZCbFJxM0gyVmtaVVRzel8yN0VrdlE?oc=5)
 - **时间**：2026-12-19 18:20 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：World Liberty Financial to Pay $36K in Justin Sun’s Legal Costs
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 12. [World Liberty Financial Agreed to Reimburse Justin Sun over $36,000 in Legal Costs](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlB2cmVWdUlZY3M3WkZIRFdCZEN2bEQ0V2hyWkdwSU5LT3FwSzk4UHRDS1o4ZTRSOFA4SGEwZ3FQT1NtZWZlY3V5Qm1FTWVMWlNmZ2M1Qi1mY2ViT1Y2cXBtUDVzV28ydXhRMnhMVm93aDhSSURPU2NjbWtzdExvVU9DWV9uWUY1bHRFU0ZyWW9HWEVDYy1ORDVuMUFsb0Vybms1aVU2SUx1dw?oc=5)
+### 13. [World Liberty Financial Agreed to Reimburse Justin Sun over $36,000 in Legal Costs](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlB2cmVWdUlZY3M3WkZIRFdCZEN2bEQ0V2hyWkdwSU5LT3FwSzk4UHRDS1o4ZTRSOFA4SGEwZ3FQT1NtZWZlY3V5Qm1FTWVMWlNmZ2M1Qi1mY2ViT1Y2cXBtUDVzV28ydXhRMnhMVm93aDhSSURPU2NjbWtzdExvVU9DWV9uWUY1bHRFU0ZyWW9HWEVDYy1ORDVuMUFsb0Vybms1aVU2SUx1dw?oc=5)
 - **时间**：2026-12-19 17:35 (UTC+8) | **来源**：Incrypted (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：World Liberty Financial Agreed to Reimburse Justin Sun over $36,000 in Legal Costs
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 13. [Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXhtaF83SlFFQlVFNWFEZ3VyRkRTYVpjUXJtQi1yTzFDb3MtU1ByMXhfaFl0YUVZTE9sNEdicFhjZXRZWVhKcHl1ei1tQ0lLZEJSbW1uUWtQX3owMWdWdUp4ejdpN3FqelVCN1MtREk3OEVIOEM5N0Y4WHpMRk9oN3lCVWFBdWlQb3JlMXNhOGRsLTB6eldQMUkyZDFhVS1GUkFoQUZ1TmQwVTBPaG5nZUR5S1F1bVNTYWc?oc=5)
+### 14. [Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXhtaF83SlFFQlVFNWFEZ3VyRkRTYVpjUXJtQi1yTzFDb3MtU1ByMXhfaFl0YUVZTE9sNEdicFhjZXRZWVhKcHl1ei1tQ0lLZEJSbW1uUWtQX3owMWdWdUp4ejdpN3FqelVCN1MtREk3OEVIOEM5N0Y4WHpMRk9oN3lCVWFBdWlQb3JlMXNhOGRsLTB6eldQMUkyZDFhVS1GUkFoQUZ1TmQwVTBPaG5nZUR5S1F1bVNTYWc?oc=5)
 - **时间**：2026-12-19 09:44 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：生态发布 | **情绪**：`bearish` (33/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks
 - **市场提示**：偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。
 - **关联标的**：`$USD1`
 
-### 14. [一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深](https://www.panewslab.com/zh/articles/01a288a0-8d60-755a-8932-ae821571bb1a)
+### 15. [一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深](https://www.panewslab.com/zh/articles/01a288a0-8d60-755a-8932-ae821571bb1a)
 - **时间**：2026-12-19 09:30 (UTC+8) | **来源**：PANews (`news`) | **类型**：回应辟谣 | **情绪**：`defensive` (45/100)
 - **要点**：[回应辟谣] 围绕 BTC、ETH、USDT（稳定币/支付 / AI/智能体）：一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深
 - **市场提示**：防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。
 - **关联标的**：`$BTC` `$ETH` `$USDT`
 
-### 15. [Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yZlpwWlZKNUNpM20wenFEVnFTWWprREh1ZERkeThRVzVNWTRqMnRucVhQTjJoU21naTd1NGxOQ3YwejJIeGlySTh3cnppTFdlQ2pRY3ZB0gFWQVVfeXFMT3JmWnBaVko1Q2kzbTB6cURWcVNZamtESHVkRGR5OFFXNU1ZNGoydG5xWFBOMmhTbWdpN3U0bE5DdjB6Mkh4aXJJOHdyemlMV2VDalFjdkE?oc=5)
+### 16. [Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yZlpwWlZKNUNpM20wenFEVnFTWWprREh1ZERkeThRVzVNWTRqMnRucVhQTjJoU21naTd1NGxOQ3YwejJIeGlySTh3cnppTFdlQ2pRY3ZB0gFWQVVfeXFMT3JmWnBaVko1Q2kzbTB6cURWcVNZamtESHVkRGR5OFFXNU1ZNGoydG5xWFBOMmhTbWdpN3U0bE5DdjB6Mkh4aXJJOHdyemlMV2VDalFjdkE?oc=5)
 - **时间**：2026-12-19 09:21 (UTC+8) | **来源**：Law360 (`news`) | **类型**：宏观观点 | **情绪**：`neutral` (52/100)
 - **要点**：[宏观观点] 围绕 TRUMP（Meme/情绪热点 / 宏观/政经周期）：Justin Sun Drops Trump-Tied Crypto Suit With $36K Fee Deal
 - **市场提示**：中性观察信号：信息聚焦 Meme/情绪热点（TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$TRUMP`
 
-### 16. [Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUhFY00yTUtZQnRKdDljbktJaFhpVjIzdEJGdGIzbDZPNWhrcE5NVE0wRkQyVTlud3pOTGlLZS1tamRJS3pRSXZMS0pJX2ZfVTRobmR2OUZQeHBmaGZyUW5MNGFOUU9DQlZUU3pBQTlqN0xYZlprTUxiSFBTLTluV3NMWWtqeUJlbl9NbWl4X1BrT0paMDZQR2RxeHlpYUd2ZC1OcFEtcHFPNVB6T2c?oc=5)
+### 17. [Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUhFY00yTUtZQnRKdDljbktJaFhpVjIzdEJGdGIzbDZPNWhrcE5NVE0wRkQyVTlud3pOTGlLZS1tamRJS3pRSXZMS0pJX2ZfVTRobmR2OUZQeHBmaGZyUW5MNGFOUU9DQlZUU3pBQTlqN0xYZlprTUxiSFBTLTluV3NMWWtqeUJlbl9NbWl4X1BrT0paMDZQR2RxeHlpYUd2ZC1OcFEtcHFPNVB6T2c?oc=5)
 - **时间**：2026-12-19 08:05 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1`
 
-### 17. [Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUJ6SmVhRm1kU201U3FZUFYtSVY3VjBLUjJONkZ4cVJvbEF3aVpQREJxR1ZYUGY3dnJidU1HVS1QcW1ITld0WkFTczRuN1Zsa2tCd05fV0Zhd25wMGY3Mk5wSGhGcUhiWHdsYjhPakJnZXd0ckNneS13YlNXNVVBMHl0aEdCeW5qYmd3djVoLVBycGZJejlVcVVCdEhyQkNnWktxNg?oc=5)
+### 18. [Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUJ6SmVhRm1kU201U3FZUFYtSVY3VjBLUjJONkZ4cVJvbEF3aVpQREJxR1ZYUGY3dnJidU1HVS1QcW1ITld0WkFTczRuN1Zsa2tCd05fV0Zhd25wMGY3Mk5wSGhGcUhiWHdsYjhPakJnZXd0ckNneS13YlNXNVVBMHl0aEdCeW5qYmd3djVoLVBycGZJejlVcVVCdEhyQkNnWktxNg?oc=5)
 - **时间**：2026-12-19 05:38 (UTC+8) | **来源**：FinanceFeeds (`news`) | **类型**：宏观观点 | **情绪**：`neutral` (52/100)
 - **要点**：[宏观观点] 围绕 WLFI、TRUMP（Meme/情绪热点 / 宏观/政经周期）：Trump’s World Liberty Financial Agrees to Pay Justin Sun $36,523 in Legal Costs
 - **市场提示**：中性观察信号：信息聚焦 Meme/情绪热点（WLFI/TRUMP），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI` `$TRUMP`
 
-### 18. ['Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stablecoin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeTU3eFJrZUZ5ekNIUWprb3V5Wm92bUJ2SDFTQjlGMlJkaUVCT0tKVE81RjB2WTUwMGFrWWYtcEp5WW1NTlNUUDNKckFVVlRzUE9RNVMtdnExZVp2UHdOZDJlSG10OXh3cFlMM0p6YjdVNi0ydHd1SVA0MFRqSjdnRE5qNUNVWEFDUkQwdmhsVnNCZ1lCdERJSVZGbjJzY1I4U3NDMFFHZ3lXUjV6TEIwVmJVdw?oc=5)
+### 19. ['Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stablecoin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeTU3eFJrZUZ5ekNIUWprb3V5Wm92bUJ2SDFTQjlGMlJkaUVCT0tKVE81RjB2WTUwMGFrWWYtcEp5WW1NTlNUUDNKckFVVlRzUE9RNVMtdnExZVp2UHdOZDJlSG10OXh3cFlMM0p6YjdVNi0ydHd1SVA0MFRqSjdnRE5qNUNVWEFDUkQwdmhsVnNCZ1lCdERJSVZGbjJzY1I4U3NDMFFHZ3lXUjV6TEIwVmJVdw?oc=5)
 - **时间**：2026-12-19 02:06 (UTC+8) | **来源**：The Block (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：'Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stableco…
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1`
 
-### 19. [Justin Sun urges USD1 holders to move to other stablecoins, citing freeze risk](https://news.google.com/rss/articles/CBMib0FVX3lxTE5vM2RFOXRiTXNkSUl1RExsMU51Uk5IZUVob2Q2ZmRjcEhhcjNRVWcyNlJBeGo3SGpfeEFCN1pmVDBpeFhVUXBJOVN1ekJGNWNRbnBTSmtpbEdiMTYwSDJQYVdfTkZaak9DTnRqLTBiNA?oc=5)
+### 20. [Justin Sun urges USD1 holders to move to other stablecoins, citing freeze risk](https://news.google.com/rss/articles/CBMib0FVX3lxTE5vM2RFOXRiTXNkSUl1RExsMU51Uk5IZUVob2Q2ZmRjcEhhcjNRVWcyNlJBeGo3SGpfeEFCN1pmVDBpeFhVUXBJOVN1ekJGNWNRbnBTSmtpbEdiMTYwSDJQYVdfTkZaak9DTnRqLTBiNA?oc=5)
 - **时间**：2026-12-19 01:46 (UTC+8) | **来源**：Crypto Briefing (`news`) | **类型**：生态发布 | **情绪**：`bearish` (35/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：Justin Sun urges USD1 holders to move to other stablecoins, citing freeze risk
 - **市场提示**：偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。
 - **关联标的**：`$USD1`
 
-### 20. [Justin Sun urged USD1 holders to switch stablec...](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWVKS3VfWHA2QnJ2a0VVd3FSaXZGRDg1SnBhdHV0bjVmNHRhNzdpSVpWV1FjTG9LYjEzVXg2TTBhMXdsME9YUm15ZWNIeWZqOUtEVnFueV8yNTN4M0E0V3pleVg1amxjYnBWWFNLY2FMNDdpQU1XRVlISlFaNkh1WDZoOFo3a29y?oc=5)
+### 21. [Justin Sun urged USD1 holders to switch stablec...](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWVKS3VfWHA2QnJ2a0VVd3FSaXZGRDg1SnBhdHV0bjVmNHRhNzdpSVpWV1FjTG9LYjEzVXg2TTBhMXdsME9YUm15ZWNIeWZqOUtEVnFueV8yNTN4M0E0V3pleVg1amxjYnBWWFNLY2FMNDdpQU1XRVlISlFaNkh1WDZoOFo3a29y?oc=5)
 - **时间**：2026-12-19 00:29 (UTC+8) | **来源**：Pluang (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：Justin Sun urged USD1 holders to switch stablec...
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1`
 
-### 21. [Justin Sun Turns Coat and Heavily Criticizes the Crypto USD1](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmRZaDl1RE5ROTdBZzI4XzVSSEhCeWxwLXFTMVlySlFxeTM3UUdaaFZIV0VCdTcwQkxGSTVhVUtQSnladzVNX1N2aU5yOUNwd3RQVmJpMzlyRjhkTUZ1TU82NS04OGdsLURvZ1c4REM5dGQyZUdYeTlJdVdtcHk3aFB1RFpsUmRtdjdrZUJFZUJVRVNsX09r?oc=5)
+### 22. [Justin Sun Turns Coat and Heavily Criticizes the Crypto USD1](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmRZaDl1RE5ROTdBZzI4XzVSSEhCeWxwLXFTMVlySlFxeTM3UUdaaFZIV0VCdTcwQkxGSTVhVUtQSnladzVNX1N2aU5yOUNwd3RQVmJpMzlyRjhkTUZ1TU82NS04OGdsLURvZ1c4REM5dGQyZUdYeTlJdVdtcHk3aFB1RFpsUmRtdjdrZUJFZUJVRVNsX09r?oc=5)
 - **时间**：2026-12-19 00:05 (UTC+8) | **来源**：Cointribune (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1（稳定币/支付）：Justin Sun Turns Coat and Heavily Criticizes the Crypto USD1
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1`
 
-### 22. [World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight](https://news.google.com/rss/articles/CBMigAFBVV95cUxONmI2ajBodDJYYXFlZVoxcnVTTnY5aUZub2pMUHcxRVRvMjZ0NFFSMHc2cll3dmU1c1UwcnRPNURGRUthd0JFNTZiZWNQSlQxcGl0UDBNSVRFaWdZMTJDT1RoOUxKV3hHUXo4ZTVSclRLRE1tRmdKX1lMMVlxcEZsSA?oc=5)
+### 23. [World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight](https://news.google.com/rss/articles/CBMigAFBVV95cUxONmI2ajBodDJYYXFlZVoxcnVTTnY5aUZub2pMUHcxRVRvMjZ0NFFSMHc2cll3dmU1c1UwcnRPNURGRUthd0JFNTZiZWNQSlQxcGl0UDBNSVRFaWdZMTJDT1RoOUxKV3hHUXo4ZTVSclRLRE1tRmdKX1lMMVlxcEZsSA?oc=5)
 - **时间**：2026-12-18 23:57 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 23. [World Liberty agreed to pay Justin Sun and two ...](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkx5VFhiNXdGLXBNX0lUdEVFbllTRzlaXy1FMFVuVlQ1Y09BU1F3MEJyaEplSGpodE01U0JlUVJkSml1MzNNckZXTkFWTUJYXzEtRzZkdk5pQktoX1J2MzJ4WHk5Uld6RlVwWXhkTUV4cy1lbUNZYVdTb0VkU2p0MFUzMWxVaGV1ekJ5eUU1eXJtcy10SE03enFndjdVd2piMGhaOQ?oc=5)
+### 24. [World Liberty agreed to pay Justin Sun and two ...](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkx5VFhiNXdGLXBNX0lUdEVFbllTRzlaXy1FMFVuVlQ1Y09BU1F3MEJyaEplSGpodE01U0JlUVJkSml1MzNNckZXTkFWTUJYXzEtRzZkdk5pQktoX1J2MzJ4WHk5Uld6RlVwWXhkTUV4cy1lbUNZYVdTb0VkU2p0MFUzMWxVaGV1ekJ5eUU1eXJtcy10SE03enFndjdVd2piMGhaOQ?oc=5)
 - **时间**：2026-12-18 23:55 (UTC+8) | **来源**：Pluang (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：World Liberty agreed to pay Justin Sun and two ...
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 24. [World Liberty 认赔 3.65 万美元律师费，孙宇晨的 40 亿枚 WLFI 争夺战仍未落幕](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YNWlBa2RIejktbXdtT3c4dHBPbXVkU3NZeG9ZU0ZzRmQyUU5tYWJaamRkWEhDV1gtNTdONDM0SmltTVBqcW9JRE9R?oc=5)
+### 25. [World Liberty 认赔 3.65 万美元律师费，孙宇晨的 40 亿枚 WLFI 争夺战仍未落幕](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YNWlBa2RIejktbXdtT3c4dHBPbXVkU3NZeG9ZU0ZzRmQyUU5tYWJaamRkWEhDV1gtNTdONDM0SmltTVBqcW9JRE9R?oc=5)
 - **时间**：2026-12-18 23:54 (UTC+8) | **来源**：区块周刊BlockWeeks (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：World Liberty 认赔 3.65 万美元律师费，孙宇晨的 40 亿枚 WLFI 争夺战仍未落幕
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
-
-### 25. [Trump Family DeFi Platform World Liberty Settles With Justin Sun, Agrees to Pay NT$1.2 Million in Legal Fees](https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSEwzZXk0YzJHMnFwWlhMQzRqNVJDUW9tcERWRWRpREptTWlJRk83SXFxYWtsNlJ0ZW5TS0E2dDdaT3B1R1M3RTBmTlU2ajZHVWJ6Nm5kUHVGcUhCa19CcDIzTTRfWHBpSEdVM3J0dFAtZ3NCZ1E?oc=5)
-- **时间**：2026-12-18 22:35 (UTC+8) | **来源**：BigGo Finance (`news`) | **类型**：宏观观点 | **情绪**：`bullish` (61/100)
-- **要点**：[宏观观点] 围绕 TRUMP（Meme/情绪热点 / DeFi/生态质押）：Trump Family DeFi Platform World Liberty Settles With Justin Sun, Agrees to Pay NT$1.2 Mil…
-- **市场提示**：偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。
-- **关联标的**：`$TRUMP`
 
 ---
 *免责声明：本简报由 SunPulse 自动化采集并生成，仅用于信息聚合与市场情绪研究，不构成任何投资建议 (DYOR)。*
