@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-20T12:22:00Z",
+    "generated_at": "2026-12-20T16:41:51Z",
     "engine": "rule",
-    "pulse_score": 51,
+    "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 5,
+    "recent_24h_count": 9,
     "recent_7d_count": 40,
     "top_assets": [
       {
-        "name": "USD1",
-        "count": 13
+        "name": "WLFI",
+        "count": 14
       },
       {
-        "name": "WLFI",
+        "name": "USD1",
         "count": 11
       },
       {
         "name": "BTC",
-        "count": 5
+        "count": 4
       },
       {
         "name": "TRUMP",
@@ -32,20 +32,16 @@
       {
         "name": "USDT",
         "count": 1
-      },
-      {
-        "name": "TRX",
-        "count": 1
       }
     ],
     "top_narratives": [
       {
         "name": "稳定币/支付",
-        "count": 15
+        "count": 13
       },
       {
-        "name": "AI/智能体",
-        "count": 6
+        "name": "监管/法律博弈",
+        "count": 9
       },
       {
         "name": "DeFi/生态质押",
@@ -56,19 +52,17 @@
         "count": 5
       },
       {
-        "name": "监管/法律博弈",
-        "count": 4
+        "name": "AI/智能体",
+        "count": 3
       },
       {
         "name": "Meme/情绪热点",
         "count": 3
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 51/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 USD1、WLFI、BTC 及「稳定币/支付、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 49/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「稳定币/支付、监管/法律博弈」主线。",
     "bullish_signals": [
-      "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-18] TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Tra → 偏多催化信号：聚焦 AI/智能体，留意 TRX 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-18] 孙宇晨：AI与加密货币的算法冲突是金融基础设施升级的必经过程，加密货币有望成为AI时代的核心金融底座 → 偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。"
+      "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
       "[2026-12-19] Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malic → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
@@ -79,54 +73,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46499.1,
-        "change_24h_pct": -1.48,
+        "price_usd": 46556.3,
+        "change_24h_pct": -1.36,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T12:21:55Z"
+        "updated_at": "2026-12-20T16:41:48Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1552.82,
-        "change_24h_pct": -0.73,
+        "price_usd": 1540.2,
+        "change_24h_pct": -1.54,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T12:21:56Z"
+        "updated_at": "2026-12-20T16:41:48Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3023e-06,
-        "change_24h_pct": 0.62,
+        "price_usd": 1.2978e-06,
+        "change_24h_pct": -0.61,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T12:21:57Z"
+        "updated_at": "2026-12-20T16:41:49Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2814,
-        "change_24h_pct": -0.56,
+        "price_usd": 0.2806,
+        "change_24h_pct": -0.91,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T12:21:57Z"
+        "updated_at": "2026-12-20T16:41:49Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-20T12:22:00Z",
+      "generated_at": "2026-12-20T16:41:51Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 234,
-      "matured_7d_count": 180,
-      "verdict": "已完成 234 条 24h 样本与 180 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 52.4%（均值 +0.08%），BTC 7d 胜率 33.3%（均值 -4.59%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 230,
+      "matured_7d_count": 175,
+      "verdict": "已完成 230 条 24h 样本与 175 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 61.1%（均值 +0.50%），BTC 7d 胜率 38.9%（均值 -3.17%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 26,
-          "sample_7d": 21,
-          "trx_win_rate_24h": 50.0,
-          "trx_avg_ret_24h": -0.21,
-          "trx_win_rate_7d": 52.4,
-          "trx_avg_ret_7d": 0.08,
-          "btc_win_rate_24h": 50.0,
-          "btc_avg_ret_24h": -0.08,
-          "btc_win_rate_7d": 33.3,
-          "btc_avg_ret_7d": -4.59
+          "sample_24h": 23,
+          "sample_7d": 18,
+          "trx_win_rate_24h": 56.5,
+          "trx_avg_ret_24h": -0.08,
+          "trx_win_rate_7d": 61.1,
+          "trx_avg_ret_7d": 0.5,
+          "btc_win_rate_24h": 56.5,
+          "btc_avg_ret_24h": 0.38,
+          "btc_win_rate_7d": 38.9,
+          "btc_avg_ret_7d": -3.17
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -145,16 +139,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 175,
-          "sample_7d": 130,
-          "trx_win_rate_24h": 56.0,
-          "trx_avg_ret_24h": -0.31,
-          "trx_win_rate_7d": 41.5,
+          "sample_24h": 174,
+          "sample_7d": 128,
+          "trx_win_rate_24h": 56.9,
+          "trx_avg_ret_24h": -0.29,
+          "trx_win_rate_7d": 43.0,
           "trx_avg_ret_7d": -2.77,
-          "btc_win_rate_24h": 48.6,
-          "btc_avg_ret_24h": -0.68,
-          "btc_win_rate_7d": 7.7,
-          "btc_avg_ret_7d": -10.93
+          "btc_win_rate_24h": 48.9,
+          "btc_avg_ret_24h": -0.63,
+          "btc_win_rate_7d": 7.8,
+          "btc_avg_ret_7d": -10.84
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -174,6 +168,202 @@
     }
   },
   "items": [
+    {
+      "id": 29994,
+      "fingerprint": "0944349081738506008d8678",
+      "title": "Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court",
+      "content": "Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court WEEX",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRExUbFhENFlYeFFHb1RKWGpKY3gwN1dHeVk4SEZvTEU2VUx1cUwtaVMzQ0NkbjUxV05LcEdDVG5MUmJuRmM0MkFkVjlpeEhZeWZtV3o4RVB0aGFNMEJqMm1yYTkzbllXQi1weFFnREc3cHUzRUllb1RzSV9lYlVGX0V6dFNDMFphNWpFN1NiY3VvUFNIWVNtbTVnbUJqOHR0QU95N2laTldZZGt4bUVhZkM4a3FFUDhSMXBIcndqOWEwcFk?oc=5",
+      "source_name": "WEEX",
+      "source_type": "news",
+      "published_at": "2026-12-20T14:04:02Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T16:41:38Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46554.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2805,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 29989,
+      "fingerprint": "19ea3a4ee2c26bb3b80c5599",
+      "title": "Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in Legal Costs",
+      "content": "Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in Legal Costs PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVZvdkFRY3NXZUZTLXVoQnlycFVBUkJIQ2ZNQ2VOTXlRX1UtdWtBUlZid1BzUjRCRFJ4VnRJdkhFQWw3dzk0a2lqOEs1Q2haWFE4YnhnQmVrTk9yVldYbnVqb1FjOExDWldGU29VSVZOSjF1OFNhTUpqa2pOdGx2a2JVd3RseFoyQmRCQkhuQ3pBZG1IU1llMFhTZ3lnZWhwNkJBb2hCWThTYlU?oc=5",
+      "source_name": "PrimeXBT",
+      "source_type": "news",
+      "published_at": "2026-12-20T13:02:16Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T16:41:38Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in…",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46380.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2805,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 29787,
+      "fingerprint": "b29af2a0a7d421a3cd6bfdc0",
+      "title": "孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进",
+      "content": "孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iOE9NeHR2VS1uLVVJWFByaWdLMGRJOTBsTDdKb2VONTVWTW9uUldiVkpnS3RrcEhtek93YlFhQTRlVDJ6cHUxZXJEMXM1Rmc2anpwZGJtdDVObDhhZHR6bENQaGhjdw?oc=5",
+      "source_name": "TradingView",
+      "source_type": "news",
+      "published_at": "2026-12-20T12:55:57Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-20T16:41:37Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "回应辟谣",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46380.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2805,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 29983,
+      "fingerprint": "0085e00b3bc0c031d60b8cad",
+      "title": "Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement",
+      "content": "Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMmlsVld2UnFtQlJGNElNSmJrRy1oMnJ6U3ZRQUJwSFdIM21uemRUNDVfbTlxbS1iWDNNdDRtN0JGTFNwaUFFOE4zQzM5M240Y0I4XzhuZWpYbk0xU3hqTllUZ085Q2NoNXNLU1V5T1lweUVJekE?oc=5",
+      "source_name": "Crypto News",
+      "source_type": "news",
+      "published_at": "2026-12-20T12:44:54Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T16:41:38Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46380.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2805,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 30014,
+      "fingerprint": "00f5e14cb31a809a0756c221",
+      "title": "Justin Sun: Lawsuit against World Liberty moves forward in California state court",
+      "content": "Justin Sun: Lawsuit against World Liberty moves forward in California state court Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDhRWVVLVVdPa0hmcjhfS1E1aVprM0taNDNyZS1wOUZXV2tMRldmZGdlbExHQzFITjBrZmdrRzd5eVFYeEdxQ3ZGYjFDS1pHRTVaSWxPT3c0cS1BclNxdHNsN3JKdTJVNlJtX1lQRjdPMzRWdzkxNXpKMV9NTEZzSlM0STRJSlR0TzlRa19B?oc=5",
+      "source_name": "Traders Union",
+      "source_type": "news",
+      "published_at": "2026-12-20T12:39:30Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T16:41:38Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（监管/法律博弈）：Justin Sun: Lawsuit against World Liberty moves forward in California state court",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46380.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2805,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 29436,
       "fingerprint": "aafc68746b53f16762dc9a1e",
@@ -204,10 +394,10 @@
         "analyzed_at": "2026-12-20T12:21:57Z"
       },
       "backtest": {
-        "btc_entry": 46499.1,
+        "btc_entry": 46380.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2814,
+        "trx_entry": 0.2805,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -243,10 +433,10 @@
         "analyzed_at": "2026-12-20T12:21:57Z"
       },
       "backtest": {
-        "btc_entry": 46499.1,
+        "btc_entry": 46380.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2814,
+        "trx_entry": 0.2805,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -358,10 +548,10 @@
       },
       "backtest": {
         "btc_entry": 47246.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.83,
         "btc_ret_7d": null,
         "trx_entry": 0.283,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.88,
         "trx_ret_7d": null
       }
     },
@@ -396,10 +586,10 @@
       },
       "backtest": {
         "btc_entry": 47246.9,
-        "btc_ret_24h": -1.58,
+        "btc_ret_24h": -1.83,
         "btc_ret_7d": null,
         "trx_entry": 0.283,
-        "trx_ret_24h": -0.57,
+        "trx_ret_24h": -0.88,
         "trx_ret_7d": null
       }
     },
@@ -2553,6 +2743,44 @@
         "trx_entry": 0.2774,
         "trx_ret_24h": 0.54,
         "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 29804,
+      "fingerprint": "372ca2b535bb8d7fc3a67491",
+      "title": "孙宇晨发表观点，在他看来，除去储备六百万资金与保证充足睡眠，其余事情都没有太大意义",
+      "content": "孙宇晨发表观点，在他看来，除去储备六百万资金与保证充足睡眠，其余事情都没有太大意义 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwYURVbkh5ZkxpM3NScENKU0lhcU1jY0d4ZjJXSzJrdW5wMkZkbXA1MlJWcmZKYTVwVGxoYjcxazlmZ0c3ZjZLWHRYWE9iU1JNSElN?oc=5",
+      "source_name": "Sohu",
+      "source_type": "news",
+      "published_at": "2026-12-13T16:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-20T16:41:37Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：孙宇晨发表观点，在他看来，除去储备六百万资金与保证充足睡眠，其余事情都没有太大意义",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-20T16:41:49Z"
+      },
+      "backtest": {
+        "btc_entry": 47974.6,
+        "btc_ret_24h": -2.44,
+        "btc_ret_7d": -2.96,
+        "trx_entry": 0.2766,
+        "trx_ret_24h": 0.72,
+        "trx_ret_7d": 1.41
       }
     },
     {
@@ -5751,238 +5979,6 @@
         "trx_entry": 0.266,
         "trx_ret_24h": -4.06,
         "trx_ret_7d": 0.64
-      }
-    },
-    {
-      "id": 562,
-      "fingerprint": "b02fa821633f47130ee233b8",
-      "title": "Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late",
-      "content": "Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVkMWtZcU92blRYMVN4TEVneUxWVlFIa3REWEpveWxTVkExLXJpRzEtbW40bmVmUVE1aUVjVzZCVUUxT1dVdVZtaktidURzQ3RwQkJxblg3N2VwWkRrS3FxVXFROG9HdjNNNkRMVHc2THRKUVF2NFNQMEM5dVp0dEFsaWJKVmNpZWpiUDdDT3FJT0FqLXFubDZLeTU2eG1BM0pNNw?oc=5",
-      "source_name": "FinanceFeeds",
-      "source_type": "news",
-      "published_at": "2026-12-04T09:29:19Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T12:41:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 59,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun Would Still Buy FTX; 2022 Bid Came 10 Min Late",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T12:41:52Z"
-      },
-      "backtest": {
-        "btc_entry": 51123.8,
-        "btc_ret_24h": -14.98,
-        "btc_ret_7d": -8.17,
-        "trx_entry": 0.2814,
-        "trx_ret_24h": -8.32,
-        "trx_ret_7d": -4.05
-      }
-    },
-    {
-      "id": 9,
-      "fingerprint": "fc42b556cd51b10b57e0dc5c",
-      "title": "孙宇晨称AI低垂果实已摘完，硬仗刚开始",
-      "content": "孙宇晨称AI低垂果实已摘完，硬仗刚开始 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1MDh5MDZWRUFkbnA2Ml9na3JRb0NHVmJmbFczOUFVVGxGaW9aZFhZWHBDNXVnanRjeF8wZTNoRFk1TXUtcHFMZnF4MDZ5TGdSY0Z5MW5Ub3hZYXV5ZGpYV0ZTOWFPM01vS0thSVY1cjlOQ3c?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-04T00:44:01Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 58,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：孙宇晨称AI低垂果实已摘完，硬仗刚开始",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 52046.1,
-        "btc_ret_24h": -15.21,
-        "btc_ret_7d": -10.37,
-        "trx_entry": 0.2813,
-        "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.66
-      }
-    },
-    {
-      "id": 200,
-      "fingerprint": "a1c43da9b084990bdb1b5b74",
-      "title": "Justin Sun says he would still buy FTX, years after his first attempt",
-      "content": "Justin Sun says he would still buy FTX, years after his first attempt Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRnItQ1Y3UHhPSXV3UUpQOE43NFB0OVBsbmF1alc2TmFVS0F3N2llZDJGeHo2cDNFdG5Ub3ZTbXc3cUxXV3VFWXN4UE5ncnJWMmtSVFR1UTJySXpUQlRlcFJibWwwb1lzUTcyS3Jn?oc=5",
-      "source_name": "Crypto Briefing",
-      "source_type": "news",
-      "published_at": "2026-12-04T00:06:05Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 59,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "交易所/资金动向"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（交易所/资金动向）：Justin Sun says he would still buy FTX, years after his first attempt",
-        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 52046.1,
-        "btc_ret_24h": -15.21,
-        "btc_ret_7d": -10.37,
-        "trx_entry": 0.2813,
-        "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.66
-      }
-    },
-    {
-      "id": 208,
-      "fingerprint": "c01b254efd1b8140d8dbd465",
-      "title": "TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize",
-      "content": "TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSzBvdEZRNVYtRC1PTmVfTzNTaGgycXo4bWtyMjdXNm9tUlVtdERVM2tLTGM2VU1fLTI1dFlrS3BoQ3dnbDdGNW5Vcm5UaVdyZWJSX0NTTjVVYW9vcW5ZZHpyaGFiVnFBTF9rZmtJdjJEeV9BRVUya1RqLWkxbm9vbm0wMk8xeE9ndEdpcS1HbHpneU9VMGZnU05fcmRGMlgtMEVHcE1KTDlCbXh4YnRNS2w3cVBYdEEzQ2NQcklzUzUyd291RlVZRmI4dTlUUGx1enNFbXluS2xGaVhXRm5zeWc5bEJhY1V2V18wQnUtTURUTDVXb2UyVks1VQ?oc=5",
-      "source_name": "StreetInsider",
-      "source_type": "news",
-      "published_at": "2026-12-03T23:05:45Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "生态发布",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "稳定币/支付"
-        ],
-        "summary": "[生态发布] 围绕 TRX（稳定币/支付）：TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins an…",
-        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 52046.1,
-        "btc_ret_24h": -15.21,
-        "btc_ret_7d": -10.37,
-        "trx_entry": 0.2813,
-        "trx_ret_24h": -7.04,
-        "trx_ret_7d": -4.66
-      }
-    },
-    {
-      "id": 207,
-      "fingerprint": "4cd5d034328a7732ee76628d",
-      "title": "Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge",
-      "content": "Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRM2NOamgyRFI2ZFJzSGlqcy11bnVQb3hIZVlyVXBLZW01WXNPVzhaTlZ4ZXZPM2xGZHJVVy1fX0psbWFGR2hmUzM2RC1xNXlDcmdRdw?oc=5",
-      "source_name": "bloomingbit",
-      "source_type": "news",
-      "published_at": "2026-12-03T14:29:05Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 53,
-        "speech_type": "生态发布",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[生态发布] 围绕 BTC（AI/智能体）：Justin Sun Says Market Is Overreacting to AI Fears After Bitcoin Plunge",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 51356.4,
-        "btc_ret_24h": -5.0,
-        "btc_ret_7d": -7.52,
-        "trx_entry": 0.2811,
-        "trx_ret_24h": -3.13,
-        "trx_ret_7d": -4.02
-      }
-    },
-    {
-      "id": 199,
-      "fingerprint": "56e709e78d141a4a4556e2aa",
-      "title": "Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin",
-      "content": "Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblQwcjRJV3NONy04OW4tVXNkSFl5VVU0RTQxQWZoVEVFNjhFLTFYRWgzYlRwNC1lMkpESHZEaGxaVkQwRWNncF9HcXNjUU8wSFlISjE3SjMyaDlZNWtfS0dLUkVUZHFNN0l1OW8tdGNzdDNhR3doa3VlMHFXVVdrZnBEdmZNQjlObzQtYjFn?oc=5",
-      "source_name": "Yahoo Finance",
-      "source_type": "news",
-      "published_at": "2026-12-03T10:42:58Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-06T09:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "BTC"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 BTC（综合行业动态）：Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 54671.6,
-        "btc_ret_24h": -6.44,
-        "btc_ret_7d": -13.59,
-        "trx_entry": 0.2845,
-        "trx_ret_24h": -1.58,
-        "trx_ret_7d": -4.99
       }
     }
   ]
