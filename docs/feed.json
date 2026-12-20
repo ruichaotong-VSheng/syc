@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-19T20:16:15Z",
+    "generated_at": "2026-12-20T00:15:06Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 8,
+    "recent_24h_count": 6,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -79,96 +79,96 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46891.2,
-        "change_24h_pct": 2.73,
+        "price_usd": 46933.2,
+        "change_24h_pct": 2.4,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T20:16:11Z"
+        "updated_at": "2026-12-20T00:15:00Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1542.98,
-        "change_24h_pct": 2.91,
+        "price_usd": 1560.34,
+        "change_24h_pct": 2.4,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T20:16:12Z"
+        "updated_at": "2026-12-20T00:15:01Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3058e-06,
-        "change_24h_pct": 0.13,
+        "price_usd": 1.3099e-06,
+        "change_24h_pct": 0.61,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T20:16:13Z"
+        "updated_at": "2026-12-20T00:15:02Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2833,
-        "change_24h_pct": 0.46,
+        "price_usd": 0.2832,
+        "change_24h_pct": 0.78,
         "source": "Gate.io",
-        "updated_at": "2026-12-19T20:16:12Z"
+        "updated_at": "2026-12-20T00:15:02Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-19T20:16:15Z",
+      "generated_at": "2026-12-20T00:15:06Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 231,
-      "matured_7d_count": 181,
-      "verdict": "已完成 231 条 24h 样本与 181 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 50.0%（均值 +0.03%），BTC 7d 胜率 30.0%（均值 -5.01%）； 「高调造势」组 24h TRX 均值 -0.44%（样本 1 条）。",
+      "matured_24h_count": 233,
+      "matured_7d_count": 182,
+      "verdict": "已完成 233 条 24h 样本与 182 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 52.4%（均值 +0.28%），BTC 7d 胜率 33.3%（均值 -4.31%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 25,
-          "sample_7d": 20,
-          "trx_win_rate_24h": 52.0,
-          "trx_avg_ret_24h": -0.1,
-          "trx_win_rate_7d": 50.0,
-          "trx_avg_ret_7d": 0.03,
-          "btc_win_rate_24h": 52.0,
-          "btc_avg_ret_24h": 0.28,
-          "btc_win_rate_7d": 30.0,
-          "btc_avg_ret_7d": -5.01
+          "sample_24h": 26,
+          "sample_7d": 21,
+          "trx_win_rate_24h": 53.8,
+          "trx_avg_ret_24h": -0.07,
+          "trx_win_rate_7d": 52.4,
+          "trx_avg_ret_7d": 0.28,
+          "btc_win_rate_24h": 53.8,
+          "btc_avg_ret_24h": 0.4,
+          "btc_win_rate_7d": 33.3,
+          "btc_avg_ret_7d": -4.31
         },
         {
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
-          "sample_24h": 1,
-          "sample_7d": 1,
+          "sample_24h": 2,
+          "sample_7d": 2,
           "trx_win_rate_24h": 0.0,
-          "trx_avg_ret_24h": -0.44,
-          "trx_win_rate_7d": 100.0,
-          "trx_avg_ret_7d": 2.73,
-          "btc_win_rate_24h": 0.0,
-          "btc_avg_ret_24h": -2.69,
+          "trx_avg_ret_24h": -1.2,
+          "trx_win_rate_7d": 50.0,
+          "trx_avg_ret_7d": -3.88,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": 0.21,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -5.15
+          "btc_avg_ret_7d": -12.5
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 177,
-          "sample_7d": 135,
-          "trx_win_rate_24h": 55.9,
+          "sample_24h": 176,
+          "sample_7d": 133,
+          "trx_win_rate_24h": 57.4,
           "trx_avg_ret_24h": -0.3,
-          "trx_win_rate_7d": 38.5,
-          "trx_avg_ret_7d": -2.79,
-          "btc_win_rate_24h": 49.7,
-          "btc_avg_ret_24h": -0.66,
-          "btc_win_rate_7d": 7.4,
-          "btc_avg_ret_7d": -11.0
+          "trx_win_rate_7d": 39.8,
+          "trx_avg_ret_7d": -2.8,
+          "btc_win_rate_24h": 48.9,
+          "btc_avg_ret_24h": -0.68,
+          "btc_win_rate_7d": 7.5,
+          "btc_avg_ret_7d": -11.05
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 28,
-          "sample_7d": 25,
-          "trx_win_rate_24h": 17.9,
-          "trx_avg_ret_24h": -0.6,
-          "trx_win_rate_7d": 4.0,
+          "sample_24h": 29,
+          "sample_7d": 26,
+          "trx_win_rate_24h": 17.2,
+          "trx_avg_ret_24h": -0.58,
+          "trx_win_rate_7d": 3.8,
           "trx_avg_ret_7d": -12.49,
-          "btc_win_rate_24h": 46.4,
-          "btc_avg_ret_24h": -0.05,
+          "btc_win_rate_24h": 48.3,
+          "btc_avg_ret_24h": -0.03,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -24.27
+          "btc_avg_ret_7d": -24.25
         }
       ]
     }
@@ -451,10 +451,10 @@
       },
       "backtest": {
         "btc_entry": 46937.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.0,
         "btc_ret_7d": null,
         "trx_entry": 0.2824,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.28,
         "trx_ret_7d": null
       }
     },
@@ -493,10 +493,10 @@
       },
       "backtest": {
         "btc_entry": 45741.9,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2811,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -533,10 +533,10 @@
       },
       "backtest": {
         "btc_entry": 45741.9,
-        "btc_ret_24h": 2.52,
+        "btc_ret_24h": 2.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2811,
-        "trx_ret_24h": 0.82,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -2548,10 +2548,10 @@
       "backtest": {
         "btc_entry": 47627.6,
         "btc_ret_24h": -0.05,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -1.15,
         "trx_entry": 0.2728,
         "trx_ret_24h": 1.36,
-        "trx_ret_7d": null
+        "trx_ret_7d": 3.85
       }
     },
     {
@@ -5365,6 +5365,44 @@
       }
     },
     {
+      "id": 28482,
+      "fingerprint": "0b36afba8ffb2d64d945d1d5",
+      "title": "孙宇晨最新观点：看空BTC，看空纳指，观望ETH，看好AI应用，不玩A股。 ​",
+      "content": "孙宇晨最新观点：看空BTC，看空纳指，观望ETH，看好AI应用，不玩A股。 ​ 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hbXdHT0hHX1c4YVVmb2QtSFBSN2kySldjZ3prQW1YLXJ2RkRzVkZYUzBCdFdUOHRXUWlxZC1zOEl3YUhCWkpyY0xXV18yZHhNR2FHOU0yMVVacW96S2wyLS1tVQ?oc=5",
+      "source_name": "手机新浪网",
+      "source_type": "news",
+      "published_at": "2026-12-05T08:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-20T00:14:49Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 64,
+        "speech_type": "生态发布",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[生态发布] 围绕 加密市场整体（AI/智能体）：孙宇晨最新观点：看空BTC，看空纳指，观望ETH，看好AI应用，不玩A股。 ​",
+        "market_hint": "偏多催化信号：聚焦 AI/智能体，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-20T00:15:02Z"
+      },
+      "backtest": {
+        "btc_entry": 43465.2,
+        "btc_ret_24h": 3.5,
+        "btc_ret_7d": 9.68,
+        "trx_entry": 0.258,
+        "trx_ret_24h": 0.74,
+        "trx_ret_7d": 5.31
+      }
+    },
+    {
       "id": 4,
       "fingerprint": "d23129bc07808aeba2b0cec0",
       "title": "谷爱凌回应与孙宇晨约会传闻直接否认",
@@ -5947,42 +5985,6 @@
         "trx_entry": 0.2892,
         "trx_ret_24h": -3.67,
         "trx_ret_7d": -6.12
-      }
-    },
-    {
-      "id": 10,
-      "fingerprint": "e9786599a93c8413cab4d22b",
-      "title": "孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。",
-      "content": "孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdV81dnItLXo1V3NYa3AzMW5nbXpScGZLVWlBMm5wREpEZFV2U29HdkN0bjJ2dFB0aXJrNHFIYWpkWHBfaGs4cklCa202UUpBRks2d3ZIMTI2bjVfWjdCWmc2d3kwRWh3cndMOGg2alpILWdLLXJsS0Nucmpmdw?oc=5",
-      "source_name": "手机新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-02T23:41:31Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-06T09:52:44Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨悼念巴菲特：有幸共进一餐，他的理念不会退场。",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 59380.7,
-        "btc_ret_24h": -12.35,
-        "btc_ret_7d": -17.65,
-        "trx_entry": 0.2907,
-        "trx_ret_24h": -3.23,
-        "trx_ret_7d": -6.81
       }
     }
   ]
