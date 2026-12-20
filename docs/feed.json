@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-20T00:15:06Z",
+    "generated_at": "2026-12-20T04:27:29Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 6,
+    "recent_24h_count": 4,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -45,7 +45,7 @@
       },
       {
         "name": "AI/智能体",
-        "count": 7
+        "count": 6
       },
       {
         "name": "宏观/政经周期",
@@ -79,40 +79,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46933.2,
-        "change_24h_pct": 2.4,
+        "price_usd": 46474.5,
+        "change_24h_pct": -1.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T00:15:00Z"
+        "updated_at": "2026-12-20T04:27:24Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1560.34,
-        "change_24h_pct": 2.4,
+        "price_usd": 1548.32,
+        "change_24h_pct": -0.6,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T00:15:01Z"
+        "updated_at": "2026-12-20T04:27:25Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3099e-06,
-        "change_24h_pct": 0.61,
+        "price_usd": 1.3067e-06,
+        "change_24h_pct": 0.05,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T00:15:02Z"
+        "updated_at": "2026-12-20T04:27:26Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2832,
-        "change_24h_pct": 0.78,
+        "price_usd": 0.2827,
+        "change_24h_pct": 0.14,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T00:15:02Z"
+        "updated_at": "2026-12-20T04:27:25Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-20T00:15:06Z",
+      "generated_at": "2026-12-20T04:27:29Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 233,
+      "matured_24h_count": 235,
       "matured_7d_count": 182,
-      "verdict": "已完成 233 条 24h 样本与 182 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 52.4%（均值 +0.28%），BTC 7d 胜率 33.3%（均值 -4.31%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "verdict": "已完成 235 条 24h 样本与 182 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 52.4%（均值 +0.28%），BTC 7d 胜率 33.3%（均值 -4.31%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -146,34 +146,70 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 176,
-          "sample_7d": 133,
-          "trx_win_rate_24h": 57.4,
-          "trx_avg_ret_24h": -0.3,
-          "trx_win_rate_7d": 39.8,
+          "sample_7d": 132,
+          "trx_win_rate_24h": 56.2,
+          "trx_avg_ret_24h": -0.31,
+          "trx_win_rate_7d": 40.2,
           "trx_avg_ret_7d": -2.8,
           "btc_win_rate_24h": 48.9,
-          "btc_avg_ret_24h": -0.68,
-          "btc_win_rate_7d": 7.5,
-          "btc_avg_ret_7d": -11.05
+          "btc_avg_ret_24h": -0.69,
+          "btc_win_rate_7d": 7.6,
+          "btc_avg_ret_7d": -11.04
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 29,
-          "sample_7d": 26,
-          "trx_win_rate_24h": 17.2,
-          "trx_avg_ret_24h": -0.58,
-          "trx_win_rate_7d": 3.8,
-          "trx_avg_ret_7d": -12.49,
-          "btc_win_rate_24h": 48.3,
-          "btc_avg_ret_24h": -0.03,
+          "sample_24h": 31,
+          "sample_7d": 27,
+          "trx_win_rate_24h": 16.1,
+          "trx_avg_ret_24h": -0.56,
+          "trx_win_rate_7d": 7.4,
+          "trx_avg_ret_7d": -11.93,
+          "btc_win_rate_24h": 45.2,
+          "btc_avg_ret_24h": -0.09,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -24.25
+          "btc_avg_ret_7d": -23.52
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 28926,
+      "fingerprint": "de64091633644dd012f54cde",
+      "title": "Justin Sun takes his World Liberty fight to state court",
+      "content": "Justin Sun takes his World Liberty fight to state court Citation Needed by Molly White",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4teU1QS3YwR3I5d3o4T2xMUEF6MDE4Qks5OWduS0xrcGRzQUxaQlZORWlHZXU5dUhrTlpjVXJsS0MzRlJRZHR6dzBLZXVHRmxoZHJYVllKN0dMNkw2VTJaRl9LSS0tMFcxdGZSZGcxaXA2QlhMYU9YcA?oc=5",
+      "source_name": "Citation Needed by Molly White",
+      "source_type": "news",
+      "published_at": "2026-12-19T21:39:21Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-20T04:27:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun takes his World Liberty fight to state court",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-20T04:27:26Z"
+      },
+      "backtest": {
+        "btc_entry": 47079.4,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2833,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 27866,
       "fingerprint": "344190d4f07df0d79b4b3deb",
@@ -321,10 +357,10 @@
       },
       "backtest": {
         "btc_entry": 46937.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2824,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.28,
         "trx_ret_7d": null
       }
     },
@@ -370,10 +406,10 @@
       },
       "backtest": {
         "btc_entry": 46937.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2824,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.28,
         "trx_ret_7d": null
       }
     },
@@ -411,10 +447,10 @@
       },
       "backtest": {
         "btc_entry": 46937.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2824,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.28,
         "trx_ret_7d": null
       }
     },
@@ -451,10 +487,10 @@
       },
       "backtest": {
         "btc_entry": 46937.4,
-        "btc_ret_24h": 0.0,
+        "btc_ret_24h": -0.92,
         "btc_ret_7d": null,
         "trx_entry": 0.2824,
-        "trx_ret_24h": 0.28,
+        "trx_ret_24h": -0.28,
         "trx_ret_7d": null
       }
     },
@@ -2472,10 +2508,10 @@
       "backtest": {
         "btc_entry": 48652.0,
         "btc_ret_24h": -2.71,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -4.49,
         "trx_entry": 0.2754,
         "trx_ret_24h": 0.76,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.69
       }
     },
     {
@@ -2510,10 +2546,10 @@
       "backtest": {
         "btc_entry": 47961.6,
         "btc_ret_24h": -1.24,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -3.04,
         "trx_entry": 0.2741,
         "trx_ret_24h": 1.2,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.74
       }
     },
     {
@@ -5945,46 +5981,6 @@
         "trx_entry": 0.2843,
         "trx_ret_24h": -1.02,
         "trx_ret_7d": -4.61
-      }
-    },
-    {
-      "id": 343,
-      "fingerprint": "4b3b1d68204222999687f17f",
-      "title": "Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase",
-      "content": "Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase KuCoin",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnpfUVhwM1hDVFV1Y1U1djVGSTZQaVNTQzlnbmdfWDhfbjNxR2xINUJ1YWhBNlJHQnVHblBlRzFJV3ZCQTM2b3h6ZnpSS2ItWkJoTFZUTXYtcUFOQms5MTlsZXVyckMyc1hGUVhSRnZpZ3VvUHlYaFNLOG5VVjgwYWNJUW5mcmFublM3a05peHV2OUtIV1M1QmQwdDFoRVF6VDZQX1BR?oc=5",
-      "source_name": "访谈/视频 · KuCoin",
-      "source_type": "youtube",
-      "published_at": "2026-12-03T04:02:49Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "adapter": "interview_index",
-        "video_id": "",
-        "has_transcript": false
-      },
-      "collected_at": "2026-12-06T09:53:54Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "人物访谈",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[人物访谈] 围绕 加密市场整体（AI/智能体）：Justin Sun Says AI Trading Peak Has Passed as Industry Enters Plateau Phase",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T09:55:27Z"
-      },
-      "backtest": {
-        "btc_entry": 56178.4,
-        "btc_ret_24h": -9.9,
-        "btc_ret_7d": -13.7,
-        "trx_entry": 0.2892,
-        "trx_ret_24h": -3.67,
-        "trx_ret_7d": -6.12
       }
     }
   ]
