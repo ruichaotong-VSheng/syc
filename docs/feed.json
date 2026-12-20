@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-20T04:27:29Z",
+    "generated_at": "2026-12-20T08:29:58Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -79,35 +79,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46474.5,
-        "change_24h_pct": -1.07,
+        "price_usd": 46599.7,
+        "change_24h_pct": -1.38,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T04:27:24Z"
+        "updated_at": "2026-12-20T08:29:54Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1548.32,
-        "change_24h_pct": -0.6,
+        "price_usd": 1550.61,
+        "change_24h_pct": -1.71,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T04:27:25Z"
+        "updated_at": "2026-12-20T08:29:55Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3067e-06,
-        "change_24h_pct": 0.05,
+        "price_usd": 1.3023e-06,
+        "change_24h_pct": -0.23,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T04:27:26Z"
+        "updated_at": "2026-12-20T08:29:55Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2827,
-        "change_24h_pct": 0.14,
+        "price_usd": 0.2829,
+        "change_24h_pct": 0.03,
         "source": "Gate.io",
-        "updated_at": "2026-12-20T04:27:25Z"
+        "updated_at": "2026-12-20T08:29:55Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-20T04:27:29Z",
+      "generated_at": "2026-12-20T08:29:58Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 235,
@@ -164,11 +164,11 @@
           "trx_win_rate_24h": 16.1,
           "trx_avg_ret_24h": -0.56,
           "trx_win_rate_7d": 7.4,
-          "trx_avg_ret_7d": -11.93,
+          "trx_avg_ret_7d": -11.94,
           "btc_win_rate_24h": 45.2,
           "btc_avg_ret_24h": -0.09,
           "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -23.52
+          "btc_avg_ret_7d": -23.51
         }
       ]
     }
@@ -2508,10 +2508,10 @@
       "backtest": {
         "btc_entry": 48652.0,
         "btc_ret_24h": -2.71,
-        "btc_ret_7d": -4.49,
+        "btc_ret_7d": -4.32,
         "trx_entry": 0.2754,
         "trx_ret_24h": 0.76,
-        "trx_ret_7d": 2.69
+        "trx_ret_7d": 2.54
       }
     },
     {
