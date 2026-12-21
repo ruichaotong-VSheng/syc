@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-21T12:38:31Z",
+    "generated_at": "2026-12-21T16:31:33Z",
     "engine": "rule",
-    "pulse_score": 48,
+    "pulse_score": 47,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 18,
+    "recent_24h_count": 13,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 12
+        "count": 13
       },
       {
         "name": "USD1",
@@ -19,7 +19,7 @@
       },
       {
         "name": "BTC",
-        "count": 6
+        "count": 5
       },
       {
         "name": "ETH",
@@ -45,18 +45,18 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 12
+        "count": 13
       },
       {
         "name": "稳定币/支付",
         "count": 11
       },
       {
-        "name": "DeFi/生态质押",
-        "count": 6
+        "name": "宏观/政经周期",
+        "count": 7
       },
       {
-        "name": "宏观/政经周期",
+        "name": "DeFi/生态质押",
         "count": 6
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "name": "AI/智能体",
-        "count": 5
+        "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「监管/法律博弈、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 47/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「监管/法律博弈、稳定币/支付」主线。",
     "bullish_signals": [
       "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。"
     ],
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45080.3,
-        "change_24h_pct": -3.09,
+        "price_usd": 45200.1,
+        "change_24h_pct": -2.73,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T12:38:25Z"
+        "updated_at": "2026-12-21T16:31:29Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1492.4,
-        "change_24h_pct": -3.98,
+        "price_usd": 1480.15,
+        "change_24h_pct": -3.7,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T12:38:26Z"
+        "updated_at": "2026-12-21T16:31:29Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2924e-06,
-        "change_24h_pct": 0.0,
+        "price_usd": 1.2947e-06,
+        "change_24h_pct": -0.1,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T12:38:27Z"
+        "updated_at": "2026-12-21T16:31:30Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2788,
-        "change_24h_pct": -0.99,
+        "price_usd": 0.2798,
+        "change_24h_pct": -0.24,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T12:38:26Z"
+        "updated_at": "2026-12-21T16:31:30Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-21T12:38:31Z",
+      "generated_at": "2026-12-21T16:31:33Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 222,
-      "matured_7d_count": 163,
-      "verdict": "已完成 222 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 227,
+      "matured_7d_count": 162,
+      "verdict": "已完成 227 条 24h 样本与 162 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 168,
-          "sample_7d": 118,
-          "trx_win_rate_24h": 54.2,
-          "trx_avg_ret_24h": -0.34,
-          "trx_win_rate_7d": 44.9,
+          "sample_24h": 173,
+          "sample_7d": 117,
+          "trx_win_rate_24h": 52.0,
+          "trx_avg_ret_24h": -0.33,
+          "trx_win_rate_7d": 45.3,
           "trx_avg_ret_7d": -2.92,
-          "btc_win_rate_24h": 48.2,
-          "btc_avg_ret_24h": -0.7,
+          "btc_win_rate_24h": 46.8,
+          "btc_avg_ret_24h": -0.77,
           "btc_win_rate_7d": 6.8,
-          "btc_avg_ret_7d": -11.44
+          "btc_avg_ret_7d": -11.51
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,47 @@
     }
   },
   "items": [
+    {
+      "id": 32006,
+      "fingerprint": "d0a0d9ef5623214dec428c70",
+      "title": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+      "content": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
+      "source_name": "CryptoSlate",
+      "source_type": "news",
+      "published_at": "2026-12-21T13:40:50Z",
+      "language": "en",
+      "author": "Liam 'Akiba' Wright",
+      "raw_meta": {
+        "feed": "CryptoSlate"
+      },
+      "collected_at": "2026-12-21T16:31:17Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "宏观观点",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈",
+          "宏观/政经周期"
+        ],
+        "summary": "[宏观观点] 围绕 WLFI（监管/法律博弈 / 宏观/政经周期）：Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-21T16:31:30Z"
+      },
+      "backtest": {
+        "btc_entry": 45187.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2802,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 31842,
       "fingerprint": "95840b450766a427fcdafdab",
@@ -695,10 +736,10 @@
       },
       "backtest": {
         "btc_entry": 46875.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.55,
         "btc_ret_7d": null,
         "trx_entry": 0.2821,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.82,
         "trx_ret_7d": null
       }
     },
@@ -735,10 +776,10 @@
       },
       "backtest": {
         "btc_entry": 46875.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -3.55,
         "btc_ret_7d": null,
         "trx_entry": 0.2821,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.82,
         "trx_ret_7d": null
       }
     },
@@ -775,10 +816,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -813,10 +854,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -853,10 +894,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -891,10 +932,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -929,10 +970,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": -2.8,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": -0.61,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -968,10 +1009,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": -2.8,
+        "btc_ret_24h": -2.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": -0.61,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -5952,44 +5993,6 @@
         "trx_entry": 0.266,
         "trx_ret_24h": 0.86,
         "trx_ret_7d": 4.85
-      }
-    },
-    {
-      "id": 6142,
-      "fingerprint": "58e32c776d50a28d01c4c433",
-      "title": "Justin Sun孙宇晨(@JustinSun)'s insights",
-      "content": "Justin Sun孙宇晨(@JustinSun)'s insights Binance",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kVmpSdDItV0R1R2xWdUhPRjZoYU42THNtX01zVHY3NFZOTU80NzhEYndLUnhpQjJrYTMxclhkOHpldDItNldpWmF6RmduZjgwMWxYUmtqWVp4aVJ4VkVvYXVqU2UyaDBF?oc=5",
-      "source_name": "Binance",
-      "source_type": "news",
-      "published_at": "2026-12-07T13:23:50Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-09T05:14:35Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "BNB"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 BNB（综合行业动态）：Justin Sun孙宇晨(@JustinSun)'s insights",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47621.1,
-        "btc_ret_24h": -2.61,
-        "btc_ret_7d": -1.3,
-        "trx_entry": 0.2658,
-        "trx_ret_24h": 0.23,
-        "trx_ret_7d": 5.0
       }
     }
   ]
