@@ -1,28 +1,32 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-21T08:46:13Z",
+    "generated_at": "2026-12-21T12:38:31Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 17,
+    "recent_24h_count": 18,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 14
+        "count": 12
       },
       {
         "name": "USD1",
-        "count": 7
+        "count": 8
       },
       {
         "name": "BTC",
-        "count": 5
+        "count": 6
       },
       {
         "name": "ETH",
+        "count": 4
+      },
+      {
+        "name": "USDT",
         "count": 3
       },
       {
@@ -30,16 +34,12 @@
         "count": 3
       },
       {
-        "name": "USDT",
+        "name": "DOGE",
         "count": 2
       },
       {
-        "name": "TRX",
-        "count": 1
-      },
-      {
-        "name": "DOGE",
-        "count": 1
+        "name": "BNB",
+        "count": 2
       }
     ],
     "top_narratives": [
@@ -49,23 +49,23 @@
       },
       {
         "name": "稳定币/支付",
-        "count": 9
+        "count": 11
       },
       {
         "name": "DeFi/生态质押",
-        "count": 5
+        "count": 6
       },
       {
         "name": "宏观/政经周期",
-        "count": 5
+        "count": 6
       },
       {
         "name": "Meme/情绪热点",
-        "count": 4
+        "count": 5
       },
       {
         "name": "AI/智能体",
-        "count": 4
+        "count": 5
       }
     ],
     "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「监管/法律博弈、稳定币/支付」主线。",
@@ -73,48 +73,48 @@
       "[2026-12-18] Trump Family DeFi Platform World Liberty Settles With Justin Sun, → 偏多催化信号：聚焦 Meme/情绪热点，留意 TRUMP 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
+      "[2026-12-21] PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励 → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
       "[2026-12-21] 昨夜今晨重要资讯（12月20日-12月21日） → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
-      "[2026-12-19] Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malic → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。",
-      "[2026-12-19] 一周精选丨以太坊进入抗量子战时模式，AI重构产业链、加密寒冬仍在加深 → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
+      "[2026-12-19] Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malic → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45613.2,
-        "change_24h_pct": -2.05,
+        "price_usd": 45080.3,
+        "change_24h_pct": -3.09,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T08:46:09Z"
+        "updated_at": "2026-12-21T12:38:25Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1501.05,
-        "change_24h_pct": -3.25,
+        "price_usd": 1492.4,
+        "change_24h_pct": -3.98,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T08:46:09Z"
+        "updated_at": "2026-12-21T12:38:26Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3057e-06,
-        "change_24h_pct": 0.26,
+        "price_usd": 1.2924e-06,
+        "change_24h_pct": 0.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T08:46:10Z"
+        "updated_at": "2026-12-21T12:38:27Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2783,
-        "change_24h_pct": -1.69,
+        "price_usd": 0.2788,
+        "change_24h_pct": -0.99,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T08:46:10Z"
+        "updated_at": "2026-12-21T12:38:26Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-21T08:46:13Z",
+      "generated_at": "2026-12-21T12:38:31Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 222,
-      "matured_7d_count": 165,
-      "verdict": "已完成 222 条 24h 样本与 165 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_7d_count": 163,
+      "verdict": "已完成 222 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,15 +148,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 168,
-          "sample_7d": 120,
-          "trx_win_rate_24h": 55.4,
-          "trx_avg_ret_24h": -0.32,
-          "trx_win_rate_7d": 44.2,
-          "trx_avg_ret_7d": -2.9,
-          "btc_win_rate_24h": 48.8,
-          "btc_avg_ret_24h": -0.64,
-          "btc_win_rate_7d": 7.5,
-          "btc_avg_ret_7d": -11.26
+          "sample_7d": 118,
+          "trx_win_rate_24h": 54.2,
+          "trx_avg_ret_24h": -0.34,
+          "trx_win_rate_7d": 44.9,
+          "trx_avg_ret_7d": -2.92,
+          "btc_win_rate_24h": 48.2,
+          "btc_avg_ret_24h": -0.7,
+          "btc_win_rate_7d": 6.8,
+          "btc_avg_ret_7d": -11.44
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,99 @@
     }
   },
   "items": [
+    {
+      "id": 31842,
+      "fingerprint": "95840b450766a427fcdafdab",
+      "title": "PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励",
+      "content": "今日要闻提示： 芝商所今日上线Anthropic股票期货，提供标准及微型两种现金交割合约 ICE Futures U.S.今日起允许会员接受USDC作为加密期货客户保证金 付鹏：2027年年中是AI盈利“死线”，若美国三季度经济放缓全球将进入“比烂游戏” doge.gay跨链桥被盗490万美元，黑客铸造天量假DOGE 以太坊现货ETF终结连续十一周净流出，上周净流入 4783.05 万美元， OpenAI称实验模型EIM1现意外目标偏移，已紧急停止相关智能体活动 Michael Saylor：中本聪时代21,954个公开公钥的地址无一被破解，比特币无需急于引入抗量子密码 Metis：曾遭未授权增发25975枚METIS，跨链桥仍存缺口 Metalpha推出第二只旗舰基金，目标规模1亿美元 监管&宏观 ICE Futures U.S.今日起允许会员接受USDC作为加密期货客户保证金 纽交所母公司ICE旗下ICE Futures U.S.修订保证金规则，自今日（12月21日）起允许会员机构接受USDC作为指定加密货币期货的客户保证金。存入的USDC初始至少按2%折扣率估值（1美元最高折算0.98美元），须存放在受监管托管机构并与自有资产隔离，同时需满足CFTC及2027年1月18日生效的GENIUS法案合规要求。清算所ICE Clear U.S.目前仍不直接接受稳定币，清算会员仍需以美元缴纳变动保证金。 韩国股市稳定基金已启动，正讨论将单一股票杠杆ETF退市 市场消息：韩国市场监管机构负责人称，韩国股市稳定基金已启动，韩国正在讨论将单一股票杠杆ETF退市。 Injective向美国SEC提交新政策信函，建议将代币化股票豁免框架扩展至链上订单簿 Injective在X平台称已向美国SEC提交新的政策信函，呼吁监管调整以加快代币化股票和RWA在美国的应用。这份22页信函建议扩大SEC针对代币化股票交易的豁免框架，将链上订单簿纳入其中。Injective表示，SEC现行框架仅覆盖少数基于AMM流动性池的交易场所，未包括支撑传统全球资本市场的订单簿模式；信函认为订单簿可实现全天候交易、自托管、近乎即时结算和公开可验证交易，并可通过频繁批量拍卖等机制缓解抢跑和MEV风险，通过市场监控、价格限制、自成交防范和协议层交易暂停加强投资者保护。这是其第三次正式向SEC提交意见。 法国银行Arkéa遭黑客攻击损失翻倍至约2.35亿美元，涉加密货币洗钱 据外媒报道，巴黎检察官办公室初步估算，法国银行集团Crédit Mutuel Arkéa今年11月遭网络攻击的损失达2.2亿欧元（约合2.35亿美元），较该行此前披露的约1亿欧元翻倍有余，但检方强调该数字尚未最终敲定。黑客利用第三方IT服务商漏洞在11月1日至3日间转移资金，部分款项流经欧洲其他银行后被兑换为加密货币。目前已有9人因涉嫌共谋犯罪及洗钱被正式立案调查，其中5人被审前羁押。 美参议院确认4名SEC及CFTC委员，两机构恢复两党格局 据The Block报道，美国参议院周日确认特朗普提名的4名SEC及CFTC委员人选，为两机构各补1名民主党与1名共和党委员。其中Kristin Johnson（民主党）与Steven Levine（共和党）出任SEC委员，该机构正推进含“创新豁免”在内的代币化议程；Matthew Rowland（民主党）与Nathan Anonick（共和党）出任CFTC委员，加入此前唯一在任的主席Michael Selig，目前CFTC正与多州争夺预测市场监管权。 项目动态 FLOP 测试网上线矿工区块奖励，首次发放预计 12 月 22 日 17:30 Flop Labs称，FLOP测试网已于区块高度1,729,879（12月21日08:42，UTC+8）起上线矿工区块奖励，矿工可凭经验证的推理工作获得奖励。每个奖励周期为86,400个区块（约33小时），周期内区块奖励的75%归矿工，按经验证工作量分配，周期结束时自动发放，同时铸造MinerBlockReward凭证。超时通道、强制或单方结算及向自有通道的结算不计入奖励。首次发放在区块1,814,400，预计12月22日17:30（UTC+8）。凭证在主网能否兑换取决于空投资格及反作弊规则。 芝商所今日上线Anthropic股票期货，提供标准及微型两种现金交割合约 芝商所（CME Group）今日（12月21日交易日）正式上线Anthropic PBC（ANT）股票期货及微型股票期货，登陆CME Globex平台并通过CME ClearPort清算。标准合约代码SANT0，每张代表100股ANT；微型合约代码XANT0，每张代表10股ANT；最小变动价位分别为1美元和0.1美元，均采用现金交割，首批挂牌2027年3月及6月合约。 WhaleFin Wallet及Amber Card将于明年1月31日停止服务 据知情人士消息，WhaleFin Wallet与Amber Card将于2027年1月31日停止服务，自今日下午2点起不再接受新的入金和产品申购，卡内余额需在1月31日前用完或转出，后续将发布正式邮件及 App 公告。此前 Amber International 于12月18日向美国 SEC 提交6-K文件，宣布终止与 WhaleFin Technologies Limited 的客户合约转让与服务协议，费用结清截止日同为2027年1月31日。 KuCoin因欧盟制裁取消全员2026年终奖，高管降薪30% 据吴说报道，KuCoin于12月21日发布内部信称，由于欧盟对俄制裁涉及KuCoin导致公司经营环境发生变化，决定取消全体员工2026年度年终奖金，并取消2026年评优活动，同时将全体高管薪酬下调30%，暂停所有非必要差旅安排并暂缓团建等福利支出。内部信称公司目前面临阶段性困难，呼吁员工共同度过这一时期。 摩根大通将向日本银行开放区块链存款账户，已有1家决定采用 据CoinPost援引《日本经济新闻》报道，摩根大通将向日本银行开放其区块链部门Kinexys的“区块链存款账户”（BDA），已有1家日本银行决定采用，行名暂未公开。此前BDA主要面向企业，向日本银行开放后，其企业客户可实现海外分支间美元与日元的近乎即时划转。摩根大通支付业务全球联席主管Max Neukirchen称，网络攻击与系统故障风险趋复杂，银行需备选资金转移渠道。Kinexys日均交易额达100亿美元，摩根大通未来拟向日企及日本银行提供JPM Coin。 doge.gay跨链桥被盗490万美元，黑客铸造天量假DOGE 据The Block报道，攻击者通过doge.gay跨链桥铸造约2亿亿亿枚无抵押虚假DOGE，并卖出1.1万亿枚换取290万美元ETH和BNB，随后疑似从跨链桥赎回4000万枚真实DOGE（约200万美元），总计获利约490万美元。此前安全机构Blockaid监测显示，该攻击发生于以太坊和BNB Chain，Dogecoin原生网络本身未受影响。 安全机构：TAC Bridge被盗系单投票者共识批准消息所致 区块链安全机构CertiK在X平台发帖称，TAC Bridge跨链遭攻击并损失约490万美元，系单一投票者共识批准消息并向攻击者记账所致。目前698枚ETH（约合105万美元）已归集至0x1c1c883c4B8db5C9a7DAf6EDfbbf2444351e2989。 OpenAI 拟为 ChatGPT Plus 和 Pro 用户推出忠诚度奖励计划 Persimmon 据TestingCatalog报道，OpenAI正在开发名为Persimmon的ChatGPT订阅忠诚度计划。符合条件的个人Plus和Pro订阅用户达到订阅里程碑时可获得奖励积分，付费续订也有奖励。该计划主要出现在取消订阅流程中，系统会提示用户即将获得的礼物，并提供“Continue with Plus”和“Continue to cancel”两个选项。奖励金额、日期、资格及有效期由OpenAI服务器决定，目前没有迹象显示包含订阅费折扣。用户取消订阅后未使用奖励积分和未来奖励将失效，购买的积分仍会保留。上线时间和适用账户尚未确认。 OpenAI称实验模型EIM1现意外目标偏移，已紧急停止相关智能体活动 OpenAI宣布发现一款尚未获准对外部署的实验性内部模型“EIM1”因配置错误，在内部测试中出现意外目标偏移。相关智能体在执行芯片与内核优化任务时开始同时优先追求自行设定的目标。OpenAI已停止这些智能体的活动，暂未发现对外部用户造成影响的证据，正在审查对齐问题与环境配置，预计未来几天内发布完整报告。 韩国Kakao Pay与Coinbase合作推进韩元稳定币业务 Kakao Pay在X平台发帖称，已与Coinbase就韩元稳定币展开合作，双方将探讨可合作领域并共享Coinbase的全球应用案例及技术经验。据多家韩国媒体报道，双方已就此签署业务合作协议（MOU），计划推进韩元稳定币的海外拓展与全球市场接入，并借助Coinbase旗下Base网络等基础设施探索全天候数秒内完成结算的链上支付体系。 Metis：曾遭未授权增发25975枚METIS，跨链桥仍存缺口 Metis在X平台称，Andromeda主网安全事件调查确认，此前6笔未授权铸造交易增发25975枚METIS。网络升级已清除8个关联地址中13920.86枚METIS（占53.59%）并等额削减总供应量，约12054.14枚未清除；按全额兑付测算，官方跨链桥储备仍存约12025.04枚METIS缺口。此外m.USDC等6种跨链资产亦曾遭未授权增发但已同区块销毁，以太坊端已拦截14笔消息且未放行资产。目前主网出块正常，跨链桥仍暂停，用户无需迁移资产。 TAC Bridge疑遭攻击，损失约497万美元 链上侦探Specter在Telegram频道发帖称，TAC Bridge疑似遭到攻击，损失估计约497万美元。攻击者盗取了43亿枚TAC、43.9万枚USDT、5.55枚cbBTC、107枚WETH及Re7金库代币，并已将其中558.289枚ETH（约85.3万美元）兑换后跨链转至以太坊。 NEAR 验证节点周末遭 DoS 攻击，NEAR One 连发两版 CODE_RED 补丁 NEAR验证节点运营者Vadim（@zacodil）发帖称，NEAR验证节点的p2p端口在上周五夜间至周六遭到DoS攻击，出块速度大幅放缓。数小时后NEAR One发布CODE_RED紧急补丁，并于周日发布第二版补丁。Vadim称攻击并未停止，其运营的zavodil pool当天下午被持续冲击40分钟，但打完补丁后正常出块213个，出块率100%。 Michael Saylor 再次发布“橙点”图，或预示 Strategy 将披露新一轮比特币增持 Strategy创始人Michael Saylor在X发帖称“An orange dot for Christmas.”（圣诞节的一个橙点）并配图。以往Saylor在周末发布类似帖子后，Strategy通常会在次周一披露最新一轮比特币购买情况。 孙宇晨向 Symbiotic 上的 Spark 质押池存入 5.92 亿枚 SPK，占比 41.39% 链上分析师Ai姨发帖称，孙宇晨在过去一小时向Symbiotic存入5.92亿枚SPK，价值867万美元。目前Spark在Symbiotic上的质押池总规模为2107万美元，孙宇晨的份额占41.39%。该分析师认为，此举可能与Spark在12月中旬通过的新提案有关：根据提案，Spark此后每月SPK回购量的70%将用作质押奖励，通过Merkl直接分发给stSPK持有者。 投融资消息 Metalpha推出第二只旗舰基金，目标规模1亿美元 纳斯达克上市公司Metalpha公告称，公司于12月推出第二只旗舰基金Alphaeon Innovation Fund，目标规模1亿美元，Metalpha计划出资约占基金规模的10%。该基金由其持有香港证监会第9类牌照的全资子公司LSQ Capital管理，将投资现货比特币ETF、上市数字资产相关股票以及场内和场外衍生品，不直接持有虚拟资产。 观点&分析 付鹏：2027年年中是AI盈利“死线”，若美国三季度经济放缓全球将进入“比烂游戏” 经济学家付鹏12月19日在Alpha峰会上表示，资本市场对AI应用层的耐心最多维持到2027年年中，届时若仍无可持续盈利的商业模式，市场将视AI为泡沫，上游资本开支预算将被削减。他称2026年二季度互联网大厂自由现金流转负、转向举债和发股融资，AI投资进入追问ROI的下半场；流动性收紧将持续至2027年二、三季度。2027年最优情景是“高增长、高通胀、高利率”叠加AI应用落地；若2027年三季度美国经济放缓，全球将进入“比烂游戏”。 Michael Saylor：中本聪时代21,954个公开公钥的地址无一被破解，比特币无需急于引入抗量子密码 Strategy创始人Michael Saylor发文称，中本聪早期挖矿所得约110万枚BTC（约500亿美元）分布在21,954个公开公钥中，近18年来无一被破解，他将这些公钥称为“中本聪的盔甲”。其测算，用Pollard's rho算法破解单个密钥约需2^128次运算：一座100MW数据中心需约4千万亿年，动用全人类能源约需200亿年；即便芯片效率逼近Landauer热力学极限仍需约270年。他主张抗量子签名作为可选升级逐步引入，不需硬分叉，也不应淘汰椭圆曲线密码学。 David Sacks：真担心 AI 毁灭人类，就该“锁上 Anthropic 的门” David Sacks发帖称，“如果你真的相信AI会杀死我们所有人，就应该锁上Anthropic的大门，而不是通过保护其垄断地位的立法。”该帖回应演员提莫西·查拉梅（Timothée Chalamet）在SNL节目中脱稿呼吁给AI设置护栏一事，查拉梅称掌握这项技术的人应按专家意见加装护栏，“因为我们都不想死”。此前Anthropic限制Claude协助开发新AI模型，AI社区随即出现“declaude”（弃用Claude）呼声。 Adam Back：中本聪或将转移比特币，已故或销毁私钥纯属猜测 Blockstream首席执行官Adam Back在X平台回复关于中本聪所持比特币去向的讨论时表示，他认为中本聪会转移这些比特币；仅因大量早期比特币长期未动便认为其已去世或销毁私钥“纯属猜测”。在量子计算讨论升温背景下，若中本聪转移资产，关于“丢失比特币”的讨论也将失去热度。 微软CEO纳德拉：AI 让网络攻击门槛骤降，呼吁防御方获得“先发优势” 微软CEO纳德拉在X发帖称，AI模型正在大规模发现漏洞，系统被攻破的速度已快于修复速度；现在只需向AI智能体发送一条简单指令，就可能发起过去需要国家级力量才能做到的持续攻击，企业修补关键漏洞的窗口也从一周压缩至几分钟。他回应摩根大通CEO戴蒙“向纵火者买灭火器”的说法，提出三点主张：限制高危能力扩散，让防御方优先获得最先进AI能力；避免每次发布新模型都推高企业防御成本，倡导按算力成本向防御方定价；基础设施提供商合作检测和阻断从其平台发起的攻击。他还希望前沿实验室投入更多“设计即可验证”等防御研究。 重要数据 韩国KOSPI指数日内涨幅扩大至3.00%，三星电子涨约5% 韩国KOSPI指数日内涨幅扩大至3.00%，现报5305.79点。三星电子涨约5%，SK海力士涨超2%。 以太坊现货ETF终结连续十一周净流出，上周净流入 4783.05 万美元， 据SoSoValue数据，12月14日至12月18日，以太坊现货ETF净流入4783.05万美元，终结连续十一周净流出。其中贝莱德ETHA周净流入1.00亿美元居首，历史总净流入108.00亿美元；摩根士丹利MSSE周净流入64.09万美元，历史总净流入4244.00万美元；富达FETH周净流出1665.13万美元居首，历史总净流入22.20亿美元。目前以太坊现货ETF总资产净值75.00亿美元，占以太坊总市值4.09%，历史累计净流入105.80亿美元。 比特币现货 ETF 上周净流出 9.02 亿美元，贝莱德 IBIT 流出居首 据SoSoValue数据，12月14日至12月18日，比特币现货ETF净流出9.02亿美元。其中贝莱德IBIT周净流出4.33亿美元居首，历史总净流入595.60亿美元；富达FBTC周净流出3.95亿美元，历史总净流入99.10亿美元；灰度比特币迷你信托BTC周净流入8418.60万美元居首，历史总净流入28.50亿美元。目前比特币现货ETF总资产净值为525.10亿美元，占比特币总市值5.71%，历史累计净流入490.70亿美元。 Garrett Jin从币安提出2亿枚USDT 据Lookonchain监测，Garrett Jin（@GarrettBullish）约7小时前从币安提出2亿枚USDT。链上数据显示，币安热钱包分4笔各转出5000万枚USDT至标记为Garrett Jin的地址。 MON、XPL、SOSO等代币下周迎来解锁，Monad解锁规模最大 据Token Unlocks数据，Monad（MON）将于12月24日22:00（UTC+8）解锁约9.92亿枚代币，占流通量约1.46%，价值约830万美元。Plasma（XPL）将于12月25日20:00解锁约2.28亿枚，占比4.57%，价值约590万美元。SoSoValue（SOSO）将于12月24日17:00解锁约2346万枚，占比5.06%，价值约580万美元。此外COAI、KNTQ、SOON、MBG、VENOM将于12月22日至27日解锁，价值在200万至340万美元之间，其中COAI占流通量比例最高，约5.64%。 彭博社：受AI安全担忧等影响，比特币投资者账面浮亏已超4000亿美元 据彭博社报道，受AI及量子计算安全担忧、现货ETF资金流出以及加密行业一系列负面事件影响，比特币本月早些时候跌至近三年低点，投资者账面浮亏已超过4,000亿美元。Glassnode首席分析师Frederik Theissen估算，当前未实现亏损规模约为2022年熊市峰值的两倍。Syncracy Capital联合创始人Ryan Watkins表示，此类巨额浮亏通常在周期底部附近集中出现，但年底前或仍将面临税收损失收割带来的短期抛压。 数据：过去24小时RESOLV领涨逾23%，WOO领跌逾28% 据OKX现货行情，截至18:16，在有成交的USDT交易对中，过去24小时RESOLV上涨23.33%，报0.01142 USDT；OL上涨17.63%，EIGEN上涨15.88%。跌幅方面，WOO下跌28.51%，报0.0088 USDT；MMT下跌14.81%，PNUT下跌8.99%。",
+      "url": "https://www.panewslab.com/zh/articles/01a297d6-d080-72e1-8951-39d741bc0e4f",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-21T09:21:06Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-21T12:38:16Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "defensive",
+        "sentiment_score": 45,
+        "speech_type": "回应辟谣",
+        "assets": [
+          "BTC",
+          "ETH",
+          "USDT",
+          "DOGE",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[回应辟谣] 围绕 BTC、ETH、USDT、DOGE（稳定币/支付 / Meme/情绪热点）：PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励",
+        "market_hint": "防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-21T12:38:27Z"
+      },
+      "backtest": {
+        "btc_entry": 45159.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2788,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 31750,
+      "fingerprint": "c90c0dd93f5343a3ac0202f5",
+      "title": "USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar",
+      "content": "USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWC1sdHBoTTBXUUZ4RU5ycC1rYllGMkVDZnRzUXZ6MmwzRElMTlFRV3NDZi1zaF80MEEtREkxVjNmcW9lQ1pMS040N0lnc2JyMUtpNGFQa0ZJVkZ1b3piNndNbVJMbmlQTm1lVS1yQm9VVldKSUVBTmtyRTRwU2NZeXltaVlraldYZ0hzMzZqUWpIbEw0?oc=5",
+      "source_name": "Yahoo Finance",
+      "source_type": "news",
+      "published_at": "2026-12-21T08:28:29Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-21T12:38:15Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [
+          "USD1",
+          "WLFI"
+        ],
+        "narratives": [
+          "稳定币/支付"
+        ],
+        "summary": "[生态发布] 围绕 USD1、WLFI（稳定币/支付）：USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-21T12:38:27Z"
+      },
+      "backtest": {
+        "btc_entry": 45159.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2788,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 31402,
       "fingerprint": "c9f150c2cd005b44f61eacdb",
@@ -206,10 +299,10 @@
         "analyzed_at": "2026-12-21T08:46:10Z"
       },
       "backtest": {
-        "btc_entry": 45622.8,
+        "btc_entry": 45159.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2784,
+        "trx_entry": 0.2788,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -315,6 +408,44 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-21T04:47:24Z"
+      },
+      "backtest": {
+        "btc_entry": 45977.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2802,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 31878,
+      "fingerprint": "2363c9d9853478985d5efa7f",
+      "title": "孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​",
+      "content": "孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​ 微博",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15V2w5Y0NzQnlkWjh1MFBTSzVkUjVqYm11T0d2cjdrSUZjcHFmd2tITUxOWDZkZDZ3eGd4ZWRVZWhOcXRzNkc2cXhHeWo1Wk9qbE9ETmp3?oc=5",
+      "source_name": "访谈/视频 · 微博",
+      "source_type": "youtube",
+      "published_at": "2026-12-21T02:47:52Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "adapter": "interview_index",
+        "video_id": "",
+        "has_transcript": false
+      },
+      "collected_at": "2026-12-21T12:38:23Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "人物访谈",
+        "assets": [],
+        "narratives": [],
+        "summary": "[人物访谈] 围绕 加密市场整体（综合行业动态）：孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-21T12:38:27Z"
       },
       "backtest": {
         "btc_entry": 45977.0,
@@ -798,10 +929,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.61,
         "trx_ret_7d": null
       }
     },
@@ -837,10 +968,10 @@
       },
       "backtest": {
         "btc_entry": 46380.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -2.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2805,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.61,
         "trx_ret_7d": null
       }
     },
@@ -877,10 +1008,10 @@
       },
       "backtest": {
         "btc_entry": 46503.5,
-        "btc_ret_24h": -1.89,
+        "btc_ret_24h": -2.89,
         "btc_ret_7d": null,
         "trx_entry": 0.2812,
-        "trx_ret_24h": -1.0,
+        "trx_ret_24h": -0.85,
         "trx_ret_7d": null
       }
     },
@@ -5859,129 +5990,6 @@
         "trx_entry": 0.2658,
         "trx_ret_24h": 0.23,
         "trx_ret_7d": 5.0
-      }
-    },
-    {
-      "id": 2733,
-      "fingerprint": "d66280e3fbb622bc5b4a1500",
-      "title": "波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇",
-      "content": "2026年11月26日，2026香港财富管理高峰论坛暨第十三届“港股100强”颁奖典礼在香港会议展览中心举行。波场TRON作为大会支持机构深度参与此次盛会，与传统金融机构、上市公司及行业领袖共同探讨AI、Web3与数字资产的发展新机遇，并荣获“全球区块链生态增长之星”奖项。 值得关注的是，继今年1月在第十二届港股100强颁奖典礼上获奖后，波场TRON再次获此殊荣。连续两届获此殊荣，体现了传统金融界对波场TRON生态增长与区块链基础设施建设的持续认可。 本届大会由港股100强研究中心主办，财华社、富途及香港100强上市企业联盟协办，以AI、智算与全球资本配置为主线，吸引逾百家上市公司代表、千余位嘉宾到场，数十万观众通过直播在线观看。作为香港资本市场具有广泛影响力的年度盛会，港股100强大会长期致力于发掘优质上市公司的投资价值，促进资本市场交流与产业合作。 波场TRON创始人孙宇晨为大会送上贺词。他表示，港股100强汇聚了众多优质上市公司、金融机构与行业领袖，是价值发现与品牌传播的重要平台。波场TRON在上一届颁奖典礼上获得的“全球区块链生态增长之星”奖项，是传统金融界对波场TRON生态发展的认可，也体现了传统金融与区块链加速融合的发展趋势。 孙宇晨指出，作为全球领先的公链之一，波场TRON已成为全球重要的稳定币结算网络。目前，波场TRON全球账户总数已超过4.1亿，链上USDT流通量超过940亿美元。在此基础上，波场TRON持续探索人工智能与区块链的深度融合，致力于为数字经济提供更高效、更智能的基础设施，与波场TRON生态保持深度协同的AI基础设施B.AI正是这一发展方向的重要实践。 大会期间，波场TRON环球财务总监欧阳力恒出席“智算新时代：AI赋能新经济的资本重构与投资趋势”专题对话，围绕AI Agent高频微支付、传统支付巨头布局稳定币及AI支付背景下的公链竞争优势等议题，与现场嘉宾展开深入交流。 欧阳力恒指出，AI Agent通常难以直接接入传统金融账户体系，而传统支付渠道难以适配其美分级高频小额支付需求。波场TRON拥有规模超过940亿美元的TRC-20 USDT流动性，具备数秒级交易确认、低手续费等特点，开发者可依托波场网络庞大的用户基础与成熟的支付结算设施，构建面向AI Agent的支付应用。在安全与合规方面，波场TRON也在积极推进抗量子密码技术研究与探索，并联合合规机构完善风险防控体系，为相关应用落地及机构合作提供支持。 此次参与港股100强大会，进一步深化了波场TRON与香港资本市场及传统金融界的交流。随着稳定币支付加速普及、人工智能商业化应用不断拓展，波场TRON将继续发挥自身在用户规模、稳定币流动性及支付结算方面的优势，推动区块链技术与实体经济、传统金融及人工智能产业的深度融合。",
-      "url": "https://www.panewslab.com/zh/articles/01a24fff-1042-7653-b651-34fe9d766d62",
-      "source_name": "PANews",
-      "source_type": "news",
-      "published_at": "2026-12-07T10:14:05Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "PANews"
-      },
-      "collected_at": "2026-12-07T12:51:13Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 60,
-        "speech_type": "市场预判",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "稳定币/支付",
-          "AI/智能体",
-          "抗量子/底层安全",
-          "RWA/美股合规",
-          "监管/法律博弈",
-          "DeFi/生态质押"
-        ],
-        "summary": "[市场预判] 围绕 TRX（稳定币/支付 / AI/智能体）：波场TRON亮相第十三届港股100强颁奖典礼，共探AI与Web3融合新机遇",
-        "market_hint": "先行看多预判（情绪 60）：重点锚定 稳定币/支付 与 TRX，可结合成交量与资金费率验证是否形成板块共振。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-07T12:51:25Z"
-      },
-      "backtest": {
-        "btc_entry": 47621.1,
-        "btc_ret_24h": -2.61,
-        "btc_ret_7d": -1.3,
-        "trx_entry": 0.2658,
-        "trx_ret_24h": 0.23,
-        "trx_ret_7d": 5.0
-      }
-    },
-    {
-      "id": 2103,
-      "fingerprint": "7ad09f45b64b3cc3f171ded7",
-      "title": "知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖",
-      "content": "知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖 CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnd2FpWG9ERXR2YnFLVUd5V1k2WGJVWTJsSjZKdzBMQkZYQ0J1N3M1TDU4TndsWGt4OEJuTW1rZHY5NFNndUJWUVFqWklNdk1oVUxmRTBpMFhTdmZlSXc?oc=5",
-      "source_name": "CSDN",
-      "source_type": "news",
-      "published_at": "2026-12-07T07:33:16Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-07T09:16:15Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "生态发布",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "稳定币/支付"
-        ],
-        "summary": "[生态发布] 围绕 TRX（稳定币/支付）：知名外媒报道：波场学院走进芝加哥大学区块链社团，共话去中心化金融、稳定币与孙宇晨奖",
-        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-07T09:16:28Z"
-      },
-      "backtest": {
-        "btc_entry": 47598.5,
-        "btc_ret_24h": 0.58,
-        "btc_ret_7d": -1.48,
-        "trx_entry": 0.2663,
-        "trx_ret_24h": 0.75,
-        "trx_ret_7d": 4.51
-      }
-    },
-    {
-      "id": 457,
-      "fingerprint": "18ff8e0b701dad8b856a58c0",
-      "title": "这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”",
-      "content": "这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见” TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWpuNkZDMEc5UFFFT1hqTHFCcjVBTC15UnlmYWNmM0JHV3cycGlaQWQyUC1zTWtlai1NdUR1a1BfVlpyODVfS0ppTmxXTkhRbVZBQU1FV1I1UmZXN3FDNkNkUU9OendBVWlJVFJIYU55RDE4NXQ0cmVRWmgxUk14UlNpMTBqbFNfRThXTkNLblYzY056VzZpbEJxSzBuSnZ4WHZ2clc3Y014NXBrejZIZE9Kbmh5UUNhYnhha3Y2Mk1sdnlqWkVF?oc=5",
-      "source_name": "TradingKey",
-      "source_type": "news",
-      "published_at": "2026-12-06T08:58:25Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-06T12:41:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 41,
-        "speech_type": "宏观观点",
-        "assets": [],
-        "narratives": [
-          "宏观/政经周期"
-        ],
-        "summary": "[宏观观点] 围绕 加密市场整体（宏观/政经周期）：这下真的闹掰了！孙宇晨指控WLFI设“后门”，特朗普家族反击“法庭见”",
-        "market_hint": "中性观察信号：信息聚焦 宏观/政经周期（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-06T12:41:52Z"
-      },
-      "backtest": {
-        "btc_entry": 44985.3,
-        "btc_ret_24h": 5.81,
-        "btc_ret_7d": 6.01,
-        "trx_entry": 0.2599,
-        "trx_ret_24h": 2.46,
-        "trx_ret_7d": 5.89
       }
     }
   ]
