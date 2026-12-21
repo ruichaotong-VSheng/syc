@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-21T04:47:26Z",
+    "generated_at": "2026-12-21T08:46:13Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -15,7 +15,7 @@
       },
       {
         "name": "USD1",
-        "count": 8
+        "count": 7
       },
       {
         "name": "BTC",
@@ -45,11 +45,11 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 11
+        "count": 12
       },
       {
         "name": "稳定币/支付",
-        "count": 10
+        "count": 9
       },
       {
         "name": "DeFi/生态质押",
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45686.5,
-        "change_24h_pct": -1.63,
+        "price_usd": 45613.2,
+        "change_24h_pct": -2.05,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T04:47:23Z"
+        "updated_at": "2026-12-21T08:46:09Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1509.07,
-        "change_24h_pct": -2.53,
+        "price_usd": 1501.05,
+        "change_24h_pct": -3.25,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T04:47:23Z"
+        "updated_at": "2026-12-21T08:46:09Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.296e-06,
-        "change_24h_pct": -0.67,
+        "price_usd": 1.3057e-06,
+        "change_24h_pct": 0.26,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T04:47:24Z"
+        "updated_at": "2026-12-21T08:46:10Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2795,
-        "change_24h_pct": -1.13,
+        "price_usd": 0.2783,
+        "change_24h_pct": -1.69,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T04:47:24Z"
+        "updated_at": "2026-12-21T08:46:10Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-21T04:47:26Z",
+      "generated_at": "2026-12-21T08:46:13Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 222,
-      "matured_7d_count": 166,
-      "verdict": "已完成 222 条 24h 样本与 166 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_7d_count": 165,
+      "verdict": "已完成 222 条 24h 样本与 165 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,15 +148,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 168,
-          "sample_7d": 121,
-          "trx_win_rate_24h": 56.0,
-          "trx_avg_ret_24h": -0.31,
-          "trx_win_rate_7d": 43.8,
-          "trx_avg_ret_7d": -2.88,
-          "btc_win_rate_24h": 49.4,
-          "btc_avg_ret_24h": -0.6,
-          "btc_win_rate_7d": 8.3,
-          "btc_avg_ret_7d": -11.15
+          "sample_7d": 120,
+          "trx_win_rate_24h": 55.4,
+          "trx_avg_ret_24h": -0.32,
+          "trx_win_rate_7d": 44.2,
+          "trx_avg_ret_7d": -2.9,
+          "btc_win_rate_24h": 48.8,
+          "btc_avg_ret_24h": -0.64,
+          "btc_win_rate_7d": 7.5,
+          "btc_avg_ret_7d": -11.26
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,44 @@
     }
   },
   "items": [
+    {
+      "id": 31402,
+      "fingerprint": "c9f150c2cd005b44f61eacdb",
+      "title": "Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues",
+      "content": "Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVdQWFp1cE1FSllBdG1LRV9OUEdEdW1GQ3haNVA2QU9waTUzQVpvQ1hNMzhnNTZ3aHFSMVUweFZIXzJrSnBydG41Qi01dl9yeEZjc3JhVURqNmJMMW1fTk9SNGlkQ1ROQmNBTkpONlE0ZEdVUHl2NUNRb1NpRm5VWFJqNjVuU04zRjNJQ1VXV3Z5cjNRX3hfWjNNcnFoQTY5cGZIRGRSdVBrdXFOc19Mc2d5U0lNNVFU?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-21T06:18:15Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-21T08:45:58Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "回应辟谣",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-21T08:46:10Z"
+      },
+      "backtest": {
+        "btc_entry": 45622.8,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2784,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 31071,
       "fingerprint": "71eca00ad5e9eaadf1a4b10f",
@@ -204,10 +242,10 @@
         "analyzed_at": "2026-12-21T04:47:24Z"
       },
       "backtest": {
-        "btc_entry": 45696.2,
+        "btc_entry": 45977.0,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2795,
+        "trx_entry": 0.2802,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -243,10 +281,10 @@
         "analyzed_at": "2026-12-21T04:47:24Z"
       },
       "backtest": {
-        "btc_entry": 45696.2,
+        "btc_entry": 45977.0,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2795,
+        "trx_entry": 0.2802,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -279,10 +317,10 @@
         "analyzed_at": "2026-12-21T04:47:24Z"
       },
       "backtest": {
-        "btc_entry": 45696.2,
+        "btc_entry": 45977.0,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2795,
+        "trx_entry": 0.2802,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -331,10 +369,10 @@
         "analyzed_at": "2026-12-21T04:47:24Z"
       },
       "backtest": {
-        "btc_entry": 45696.2,
+        "btc_entry": 45977.0,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2795,
+        "trx_entry": 0.2802,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -839,10 +877,10 @@
       },
       "backtest": {
         "btc_entry": 46503.5,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.89,
         "btc_ret_7d": null,
         "trx_entry": 0.2812,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -1.0,
         "trx_ret_7d": null
       }
     },
@@ -5944,46 +5982,6 @@
         "trx_entry": 0.2599,
         "trx_ret_24h": 2.46,
         "trx_ret_7d": 5.89
-      }
-    },
-    {
-      "id": 4035,
-      "fingerprint": "a4fc0c1dd0747c3e57bdd236",
-      "title": "Justin Sun Sets the First Quarter of 2027 as the Target for TRON’s Quantum Security Plan",
-      "content": "Justin Sun Sets the First Quarter of 2027 as the Target for TRON’s Quantum Security Plan Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aUjhDMFNZX1ZJbWY4U3lJUUYyNnRUX05HaVZzUTc1WUJfNUNmakVVV191dGpOYTJ0UFFFYkphUWF0Nnh0Y1ZfaWNBZlRiS0k1U2pRR2NnTUVSdw?oc=5",
-      "source_name": "Cryptonews.net",
-      "source_type": "news",
-      "published_at": "2026-12-05T16:28:51Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-08T04:53:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场预判",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "抗量子/底层安全"
-        ],
-        "summary": "[市场预判] 围绕 TRX（抗量子/底层安全）：Justin Sun Sets the First Quarter of 2027 as the Target for TRON’s Quantum Security Plan",
-        "market_hint": "中性观察信号：信息聚焦 抗量子/底层安全（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-08T04:53:47Z"
-      },
-      "backtest": {
-        "btc_entry": 43209.1,
-        "btc_ret_24h": 8.06,
-        "btc_ret_7d": 10.59,
-        "trx_entry": 0.2551,
-        "trx_ret_24h": 3.18,
-        "trx_ret_7d": 6.86
       }
     }
   ]
