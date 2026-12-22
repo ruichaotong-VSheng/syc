@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-21T20:27:06Z",
+    "generated_at": "2026-12-22T00:26:46Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 17,
+    "recent_24h_count": 18,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 12
-      },
-      {
-        "name": "USD1",
-        "count": 8
+        "count": 13
       },
       {
         "name": "BTC",
+        "count": 7
+      },
+      {
+        "name": "USD1",
         "count": 7
       },
       {
@@ -45,11 +45,11 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 14
+        "count": 15
       },
       {
         "name": "稳定币/支付",
-        "count": 11
+        "count": 10
       },
       {
         "name": "宏观/政经周期",
@@ -68,7 +68,7 @@
         "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、USD1、BTC 及「监管/法律博弈、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、USD1 及「监管/法律博弈、稳定币/支付」主线。",
     "bullish_signals": [
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
     ],
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 44722.9,
-        "change_24h_pct": -4.53,
+        "price_usd": 45033.5,
+        "change_24h_pct": -2.55,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T20:27:01Z"
+        "updated_at": "2026-12-22T00:26:41Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1471.9,
-        "change_24h_pct": -5.33,
+        "price_usd": 1485.57,
+        "change_24h_pct": -3.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T20:27:02Z"
+        "updated_at": "2026-12-22T00:26:41Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2947e-06,
-        "change_24h_pct": -0.1,
+        "price_usd": 1.2921e-06,
+        "change_24h_pct": -0.88,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T20:27:03Z"
+        "updated_at": "2026-12-22T00:26:43Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2793,
-        "change_24h_pct": -1.02,
+        "price_usd": 0.2772,
+        "change_24h_pct": -0.92,
         "source": "Gate.io",
-        "updated_at": "2026-12-21T20:27:02Z"
+        "updated_at": "2026-12-22T00:26:42Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-21T20:27:06Z",
+      "generated_at": "2026-12-22T00:26:46Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 223,
-      "matured_7d_count": 157,
-      "verdict": "已完成 223 条 24h 样本与 157 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 222,
+      "matured_7d_count": 156,
+      "verdict": "已完成 222 条 24h 样本与 156 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 169,
-          "sample_7d": 112,
-          "trx_win_rate_24h": 51.5,
-          "trx_avg_ret_24h": -0.35,
-          "trx_win_rate_7d": 47.3,
-          "trx_avg_ret_7d": -2.87,
-          "btc_win_rate_24h": 47.9,
-          "btc_avg_ret_24h": -0.75,
-          "btc_win_rate_7d": 5.4,
-          "btc_avg_ret_7d": -11.96
+          "sample_24h": 168,
+          "sample_7d": 111,
+          "trx_win_rate_24h": 51.8,
+          "trx_avg_ret_24h": -0.34,
+          "trx_win_rate_7d": 47.7,
+          "trx_avg_ret_7d": -2.84,
+          "btc_win_rate_24h": 48.2,
+          "btc_avg_ret_24h": -0.74,
+          "btc_win_rate_7d": 4.5,
+          "btc_avg_ret_7d": -12.08
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,46 @@
     }
   },
   "items": [
+    {
+      "id": 32624,
+      "fingerprint": "41105d13f1b374ba7f22a766",
+      "title": "Justin Sun Takes WLFI Lawsuit to California State Court",
+      "content": "Justin Sun Takes WLFI Lawsuit to California State Court CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnNMV0xMMUNjdUxzTGVkQUxQS01yZVMySHFzWWw2VERMZmFqMThVWWNPSEo1dkNhbmpnVzVUckh0aXh1NjV2NHhLWnc1TDVvSnpKNmpxTmxGX2hkNW5Zd1RUZnNSV3VCTXlZc1J6aTYwVjdWbE9hbFlzbllPbjcwODF4MDhmTDV3M1BHNnRqY2ZVdnNSa2RUUlVlYw?oc=5",
+      "source_name": "CoinMarketCap",
+      "source_type": "news",
+      "published_at": "2026-12-21T20:31:46Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-22T00:26:30Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 41,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Takes WLFI Lawsuit to California State Court",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-22T00:26:43Z"
+      },
+      "backtest": {
+        "btc_entry": 45040.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2777,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 32267,
       "fingerprint": "0a5f2c3cefc7bed6f7e30b4d",
@@ -5933,42 +5973,6 @@
         "assets": [],
         "narratives": [],
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨为中国厨师梁杰财捐款15万美元，目前捐款额已超700万美元",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-08T16:55:18Z"
-      },
-      "backtest": {
-        "btc_entry": 46376.9,
-        "btc_ret_24h": 9.06,
-        "btc_ret_7d": -2.84,
-        "trx_entry": 0.2664,
-        "trx_ret_24h": 1.95,
-        "trx_ret_7d": 4.77
-      }
-    },
-    {
-      "id": 4875,
-      "fingerprint": "8a277850759506d685f6eaac",
-      "title": "榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻",
-      "content": "榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BMDRVOEVqXzYyYllVeHlVUXBDMnJoSjN2NE04c0RhajlWRVZnaml5bVNfaFEyczV3QXZtYWFJUHFMcHI0YldJZ2xEcmVsQUZGd3YxM200T1ktVm1ZSEhBa0s0aw?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T13:03:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-08T16:54:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：榜单更新只需8 分钟，孙宇晨为遇袭华人厨师捐出15 万美元|Jacky 梁杰财|孙宇晨_新浪新闻",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-08T16:55:18Z"
