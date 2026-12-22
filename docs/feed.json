@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-22T04:38:06Z",
+    "generated_at": "2026-12-22T08:41:10Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 9,
+    "recent_24h_count": 8,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -19,7 +19,7 @@
       },
       {
         "name": "USD1",
-        "count": 7
+        "count": 6
       },
       {
         "name": "ETH",
@@ -49,7 +49,7 @@
       },
       {
         "name": "稳定币/支付",
-        "count": 10
+        "count": 9
       },
       {
         "name": "宏观/政经周期",
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45668.1,
-        "change_24h_pct": 0.28,
+        "price_usd": 45513.6,
+        "change_24h_pct": -0.26,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T04:38:02Z"
+        "updated_at": "2026-12-22T08:41:05Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1495.81,
-        "change_24h_pct": -0.58,
+        "price_usd": 1466.4,
+        "change_24h_pct": -2.63,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T04:38:02Z"
+        "updated_at": "2026-12-22T08:41:05Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2941e-06,
-        "change_24h_pct": -0.72,
+        "price_usd": 1.2833e-06,
+        "change_24h_pct": -1.29,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T04:38:03Z"
+        "updated_at": "2026-12-22T08:41:07Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2781,
-        "change_24h_pct": -0.42,
+        "price_usd": 0.2774,
+        "change_24h_pct": -0.39,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T04:38:03Z"
+        "updated_at": "2026-12-22T08:41:06Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-22T04:38:06Z",
+      "generated_at": "2026-12-22T08:41:10Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 230,
+      "matured_24h_count": 231,
       "matured_7d_count": 156,
-      "verdict": "已完成 230 条 24h 样本与 156 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "verdict": "已完成 231 条 24h 样本与 156 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -147,16 +147,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 175,
+          "sample_24h": 176,
           "sample_7d": 111,
-          "trx_win_rate_24h": 49.7,
-          "trx_avg_ret_24h": -0.36,
+          "trx_win_rate_24h": 49.4,
+          "trx_avg_ret_24h": -0.35,
           "trx_win_rate_7d": 47.7,
-          "trx_avg_ret_7d": -2.84,
-          "btc_win_rate_24h": 48.0,
+          "trx_avg_ret_7d": -2.8,
+          "btc_win_rate_24h": 48.9,
           "btc_avg_ret_24h": -0.72,
           "btc_win_rate_7d": 4.5,
-          "btc_avg_ret_7d": -12.08
+          "btc_avg_ret_7d": -12.1
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -164,11 +164,11 @@
           "sample_24h": 32,
           "sample_7d": 27,
           "trx_win_rate_24h": 15.6,
-          "trx_avg_ret_24h": -0.57,
+          "trx_avg_ret_24h": -0.56,
           "trx_win_rate_7d": 7.4,
           "trx_avg_ret_7d": -11.94,
           "btc_win_rate_24h": 43.8,
-          "btc_avg_ret_24h": -0.11,
+          "btc_avg_ret_24h": -0.16,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -23.51
         }
@@ -176,6 +176,42 @@
     }
   },
   "items": [
+    {
+      "id": 33346,
+      "fingerprint": "f2687c6b564295e61c841880",
+      "title": "Justin Sun escalates his legal battle over a $78.4 million sculpture",
+      "content": "Justin Sun escalates his legal battle over a $78.4 million sculpture صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFMwTm9MSDNVSW1tWUpYcEpxZDYxTjRFVlVyaXdwVWVzSVQwQzl2VXpJS3d4MWRpSExnaGJEanpIaE9hZjBkRktkZWY0aWwzcXhrSzA0VGdvU3FoM2NEUm1MUWMxaU9aX3FsR3dXWWltYmxGM2MtZnVRWkVUdjNPS2pzYVhucmlSb25UWDhENmVQdkJka1FnY0xnMXdaNUNWeTFhOHV4NGZDb3A3Nk5IbFA4d3lTcU9Xb1lldnRrcUZoQQ?oc=5",
+      "source_name": "صوت الإمارات",
+      "source_type": "news",
+      "published_at": "2026-12-22T06:44:04Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-22T08:40:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun escalates his legal battle over a $78.4 million sculpture",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-22T08:41:07Z"
+      },
+      "backtest": {
+        "btc_entry": 45509.8,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2774,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 32624,
       "fingerprint": "41105d13f1b374ba7f22a766",
@@ -495,10 +531,10 @@
       },
       "backtest": {
         "btc_entry": 45159.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.78,
         "btc_ret_7d": null,
         "trx_entry": 0.2788,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.5,
         "trx_ret_7d": null
       }
     },
@@ -533,10 +569,10 @@
       },
       "backtest": {
         "btc_entry": 45159.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.78,
         "btc_ret_7d": null,
         "trx_entry": 0.2788,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.5,
         "trx_ret_7d": null
       }
     },
@@ -569,10 +605,10 @@
       },
       "backtest": {
         "btc_entry": 45977.0,
-        "btc_ret_24h": -0.67,
+        "btc_ret_24h": -2.22,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": -0.75,
+        "trx_ret_24h": -0.68,
         "trx_ret_7d": null
       }
     },
@@ -608,10 +644,10 @@
       },
       "backtest": {
         "btc_entry": 45977.0,
-        "btc_ret_24h": -0.67,
+        "btc_ret_24h": -2.22,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": -0.75,
+        "trx_ret_24h": -0.68,
         "trx_ret_7d": null
       }
     },
@@ -644,10 +680,10 @@
       },
       "backtest": {
         "btc_entry": 45977.0,
-        "btc_ret_24h": -0.67,
+        "btc_ret_24h": -2.22,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": -0.75,
+        "trx_ret_24h": -0.68,
         "trx_ret_7d": null
       }
     },
@@ -682,10 +718,10 @@
       },
       "backtest": {
         "btc_entry": 45977.0,
-        "btc_ret_24h": -0.67,
+        "btc_ret_24h": -2.22,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": -0.75,
+        "trx_ret_24h": -0.68,
         "trx_ret_7d": null
       }
     },
@@ -734,10 +770,10 @@
       },
       "backtest": {
         "btc_entry": 45977.0,
-        "btc_ret_24h": -0.67,
+        "btc_ret_24h": -2.22,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": -0.75,
+        "trx_ret_24h": -0.68,
         "trx_ret_7d": null
       }
     },
@@ -3509,10 +3545,10 @@
       "backtest": {
         "btc_entry": 45349.3,
         "btc_ret_24h": -3.04,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 0.35,
         "trx_entry": 0.2785,
         "trx_ret_24h": 1.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": -0.39
       }
     },
     {
@@ -5937,42 +5973,6 @@
         "assets": [],
         "narratives": [],
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-08T16:55:18Z"
-      },
-      "backtest": {
-        "btc_entry": 46376.9,
-        "btc_ret_24h": 9.06,
-        "btc_ret_7d": -2.84,
-        "trx_entry": 0.2664,
-        "trx_ret_24h": 1.95,
-        "trx_ret_7d": 4.77
-      }
-    },
-    {
-      "id": 5166,
-      "fingerprint": "576afb0f15396954ea656c53",
-      "title": "孙宇晨为中国厨师梁杰财捐款15万美元，目前捐款额已超700万美元",
-      "content": "PANews 12月8日消息，孙宇晨为中国厨师梁杰财捐款 15 万美元，目前捐款额已超 700 万美元，达 7,173,582 美元。 此前消息 ，中国公民梁杰财在纽约地铁遇害后，其表弟吴先生于11月30日在GoFundMe平台发起募款。赵长鹏、杜均捐款声援遇袭身亡华裔厨师梁杰财。",
-      "url": "https://www.panewslab.com/zh/articles/01a255d0-81be-71b7-9249-1637392ed578",
-      "source_name": "PANews",
-      "source_type": "news",
-      "published_at": "2026-12-08T13:20:57Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "PANews"
-      },
-      "collected_at": "2026-12-08T16:54:42Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨为中国厨师梁杰财捐款15万美元，目前捐款额已超700万美元",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-08T16:55:18Z"
