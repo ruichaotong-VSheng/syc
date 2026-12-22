@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-22T12:33:43Z",
+    "generated_at": "2026-12-22T16:35:18Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 6,
+    "recent_24h_count": 3,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -81,52 +81,52 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 45511.2,
-        "change_24h_pct": 0.93,
+        "price_usd": 45521.2,
+        "change_24h_pct": 0.83,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T12:33:38Z"
+        "updated_at": "2026-12-22T16:35:13Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1471.21,
-        "change_24h_pct": -1.52,
+        "price_usd": 1474.8,
+        "change_24h_pct": -0.24,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T12:33:39Z"
+        "updated_at": "2026-12-22T16:35:14Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2889e-06,
-        "change_24h_pct": -0.13,
+        "price_usd": 1.2893e-06,
+        "change_24h_pct": -0.21,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T12:33:40Z"
+        "updated_at": "2026-12-22T16:35:15Z"
       },
       {
         "symbol": "TRX",
         "price_usd": 0.2791,
-        "change_24h_pct": 0.1,
+        "change_24h_pct": -0.28,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T12:33:39Z"
+        "updated_at": "2026-12-22T16:35:14Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-22T12:33:43Z",
+      "generated_at": "2026-12-22T16:35:18Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 233,
+      "matured_24h_count": 236,
       "matured_7d_count": 157,
-      "verdict": "已完成 233 条 24h 样本与 157 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "verdict": "已完成 236 条 24h 样本与 157 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 22,
+          "sample_24h": 23,
           "sample_7d": 16,
-          "trx_win_rate_24h": 54.5,
+          "trx_win_rate_24h": 52.2,
           "trx_avg_ret_24h": -0.04,
           "trx_win_rate_7d": 62.5,
           "trx_avg_ret_7d": 0.59,
-          "btc_win_rate_24h": 59.1,
-          "btc_avg_ret_24h": 0.43,
+          "btc_win_rate_24h": 60.9,
+          "btc_avg_ret_24h": 0.45,
           "btc_win_rate_7d": 43.8,
           "btc_avg_ret_7d": -2.86
         },
@@ -147,15 +147,15 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 176,
+          "sample_24h": 178,
           "sample_7d": 112,
           "trx_win_rate_24h": 49.4,
-          "trx_avg_ret_24h": -0.35,
+          "trx_avg_ret_24h": -0.33,
           "trx_win_rate_7d": 49.1,
-          "trx_avg_ret_7d": -2.77,
-          "btc_win_rate_24h": 48.9,
-          "btc_avg_ret_24h": -0.73,
-          "btc_win_rate_7d": 3.6,
+          "trx_avg_ret_7d": -2.71,
+          "btc_win_rate_24h": 49.4,
+          "btc_avg_ret_24h": -0.68,
+          "btc_win_rate_7d": 4.5,
           "btc_avg_ret_7d": -12.0
         },
         {
@@ -321,10 +321,10 @@
       },
       "backtest": {
         "btc_entry": 44809.6,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 1.63,
         "btc_ret_7d": null,
         "trx_entry": 0.2795,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.14,
         "trx_ret_7d": null
       }
     },
@@ -362,10 +362,10 @@
       },
       "backtest": {
         "btc_entry": 45187.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.84,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -400,10 +400,10 @@
       },
       "backtest": {
         "btc_entry": 45187.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.84,
         "btc_ret_7d": null,
         "trx_entry": 0.2802,
-        "trx_ret_24h": null,
+        "trx_ret_24h": -0.11,
         "trx_ret_7d": null
       }
     },
@@ -2667,6 +2667,42 @@
       }
     },
     {
+      "id": 33890,
+      "fingerprint": "ee60144d6f57a543e64fd987",
+      "title": "听听孙宇晨所谓的感情和钱的关系[不愧是你] ​​​​",
+      "content": "听听孙宇晨所谓的感情和钱的关系[不愧是你] ​​​​ 微博",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSVE0eDQ4dXFZS1FzMHhmQVF0SmF4R19lZERJenNoY1d6YXpGdWhUY29WTDdKellZLThEcVpFMGppTWZPNFY1cUxXSlZodHljdTYzQWNR?oc=5",
+      "source_name": "微博",
+      "source_type": "news",
+      "published_at": "2026-12-18T06:45:55Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-22T16:35:00Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：听听孙宇晨所谓的感情和钱的关系[不愧是你] ​​​​",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-22T16:35:15Z"
+      },
+      "backtest": {
+        "btc_entry": 44529.5,
+        "btc_ret_24h": 6.06,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2817,
+        "trx_ret_24h": 0.35,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 25282,
       "fingerprint": "ff08d2f996234a8e7cd13a20",
       "title": "TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Traditional Banks",
@@ -3473,10 +3509,10 @@
       "backtest": {
         "btc_entry": 45470.8,
         "btc_ret_24h": -3.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 0.16,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.21,
-        "trx_ret_7d": null
+        "trx_ret_7d": -0.39
       }
     },
     {
@@ -5940,42 +5976,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 46376.9,
-        "btc_ret_24h": 9.06,
-        "btc_ret_7d": -2.84,
-        "trx_entry": 0.2664,
-        "trx_ret_24h": 1.95,
-        "trx_ret_7d": 4.77
-      }
-    },
-    {
-      "id": 4887,
-      "fingerprint": "f81deb295187e0b084009976",
-      "title": "梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai",
-      "content": "梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yREFPQzJ6ZlZkMFdsVk81WEwyelA1TlVGM1o2NXhWeXlQcFk5QkhuUDc3aDBKQzFmM1pLd2VIdUMtTGFfNVJDZUFKNUIwYzd2YVJyR1dnWHBCZFo3RXZFbGwzQQ?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T13:23:00Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-08T16:54:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：梁杰才捐款超700 万美元，孙宇晨王嘉尔刘亦菲位列前三|Jacky Liang Jiecai",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-08T16:55:18Z"
       },
       "backtest": {
         "btc_entry": 46376.9,
