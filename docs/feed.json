@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-22T20:29:34Z",
+    "generated_at": "2026-12-23T00:24:20Z",
     "engine": "rule",
     "pulse_score": 48,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -19,7 +19,7 @@
       },
       {
         "name": "USD1",
-        "count": 6
+        "count": 5
       },
       {
         "name": "ETH",
@@ -45,11 +45,11 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 15
+        "count": 16
       },
       {
         "name": "稳定币/支付",
-        "count": 9
+        "count": 8
       },
       {
         "name": "宏观/政经周期",
@@ -81,54 +81,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 46537.2,
-        "change_24h_pct": 4.27,
+        "price_usd": 47583.3,
+        "change_24h_pct": 5.75,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T20:29:29Z"
+        "updated_at": "2026-12-23T00:24:14Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1503.15,
-        "change_24h_pct": 2.52,
+        "price_usd": 1534.77,
+        "change_24h_pct": 3.39,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T20:29:29Z"
+        "updated_at": "2026-12-23T00:24:15Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2893e-06,
-        "change_24h_pct": -0.21,
+        "price_usd": 1.2965e-06,
+        "change_24h_pct": 0.18,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T20:29:31Z"
+        "updated_at": "2026-12-23T00:24:16Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2798,
-        "change_24h_pct": 0.25,
+        "price_usd": 0.2834,
+        "change_24h_pct": 2.23,
         "source": "Gate.io",
-        "updated_at": "2026-12-22T20:29:30Z"
+        "updated_at": "2026-12-23T00:24:16Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-22T20:29:34Z",
+      "generated_at": "2026-12-23T00:24:20Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
-      "matured_7d_count": 157,
-      "verdict": "已完成 237 条 24h 样本与 157 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 62.5%（均值 +0.59%），BTC 7d 胜率 43.8%（均值 -2.86%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 238,
+      "matured_7d_count": 156,
+      "verdict": "已完成 238 条 24h 样本与 156 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 66.7%（均值 +0.93%），BTC 7d 胜率 40.0%（均值 -3.21%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 23,
-          "sample_7d": 16,
-          "trx_win_rate_24h": 52.2,
-          "trx_avg_ret_24h": -0.04,
-          "trx_win_rate_7d": 62.5,
-          "trx_avg_ret_7d": 0.59,
-          "btc_win_rate_24h": 60.9,
-          "btc_avg_ret_24h": 0.45,
-          "btc_win_rate_7d": 43.8,
-          "btc_avg_ret_7d": -2.86
+          "sample_24h": 22,
+          "sample_7d": 15,
+          "trx_win_rate_24h": 54.5,
+          "trx_avg_ret_24h": 0.02,
+          "trx_win_rate_7d": 66.7,
+          "trx_avg_ret_7d": 0.93,
+          "btc_win_rate_24h": 59.1,
+          "btc_avg_ret_24h": 0.31,
+          "btc_win_rate_7d": 40.0,
+          "btc_avg_ret_7d": -3.21
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -147,14 +147,14 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 179,
+          "sample_24h": 181,
           "sample_7d": 112,
           "trx_win_rate_24h": 49.2,
-          "trx_avg_ret_24h": -0.33,
+          "trx_avg_ret_24h": -0.32,
           "trx_win_rate_7d": 49.1,
           "trx_avg_ret_7d": -2.71,
-          "btc_win_rate_24h": 49.7,
-          "btc_avg_ret_24h": -0.67,
+          "btc_win_rate_24h": 50.3,
+          "btc_avg_ret_24h": -0.62,
           "btc_win_rate_7d": 3.6,
           "btc_avg_ret_7d": -12.0
         },
@@ -245,10 +245,10 @@
       },
       "backtest": {
         "btc_entry": 45040.5,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 6.64,
         "btc_ret_7d": null,
         "trx_entry": 0.2777,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 2.02,
         "trx_ret_7d": null
       }
     },
@@ -528,6 +528,45 @@
         "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.78,
         "analyzed_at": "2026-12-21T12:38:27Z"
+      },
+      "backtest": {
+        "btc_entry": 45159.3,
+        "btc_ret_24h": 0.26,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2788,
+        "trx_ret_24h": -0.04,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 34820,
+      "fingerprint": "3b660939f98307745c35944d",
+      "title": "孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止",
+      "content": "孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVldIa0VGSENYajdZanlBSk12bFRoLWxvSFo2dk5OejlwbjN6aWw4a3dFQk5zcDQ3YU9EZkZQWTNmZ2dkcGJGZkRCTG4xTjlObFBSWmRGcmxNaFBmNWY3ZUlidjJDZw?oc=5",
+      "source_name": "X · TradingView",
+      "source_type": "x",
+      "published_at": "2026-12-21T07:05:41Z",
+      "language": "zh",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "x_index",
+        "query": "X 推文中文追踪"
+      },
+      "collected_at": "2026-12-23T00:24:12Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "监管/法律博弈"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（监管/法律博弈）：孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止",
+        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-23T00:24:16Z"
       },
       "backtest": {
         "btc_entry": 45159.3,
@@ -5948,42 +5987,6 @@
         "trx_entry": 0.2686,
         "trx_ret_24h": 1.08,
         "trx_ret_7d": 4.32
-      }
-    },
-    {
-      "id": 5950,
-      "fingerprint": "232ce7b2c31c3ee1cd0f58df",
-      "title": "孙宇晨默默为华人厨师梁杰财捐了15万美元 目前单笔最高 抛开和景甜之间的事不谈…… 这个事上还是很大方的…… ​",
-      "content": "孙宇晨默默为华人厨师梁杰财捐了15万美元 目前单笔最高 抛开和景甜之间的事不谈…… 这个事上还是很大方的…… ​ 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ra29rb0pXaDE2RUpVR0JjZHQ4aHRrWXRHN3Aya0d2ZzZsLXhIZ2dKRkZxb1E2VkpYUkIycUd6MTk0bWdVdlJ3MUYwOUx5eTZZall6c184YnRBR2NvaEtkdlN0WQ?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T13:38:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨默默为华人厨师梁杰财捐了15万美元 目前单笔最高 抛开和景甜之间的事不谈…… 这个事上还是很大方的…… ​",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 46376.9,
-        "btc_ret_24h": 9.06,
-        "btc_ret_7d": -2.84,
-        "trx_entry": 0.2664,
-        "trx_ret_24h": 1.95,
-        "trx_ret_7d": 4.77
       }
     }
   ]
