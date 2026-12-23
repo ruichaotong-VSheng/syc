@@ -1,51 +1,51 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-23T04:38:49Z",
+    "generated_at": "2026-12-23T08:41:46Z",
     "engine": "rule",
-    "pulse_score": 48,
+    "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 1,
+    "recent_24h_count": 2,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 13
+        "count": 12
       },
       {
         "name": "BTC",
-        "count": 7
-      },
-      {
-        "name": "USD1",
-        "count": 5
+        "count": 8
       },
       {
         "name": "ETH",
-        "count": 4
+        "count": 5
       },
       {
         "name": "USDT",
-        "count": 3
-      },
-      {
-        "name": "DOGE",
-        "count": 2
+        "count": 4
       },
       {
         "name": "BNB",
+        "count": 4
+      },
+      {
+        "name": "USD1",
+        "count": 4
+      },
+      {
+        "name": "TRX",
         "count": 2
       },
       {
-        "name": "TRUMP",
+        "name": "DOGE",
         "count": 2
       }
     ],
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 16
+        "count": 17
       },
       {
         "name": "稳定币/支付",
@@ -56,20 +56,21 @@
         "count": 7
       },
       {
+        "name": "DeFi/生态质押",
+        "count": 6
+      },
+      {
         "name": "Meme/情绪热点",
         "count": 5
       },
       {
-        "name": "DeFi/生态质押",
-        "count": 5
-      },
-      {
         "name": "AI/智能体",
-        "count": 4
+        "count": 5
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 48/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、USD1 及「监管/法律博弈、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 49/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、稳定币/支付」主线。",
     "bullish_signals": [
+      "[2026-12-23] 2026年表现最佳的十大加密资产 → 先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
@@ -81,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47313.9,
-        "change_24h_pct": 3.63,
+        "price_usd": 47284.3,
+        "change_24h_pct": 3.95,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T04:38:43Z"
+        "updated_at": "2026-12-23T08:41:41Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1526.71,
-        "change_24h_pct": 2.15,
+        "price_usd": 1521.86,
+        "change_24h_pct": 3.81,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T04:38:44Z"
+        "updated_at": "2026-12-23T08:41:42Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3016e-06,
-        "change_24h_pct": 0.73,
+        "price_usd": 1.2949e-06,
+        "change_24h_pct": 0.46,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T04:38:45Z"
+        "updated_at": "2026-12-23T08:41:43Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2842,
-        "change_24h_pct": 2.12,
+        "price_usd": 0.2845,
+        "change_24h_pct": 2.52,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T04:38:45Z"
+        "updated_at": "2026-12-23T08:41:42Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-23T04:38:49Z",
+      "generated_at": "2026-12-23T08:41:46Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 238,
-      "matured_7d_count": 156,
-      "verdict": "已完成 238 条 24h 样本与 156 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 66.7%（均值 +0.93%），BTC 7d 胜率 40.0%（均值 -3.21%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 237,
+      "matured_7d_count": 157,
+      "verdict": "已完成 237 条 24h 样本与 157 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 71.4%（均值 +1.32%），BTC 7d 胜率 35.7%（均值 -3.61%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 22,
-          "sample_7d": 15,
-          "trx_win_rate_24h": 54.5,
-          "trx_avg_ret_24h": 0.02,
-          "trx_win_rate_7d": 66.7,
-          "trx_avg_ret_7d": 0.93,
-          "btc_win_rate_24h": 59.1,
-          "btc_avg_ret_24h": 0.31,
-          "btc_win_rate_7d": 40.0,
-          "btc_avg_ret_7d": -3.21
+          "sample_24h": 21,
+          "sample_7d": 14,
+          "trx_win_rate_24h": 57.1,
+          "trx_avg_ret_24h": 0.09,
+          "trx_win_rate_7d": 71.4,
+          "trx_avg_ret_7d": 1.32,
+          "btc_win_rate_24h": 57.1,
+          "btc_avg_ret_24h": 0.15,
+          "btc_win_rate_7d": 35.7,
+          "btc_avg_ret_7d": -3.61
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -148,15 +149,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 181,
-          "sample_7d": 112,
-          "trx_win_rate_24h": 49.2,
-          "trx_avg_ret_24h": -0.32,
-          "trx_win_rate_7d": 49.1,
-          "trx_avg_ret_7d": -2.71,
-          "btc_win_rate_24h": 50.3,
-          "btc_avg_ret_24h": -0.62,
-          "btc_win_rate_7d": 3.6,
-          "btc_avg_ret_7d": -12.0
+          "sample_7d": 114,
+          "trx_win_rate_24h": 49.7,
+          "trx_avg_ret_24h": -0.3,
+          "trx_win_rate_7d": 50.9,
+          "trx_avg_ret_7d": -2.58,
+          "btc_win_rate_24h": 50.8,
+          "btc_avg_ret_24h": -0.58,
+          "btc_win_rate_7d": 6.1,
+          "btc_avg_ret_7d": -11.45
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +177,97 @@
     }
   },
   "items": [
+    {
+      "id": 35515,
+      "fingerprint": "ab50613dbc96417c383ba880",
+      "title": "2026年表现最佳的十大加密资产",
+      "content": "作者：Jose Antonio Lanz 编译：白话区块链 比特币即将做一件它以前从未做过的事： 连续两个日历年收跌 。这一领先的加密货币在2025年收跌 6.34% ，并在2026年又损失了 48.9% ，从去年年底的 87,640 美元 跌至12月17日的 44,822 美元 。 除非它在12月31日前重新攀升至 87,640 美元以上（别做梦了），否则这一连跌纪录就将正式确立。 以太坊的表现更糟， 下跌了 51.6% 至 1,437 美元 。在我们12月14日对 CoinLore 数据的审查中， Token中位数下跌了 65%，634种Token中只有46种实现上涨 。 损失也蔓延到了华尔街，但一小部分Token仍大幅领先。 下面大多数赢家都通过回购将其Token与实际收入挂钩 ，即利用协议收入在公开市场上购买Token，并在大多数情况下将其销毁。其他Token则乘上了对 AI 和隐私 需求的东风。 以下是今年表现最佳的10种Token。为了编制这份榜单，我们使用了 CoinLore 的 MCP 来研究其价格追踪器，该追踪器追踪了今年1月已开始交易的 634 种Token，每种Token在今年前30个交易日的平均日交易量至少为 100 万美元，平均市值至少为 500 万美元。 我们在12月14日对这一领域进行了筛选，剔除了已退市的Token和已迁移的Token（如 MATIC 和 MKR）。我们保留了原始数据集中平均市值超过 1 亿美元的资产。然后，我们使用 CoinLore 公布的 2025年12月31日 和 2026年12月17日 的收盘价，更新了这十个入选Token的回报率。每日 TradingView 图表涵盖同一时期。其标题显示的是12月18日的实时报价，可能与 CoinLore 的收盘价有所不同。某些市场是以 Tether (USDT) 而非美元计价交易的。 10. Zcash (ZEC)：+27.8% Zcash 是一种使用零知识证明的隐私币，零知识证明是一种在不泄露交易细节的情况下确认交易有效的密码学方法。 ZEC 上涨 27.8% 至 655.82 美元 ，其 102 亿美元的平均市值 使其成为本榜单中 第二大资产 。 12月3日，当比特币下跌超过 13% 时，ZEC 在 Zcash 节点软件开发者 Zakura 提出 Bonsai （一种旨在抵御未来量子计算机攻击的签名方案）后， 飙升 17% 至约 930 美元 。此后 ZEC 已从该水平下跌了约 29%。 9. Beam (BEAM)：+28.4% Beam 是由 Merit Circle DAO 创建的游戏区块链，其 BEAM Token用于支付网络上的交易费用。在没有重大公告推动的情况下， BEAM 上涨 28.4% 至 0.00348 美元 。 交易较为清淡，2026年初的日交易量约为 110 万美元。 8. SKYAI (SKYAI)：+30.1% SkyAI 构建了一个数据层，让 AI 模型和代理可以通过模型上下文协议（Model Context Protocol，一种用于将 AI 助手连接到外部工具的开放标准）查询区块链数据。其数据集从 BNB Chain 和 Solana 提取了超过 100 亿行数据。 SKYAI 上涨 30.1% 至 0.0493 美元 ，其约 1.01 亿美元的平均市值 勉强跨过本榜单的门槛。 7. NEAR Protocol (NEAR)：+47.7% NEAR 是一条已向 AI 和隐私领域倾斜的 Layer-1 区块链， NEAR 上涨 47.7% 至 2.23 美元 。5月，在跨链兑换系统 NEAR Intents 上推出 机密财库（confidential treasuries） ，以及推出一款 在提示词到达 Claude 和 ChatGPT 等聊天机器人之前从中剥离个人数据的 AI 工具 后，该Token单日飙升 28%。 7月上线的 2.13 升级版让网络能够随着需求的增长分裂成更多称为“分片（shards）”的并行部分。联合创始人 Illia Polosukhin 表示：“这次升级让 NEAR 能够扩展到 70 多个分片，其吞吐量将高于 Visa。” 6. Quant (QNT)：+66.4% Quant 出售将银行系统连接到区块链的软件， QNT 上涨 66.4% 至 115.51 美元 。9月，由银行拥有的美国支付运营商清算所（The Clearing House）选择 Quant 来连接使用Token化存款进行银行间支付的银行，该系统目标于 2027 年上半年推出。 该公告并未说明银行是否需要使用 QNT，因此该Token与这一采用之间的联系是间接的，但这足以让投机者（degens）在熊市中期将其拉高。 5. Hyperliquid (HYPE)：+146.2% Hyperliquid 是一个去中心化的永续合约交易平台，永续合约允许交易者利用杠杆押注价格且没有到期日。尽管其平均市值高达 188 亿美元 （ 远超本榜单上的其他Token ），但 HYPE 仍上涨了 146.2% 至 62.70 美元 。 截至5月， Hyperliquid 在2026年已赚取 2.55 亿美元收入，其中约 97% 用于自动化回购 HYPE ，其 HIP-3 市场为 SpaceX、OpenAI 和 Anthropic 等上市前公司处理了超过 1,200 亿美元 的交易量。 8月，在 Coinbase 将 Hyperliquid 的永续合约引入其 Base 应用程序，且特朗普总统表示美国商品期货交易委员会（CFTC）正“努力以完全合规和合法的方式将 Hyperliquid 引入美国”后， HYPE 创下了 83.27 美元的历史新高 。 4. JUST (JST)：+286.1% JST 是 JUST 的治理Token，JUST 是一个基于波场（Tron）的 DeFi 网络，包括 JustLend DAO 借代市场和 USDD 稳定币，其灵感来自加密货币领域继 Craig Wright 之后或许最具争议的人物：孙宇晨（Justin Sun）。 该Token上涨 286.1% 至 0.1610 美元 。 其增长引擎是由 JustLend 借代市场的稳定币储备资助的季度回购和销毁 。1月份的这一轮销毁了 5.25 亿枚 JST，价值约 2,100 万美元，使当时销毁的总量达到约 10.8 亿枚Token，占供应量的 10.96%。 3. 币安人生 (BN Life)：+308.4% 币安人生（英文直译为 \"BN Life\"）是一种中文迷因币，于2025年10月在 BNB Chain 的 Four.meme 平台上推出，没有专门的团队或白皮书。它从 0.1174 美元上涨 308.4% 至 0.4795 美元 。 市场追踪机构未发现推动其走势的任何特定Token催化剂，因此其价格依赖于迷因文化以及从全球最大加密货币交易平台借来的名字。 这就是最典型的迷因币。 2. Pieverse (PIEVERSE)：+658.7% Pieverse 在 BNB Chain 上构建支付基础设施，包括 x402b，它是 Coinbase x402 标准的扩展，允许个人和 AI 代理在不持有用于支付网络费用的Token的情况下进行支付。 PIEVERSE 从 0.5246 美元上涨 658.7% 至 3.98 美元 。12月14日，该基金会将Token解锁推迟了三个月，将下一次计划释放的时间推迟到 2027年2月14日。 1. Venice Token (VVV)：+1,492.1% Venice 是一个声称不保留用户提示词日志的 AI 平台，持有者可以质押 VVV 以获得其每日 AI 计算能力的份额。 该Token从 1.64 美元上涨 1,492.1% 至 26.11 美元 。 Venice 将新Token发行量从推出时的每年 1,400 万枚削减至9月1日的 250 万枚，并在10月进一步削减至 200 万枚，同时 利用收入回购并销毁 VVV 。在7月完成由 Dragonfly 领投、估值达 10 亿美元的 6,500 万美元 A 轮融资后，该公司在8月达到了 1 亿美元的年化收入运行率 。 前 100 名钱包持有 VVV 约 98% 的供应量 ，且该Token已远低于9月的峰值。在 26.11 美元的价格下，其交易价格仍接近 2025 年收盘价的 16 倍，而比特币的交易价格则仅为去年收盘价的一半左右。 赢家们的共同点 Hyperliquid、JUST 和 Venice 都利用收入来回购自己的Token ，这让持有者有理由继续持有它，而不仅仅是希望别人以后会出更高的价格。 其余大多数Token则乘上了在比特币下跌时仍持续吸引买家的两大主题： AI （通过 Venice、SkyAI、Pieverse 和 NEAR）和 隐私 （通过 Zcash 和 NEAR 的机密财库）。 预测 · 加密货币 2026年比特币会达到什么价格？ ↑ 55,000 15% 是 否 ↓ 40,000 11% 是 否 ↑ 60,000 4% 是 否 ↓ 35,000 3% 是 否 ↑ 65,000 2% 是 否 +另外47个结果 查看市场 市场由 Jupiter 提供。赔率不代表确定性。 交易量：1.272 亿美元 1月1日 截止时间：2027年1月1日 13:00 (GMT+8) 截止时间：2027年1月1日 13:00 (GMT+8) 回购只能持续到其背后的收入枯竭为止 ，而收入取决于交易活动，当价格下跌时，交易活动往往会萎缩。几个赢家还带有年度回报率未能显示的风险： 前 100 名钱包持有 VVV 约 98% 的供应量 ， BEAM 交易清淡 ， “币安人生”没有专门团队或可识别的催化剂 ，而 Pieverse 推迟的内部人员解锁将于 2027年2月14日 恢复 ，这将增加更多团队和投资者可以出售的Token。 与市场其他部分相比，这种差距显而易见。 2025年底向 VVV 投资 1,000 美元，到12月17日价值约为 15,920 美元。而对比特币进行同样的投资，价值仅约为 511 美元。 今年的榜单是一份指南，揭示了在几乎所有其他资产都在下跌时，加密货币投资者仍然愿意为什么买单： 背后有收入支撑的Token，或者在 AI 和隐私领域有明确角色的Token，而不是对整个市场的押注。",
+      "url": "https://www.panewslab.com/zh/articles/01a2a173-32bc-7349-abc2-9a0897f60cc7",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-23T06:49:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-23T08:41:31Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 64,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "ETH",
+          "TRX",
+          "USDD",
+          "USDT",
+          "SOL",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "AI/智能体",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、ETH、TRX、USDD（稳定币/支付 / Meme/情绪热点）：2026年表现最佳的十大加密资产",
+        "market_hint": "先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-23T08:41:43Z"
+      },
+      "backtest": {
+        "btc_entry": 47284.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2845,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 35234,
+      "fingerprint": "32f424c6d0c7e0f5e520cf9b",
+      "title": "孙宇晨币安盈利赚翻了！马斯克拿200亿赠予美国儿童！中东船只接连遇袭推高油价！",
+      "content": "孙宇晨币安盈利赚翻了！马斯克拿200亿赠予美国儿童！中东船只接连遇袭推高油价！ yeeyi",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbjlpTDBqT2xYS09YUWtHSEs0dXBrTEtMdC1uUWV2YXM1UlJNczR3UDBJMmprM3ZLTGFzeXE3c0c3Z2JURERjd2xXcS1zZDYwZUx2Z0x3?oc=5",
+      "source_name": "yeeyi",
+      "source_type": "news",
+      "published_at": "2026-12-23T01:23:51Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-23T08:41:29Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "BNB"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 BNB（综合行业动态）：孙宇晨币安盈利赚翻了！马斯克拿200亿赠予美国儿童！中东船只接连遇袭推高油价！",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（BNB），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-23T08:41:43Z"
+      },
+      "backtest": {
+        "btc_entry": 47052.8,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2838,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 33346,
       "fingerprint": "f2687c6b564295e61c841880",
@@ -205,10 +297,10 @@
       },
       "backtest": {
         "btc_entry": 45277.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 4.43,
         "btc_ret_7d": null,
         "trx_entry": 0.2787,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 2.08,
         "trx_ret_7d": null
       }
     },
@@ -3440,10 +3532,10 @@
       "backtest": {
         "btc_entry": 43970.7,
         "btc_ret_24h": 4.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.54,
         "trx_entry": 0.2826,
         "trx_ret_24h": -1.42,
-        "trx_ret_7d": null
+        "trx_ret_7d": 0.67
       }
     },
     {
@@ -3476,10 +3568,10 @@
       "backtest": {
         "btc_entry": 43970.7,
         "btc_ret_24h": 4.07,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.54,
         "trx_entry": 0.2826,
         "trx_ret_24h": -1.42,
-        "trx_ret_7d": null
+        "trx_ret_7d": 0.67
       }
     },
     {
@@ -3512,10 +3604,10 @@
       "backtest": {
         "btc_entry": 44574.6,
         "btc_ret_24h": 1.46,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.44,
         "trx_entry": 0.2828,
         "trx_ret_24h": -1.27,
-        "trx_ret_7d": null
+        "trx_ret_7d": 0.5
       }
     },
     {
@@ -5907,78 +5999,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-09T13:11:57Z"
-      },
-      "backtest": {
-        "btc_entry": 47686.3,
-        "btc_ret_24h": 4.69,
-        "btc_ret_7d": -4.65,
-        "trx_entry": 0.2686,
-        "trx_ret_24h": 1.08,
-        "trx_ret_7d": 4.32
-      }
-    },
-    {
-      "id": 5590,
-      "fingerprint": "9bc017b91cb251f25b2b705d",
-      "title": "从孙宇晨到路人，10 万人让5100 万善款有了温度|孙宇晨|梁杰财_新浪新闻",
-      "content": "从孙宇晨到路人，10 万人让5100 万善款有了温度|孙宇晨|梁杰财_新浪新闻 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54NG9nZUNBbGNQQVRsdTRDVDM4UDRzMHlrRHFqOWh0dEE4bXppQlROV2JCNS1zelBXNlMtOWl3SWduUUtfVEFRYXlSNEhuS21tcGU3LU9YVmttV3cyYjZEajloMA?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T15:52:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T00:50:29Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：从孙宇晨到路人，10 万人让5100 万善款有了温度|孙宇晨|梁杰财_新浪新闻",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T00:50:43Z"
-      },
-      "backtest": {
-        "btc_entry": 47686.3,
-        "btc_ret_24h": 4.69,
-        "btc_ret_7d": -4.65,
-        "trx_entry": 0.2686,
-        "trx_ret_24h": 1.08,
-        "trx_ret_7d": 4.32
-      }
-    },
-    {
-      "id": 4882,
-      "fingerprint": "dff454fbfc89ec1cf18067ec",
-      "title": "纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻",
-      "content": "纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uX3UwcHhROEJWcXU3b2ZwZDcyU2h0QUNkdXZzcHBzc1FvRkF1ejMwV3htXzJMdWM4OGRjamN2QjhIWE1LQ3ZSR1JoS0s0U0xscVpSNnE2R3hYWWFWRFNWSDl2cw?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T14:10:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-08T16:54:40Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：纽约地铁悲剧后的众筹：孙宇晨 15 万美元成单笔最高捐款|孙宇晨|梁杰财|王嘉尔_新浪新闻",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-08T16:55:18Z"
       },
       "backtest": {
         "btc_entry": 47686.3,
