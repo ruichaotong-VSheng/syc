@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-23T12:33:17Z",
+    "generated_at": "2026-12-23T20:57:50Z",
     "engine": "rule",
     "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -82,40 +82,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47329.8,
-        "change_24h_pct": 3.94,
+        "price_usd": 47175.7,
+        "change_24h_pct": 0.5,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T12:33:12Z"
+        "updated_at": "2026-12-23T20:57:45Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1524.4,
-        "change_24h_pct": 3.54,
+        "price_usd": 1523.7,
+        "change_24h_pct": 0.14,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T12:33:12Z"
+        "updated_at": "2026-12-23T20:57:45Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2985e-06,
-        "change_24h_pct": 0.5,
+        "price_usd": 1.3041e-06,
+        "change_24h_pct": 0.83,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T12:33:14Z"
+        "updated_at": "2026-12-23T20:57:47Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2837,
-        "change_24h_pct": 1.64,
+        "price_usd": 0.2839,
+        "change_24h_pct": 1.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T12:33:13Z"
+        "updated_at": "2026-12-23T20:57:46Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-23T12:33:17Z",
+      "generated_at": "2026-12-23T20:57:50Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 237,
-      "matured_7d_count": 160,
-      "verdict": "已完成 237 条 24h 样本与 160 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 71.4%（均值 +1.32%），BTC 7d 胜率 35.7%（均值 -3.61%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_7d_count": 163,
+      "verdict": "已完成 237 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 71.4%（均值 +1.32%），BTC 7d 胜率 35.7%（均值 -3.61%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,30 +148,30 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 181,
-          "sample_7d": 117,
-          "trx_win_rate_24h": 49.7,
-          "trx_avg_ret_24h": -0.3,
-          "trx_win_rate_7d": 52.1,
-          "trx_avg_ret_7d": -2.49,
-          "btc_win_rate_24h": 50.8,
-          "btc_avg_ret_24h": -0.58,
-          "btc_win_rate_7d": 8.5,
-          "btc_avg_ret_7d": -10.91
+          "sample_24h": 180,
+          "sample_7d": 119,
+          "trx_win_rate_24h": 50.0,
+          "trx_avg_ret_24h": -0.29,
+          "trx_win_rate_7d": 53.8,
+          "trx_avg_ret_7d": -2.36,
+          "btc_win_rate_24h": 51.1,
+          "btc_avg_ret_24h": -0.56,
+          "btc_win_rate_7d": 10.9,
+          "btc_avg_ret_7d": -10.4
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 33,
-          "sample_7d": 27,
-          "trx_win_rate_24h": 15.2,
-          "trx_avg_ret_24h": -0.55,
-          "trx_win_rate_7d": 7.4,
-          "trx_avg_ret_7d": -11.94,
-          "btc_win_rate_24h": 45.5,
-          "btc_avg_ret_24h": -0.14,
-          "btc_win_rate_7d": 0.0,
-          "btc_avg_ret_7d": -23.51
+          "sample_24h": 34,
+          "sample_7d": 28,
+          "trx_win_rate_24h": 17.6,
+          "trx_avg_ret_24h": -0.46,
+          "trx_win_rate_7d": 10.7,
+          "trx_avg_ret_7d": -11.3,
+          "btc_win_rate_24h": 47.1,
+          "btc_avg_ret_24h": 0.03,
+          "btc_win_rate_7d": 3.6,
+          "btc_avg_ret_7d": -22.46
         }
       ]
     }
@@ -3262,10 +3262,10 @@
       "backtest": {
         "btc_entry": 43790.7,
         "btc_ret_24h": 4.78,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.53,
         "trx_entry": 0.2796,
         "trx_ret_24h": 0.46,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.43
       }
     },
     {
@@ -3300,10 +3300,10 @@
       "backtest": {
         "btc_entry": 42842.9,
         "btc_ret_24h": 6.28,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 8.95,
         "trx_entry": 0.2793,
         "trx_ret_24h": 0.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.25
       }
     },
     {
@@ -3338,10 +3338,10 @@
       "backtest": {
         "btc_entry": 42842.9,
         "btc_ret_24h": 6.28,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 8.95,
         "trx_entry": 0.2793,
         "trx_ret_24h": 0.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.25
       }
     },
     {
@@ -3374,10 +3374,10 @@
       "backtest": {
         "btc_entry": 42842.9,
         "btc_ret_24h": 6.28,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 8.95,
         "trx_entry": 0.2793,
         "trx_ret_24h": 0.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.25
       }
     },
     {
@@ -3415,10 +3415,10 @@
       "backtest": {
         "btc_entry": 42842.9,
         "btc_ret_24h": 6.28,
-        "btc_ret_7d": 10.48,
+        "btc_ret_7d": 8.95,
         "trx_entry": 0.2793,
         "trx_ret_24h": 0.47,
-        "trx_ret_7d": 1.58
+        "trx_ret_7d": 1.25
       }
     },
     {
@@ -3456,10 +3456,10 @@
       "backtest": {
         "btc_entry": 42842.9,
         "btc_ret_24h": 6.28,
-        "btc_ret_7d": 10.48,
+        "btc_ret_7d": 8.95,
         "trx_entry": 0.2793,
         "trx_ret_24h": 0.47,
-        "trx_ret_7d": 1.58
+        "trx_ret_7d": 1.25
       }
     },
     {
