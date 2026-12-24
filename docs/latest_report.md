@@ -1,9 +1,9 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-24 11:55 (UTC+8)
+- **更新时间**：2026-12-24 19:03 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**49 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `1` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `0` 条 · 近 7 天 `40` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
@@ -23,8 +23,8 @@
 
 ## 二、高频提及标的与叙事热度
 
-- **高频标的**：`$WLFI` (12) · `$BTC` (8) · `$ETH` (5) · `$USDT` (4) · `$BNB` (4) · `$USD1` (3) · `$TRX` (2) · `$DOGE` (2)
-- **核心赛道**：`监管/法律博弈` (17) · `稳定币/支付` (7) · `宏观/政经周期` (7) · `DeFi/生态质押` (6) · `Meme/情绪热点` (5) · `AI/智能体` (5)
+- **高频标的**：`$WLFI` (12) · `$BTC` (8) · `$ETH` (5) · `$USDT` (4) · `$BNB` (4) · `$TRX` (3) · `$USD1` (3) · `$DOGE` (2)
+- **核心赛道**：`监管/法律博弈` (17) · `稳定币/支付` (7) · `DeFi/生态质押` (6) · `宏观/政经周期` (6) · `AI/智能体` (5) · `交易所/资金动向` (5)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
@@ -32,10 +32,10 @@
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
-| 先行看多 / 预判信号 | 21/14 | 57.1% (+0.09%) | 71.4% (+1.32%) | 57.1% (+0.15%) | 35.7% (-3.61%) |
+| 先行看多 / 预判信号 | 22/14 | 59.1% (+0.12%) | 71.4% (+1.32%) | 59.1% (+0.23%) | 35.7% (-3.61%) |
 | 高调造势 / 亢奋极值 | 2/2 | 0.0% (-1.20%) | 50.0% (-3.88%) | 50.0% (+0.21%) | 0.0% (-12.50%) |
-| 中性生态 / 常规动态 | 181/118 | 50.8% (-0.28%) | 54.2% (-2.31%) | 51.9% (-0.53%) | 11.0% (-10.34%) |
-| 争议辟谣 / 风险防御 | 34/28 | 17.6% (-0.46%) | 10.7% (-11.30%) | 47.1% (+0.03%) | 3.6% (-22.46%) |
+| 中性生态 / 常规动态 | 182/119 | 50.5% (-0.28%) | 54.6% (-2.27%) | 52.2% (-0.53%) | 11.8% (-10.21%) |
+| 争议辟谣 / 风险防御 | 32/27 | 18.8% (-0.44%) | 14.8% (-10.83%) | 50.0% (+0.07%) | 7.4% (-21.56%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
@@ -171,23 +171,23 @@
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 23. [孙宇晨：已在加州州法院重新起诉 WLFI，将主动撤回联邦法院诉讼](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZTE4cXkzLS1zdWh0czJkOVlVaXBjNk9uSTZDN0tuU2h0cFhfQXhyQVRmOHJRWW9nRGRFSzR4SU5PQ1l5UEEyc3lZcERER1R4NDVsdXFHZFpfcGhv?oc=5)
+### 23. [Justin Sun’s Tron Is Buying Its Own Token And He Says It Will Not Stop](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RWnp6MnZNcGdwZndjelNxeHhRTWgwTk9DMjNJRzY4cjJCWFhHOXpxUHBqREFBbTl1YVh5S2ZBcFpES2tCX3hsZFBxU292ZVphYm9PaWJsTjNWbW5Ldnc2RWo4ZGVHdw?oc=5)
+- **时间**：2026-12-21 08:47 (UTC+8) | **来源**：BeInCrypto (`news`) | **类型**：市场动态 | **情绪**：`neutral` (59/100)
+- **要点**：[市场动态] 围绕 TRX（交易所/资金动向）：Justin Sun’s Tron Is Buying Its Own Token And He Says It Will Not Stop
+- **市场提示**：中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：`$TRX`
+
+### 24. [孙宇晨：已在加州州法院重新起诉 WLFI，将主动撤回联邦法院诉讼](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZTE4cXkzLS1zdWh0czJkOVlVaXBjNk9uSTZDN0tuU2h0cFhfQXhyQVRmOHJRWW9nRGRFSzR4SU5PQ1l5UEEyc3lZcERER1R4NDVsdXFHZFpfcGhv?oc=5)
 - **时间**：2026-12-21 08:43 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：回应辟谣 | **情绪**：`neutral` (41/100)
 - **要点**：[回应辟谣] 围绕 WLFI（监管/法律博弈）：孙宇晨：已在加州州法院重新起诉 WLFI，将主动撤回联邦法院诉讼
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 24. [Justin Sun: "trypoly" on Polymarket (0x176F...d0a132, Ethereum)](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5)
+### 25. [Justin Sun: "trypoly" on Polymarket (0x176F...d0a132, Ethereum)](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5)
 - **时间**：2026-12-20 22:38 (UTC+8) | **来源**：Arkham (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 ETH（综合行业动态）：Justin Sun: "trypoly" on Polymarket (0x176F...d0a132, Ethereum)
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（ETH），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$ETH`
-
-### 25. [Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRExUbFhENFlYeFFHb1RKWGpKY3gwN1dHeVk4SEZvTEU2VUx1cUwtaVMzQ0NkbjUxV05LcEdDVG5MUmJuRmM0MkFkVjlpeEhZeWZtV3o4RVB0aGFNMEJqMm1yYTkzbllXQi1weFFnREc3cHUzRUllb1RzSV9lYlVGX0V6dFNDMFphNWpFN1NiY3VvUFNIWVNtbTVnbUJqOHR0QU95N2laTldZZGt4bUVhZkM4a3FFUDhSMXBIcndqOWEwcFk?oc=5)
-- **时间**：2026-12-20 22:04 (UTC+8) | **来源**：WEEX (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
-- **要点**：[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Refiles WLFI Lawsuit in San Francisco Superior Court
-- **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
-- **关联标的**：`$WLFI`
 
 ---
 *免责声明：本简报由 SunPulse 自动化采集并生成，仅用于信息聚合与市场情绪研究，不构成任何投资建议 (DYOR)。*

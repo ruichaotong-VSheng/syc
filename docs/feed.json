@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-24T03:55:59Z",
+    "generated_at": "2026-12-24T11:03:44Z",
     "engine": "rule",
     "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 1,
+    "recent_24h_count": 0,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -30,12 +30,12 @@
         "count": 4
       },
       {
-        "name": "USD1",
+        "name": "TRX",
         "count": 3
       },
       {
-        "name": "TRX",
-        "count": 2
+        "name": "USD1",
+        "count": 3
       },
       {
         "name": "DOGE",
@@ -52,19 +52,19 @@
         "count": 7
       },
       {
-        "name": "宏观/政经周期",
-        "count": 7
-      },
-      {
         "name": "DeFi/生态质押",
         "count": 6
       },
       {
-        "name": "Meme/情绪热点",
-        "count": 5
+        "name": "宏观/政经周期",
+        "count": 6
       },
       {
         "name": "AI/智能体",
+        "count": 5
+      },
+      {
+        "name": "交易所/资金动向",
         "count": 5
       }
     ],
@@ -82,35 +82,35 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47102.0,
-        "change_24h_pct": 0.11,
+        "price_usd": 48115.2,
+        "change_24h_pct": 1.84,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T03:55:53Z"
+        "updated_at": "2026-12-24T11:03:38Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1528.2,
-        "change_24h_pct": 0.67,
+        "price_usd": 1562.2,
+        "change_24h_pct": 2.94,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T03:55:54Z"
+        "updated_at": "2026-12-24T11:03:39Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3018e-06,
-        "change_24h_pct": 0.45,
+        "price_usd": 1.3026e-06,
+        "change_24h_pct": 0.31,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T03:55:55Z"
+        "updated_at": "2026-12-24T11:03:40Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2854,
-        "change_24h_pct": 0.52,
+        "price_usd": 0.286,
+        "change_24h_pct": 0.77,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T03:55:54Z"
+        "updated_at": "2026-12-24T11:03:39Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-24T03:55:59Z",
+      "generated_at": "2026-12-24T11:03:44Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 238,
@@ -120,14 +120,14 @@
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 21,
+          "sample_24h": 22,
           "sample_7d": 14,
-          "trx_win_rate_24h": 57.1,
-          "trx_avg_ret_24h": 0.09,
+          "trx_win_rate_24h": 59.1,
+          "trx_avg_ret_24h": 0.12,
           "trx_win_rate_7d": 71.4,
           "trx_avg_ret_7d": 1.32,
-          "btc_win_rate_24h": 57.1,
-          "btc_avg_ret_24h": 0.15,
+          "btc_win_rate_24h": 59.1,
+          "btc_avg_ret_24h": 0.23,
           "btc_win_rate_7d": 35.7,
           "btc_avg_ret_7d": -3.61
         },
@@ -148,30 +148,30 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 181,
-          "sample_7d": 118,
-          "trx_win_rate_24h": 50.8,
+          "sample_24h": 182,
+          "sample_7d": 119,
+          "trx_win_rate_24h": 50.5,
           "trx_avg_ret_24h": -0.28,
-          "trx_win_rate_7d": 54.2,
-          "trx_avg_ret_7d": -2.31,
-          "btc_win_rate_24h": 51.9,
+          "trx_win_rate_7d": 54.6,
+          "trx_avg_ret_7d": -2.27,
+          "btc_win_rate_24h": 52.2,
           "btc_avg_ret_24h": -0.53,
-          "btc_win_rate_7d": 11.0,
-          "btc_avg_ret_7d": -10.34
+          "btc_win_rate_7d": 11.8,
+          "btc_avg_ret_7d": -10.21
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 34,
-          "sample_7d": 28,
-          "trx_win_rate_24h": 17.6,
-          "trx_avg_ret_24h": -0.46,
-          "trx_win_rate_7d": 10.7,
-          "trx_avg_ret_7d": -11.3,
-          "btc_win_rate_24h": 47.1,
-          "btc_avg_ret_24h": 0.03,
-          "btc_win_rate_7d": 3.6,
-          "btc_avg_ret_7d": -22.46
+          "sample_24h": 32,
+          "sample_7d": 27,
+          "trx_win_rate_24h": 18.8,
+          "trx_avg_ret_24h": -0.44,
+          "trx_win_rate_7d": 14.8,
+          "trx_avg_ret_7d": -10.83,
+          "btc_win_rate_24h": 50.0,
+          "btc_avg_ret_24h": 0.07,
+          "btc_win_rate_7d": 7.4,
+          "btc_avg_ret_7d": -21.56
         }
       ]
     }
@@ -223,10 +223,10 @@
       },
       "backtest": {
         "btc_entry": 47235.2,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 1.87,
         "btc_ret_7d": null,
         "trx_entry": 0.2838,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.78,
         "trx_ret_7d": null
       }
     },
@@ -261,7 +261,7 @@
       },
       "backtest": {
         "btc_entry": 47052.8,
-        "btc_ret_24h": 0.1,
+        "btc_ret_24h": 0.24,
         "btc_ret_7d": null,
         "trx_entry": 0.2838,
         "trx_ret_24h": 0.56,
@@ -299,7 +299,7 @@
       },
       "backtest": {
         "btc_entry": 47052.8,
-        "btc_ret_24h": 0.1,
+        "btc_ret_24h": 0.24,
         "btc_ret_7d": null,
         "trx_entry": 0.2838,
         "trx_ret_24h": 0.56,
@@ -1052,6 +1052,46 @@
         "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-21T04:47:24Z"
+      },
+      "backtest": {
+        "btc_entry": 45583.1,
+        "btc_ret_24h": 0.59,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2798,
+        "trx_ret_24h": -0.64,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 36822,
+      "fingerprint": "2255767186eee929f74d547e",
+      "title": "Justin Sun’s Tron Is Buying Its Own Token And He Says It Will Not Stop",
+      "content": "Justin Sun’s Tron Is Buying Its Own Token And He Says It Will Not Stop BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RWnp6MnZNcGdwZndjelNxeHhRTWgwTk9DMjNJRzY4cjJCWFhHOXpxUHBqREFBbTl1YVh5S2ZBcFpES2tCX3hsZFBxU292ZVphYm9PaWJsTjNWbW5Ldnc2RWo4ZGVHdw?oc=5",
+      "source_name": "BeInCrypto",
+      "source_type": "news",
+      "published_at": "2026-12-21T00:47:05Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-24T11:03:29Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 59,
+        "speech_type": "市场动态",
+        "assets": [
+          "TRX"
+        ],
+        "narratives": [
+          "交易所/资金动向"
+        ],
+        "summary": "[市场动态] 围绕 TRX（交易所/资金动向）：Justin Sun’s Tron Is Buying Its Own Token And He Says It Will Not Stop",
+        "market_hint": "中性观察信号：信息聚焦 交易所/资金动向（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-24T11:03:40Z"
       },
       "backtest": {
         "btc_entry": 45583.1,
@@ -3224,10 +3264,10 @@
       "backtest": {
         "btc_entry": 45758.7,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.16,
         "trx_entry": 0.2786,
         "trx_ret_24h": 1.11,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.66
       }
     },
     {
@@ -3262,10 +3302,10 @@
       "backtest": {
         "btc_entry": 45758.7,
         "btc_ret_24h": -2.69,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.16,
         "trx_entry": 0.2786,
         "trx_ret_24h": 1.11,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.66
       }
     },
     {
@@ -5973,42 +6013,6 @@
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.85,
         "trx_ret_7d": 3.6
-      }
-    },
-    {
-      "id": 5237,
-      "fingerprint": "3a8347558546926c766bd6e7",
-      "title": "梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​",
-      "content": "梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​ 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94RWZZd2JaVWN4bEFiakJmeDIwS2hWb0VDc2hPb0I3aEs5bFJiTVo2d0dNamxQYmpCUGp5c1R3WHdtVW1CeWYyb1JVdUVPR09zWUY5YW9MTzNIVk9uSXc5STFpMA?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:37:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-08T20:40:16Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：梁杰财公开捐款榜前三：孙宇晨15万美元、王嘉尔10万美元、刘亦菲6万美元。中国高尔夫世界冠军殷若宁也捐了5万美元。 ​",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-08T20:40:56Z"
-      },
-      "backtest": {
-        "btc_entry": 47686.3,
-        "btc_ret_24h": 4.69,
-        "btc_ret_7d": -4.65,
-        "trx_entry": 0.2686,
-        "trx_ret_24h": 1.08,
-        "trx_ret_7d": 4.32
       }
     }
   ]
