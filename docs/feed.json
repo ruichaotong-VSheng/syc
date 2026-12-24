@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-23T20:57:50Z",
+    "generated_at": "2026-12-24T03:55:59Z",
     "engine": "rule",
     "pulse_score": 49,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -31,7 +31,7 @@
       },
       {
         "name": "USD1",
-        "count": 4
+        "count": 3
       },
       {
         "name": "TRX",
@@ -49,7 +49,7 @@
       },
       {
         "name": "稳定币/支付",
-        "count": 8
+        "count": 7
       },
       {
         "name": "宏观/政经周期",
@@ -82,40 +82,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 47175.7,
-        "change_24h_pct": 0.5,
+        "price_usd": 47102.0,
+        "change_24h_pct": 0.11,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T20:57:45Z"
+        "updated_at": "2026-12-24T03:55:53Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1523.7,
-        "change_24h_pct": 0.14,
+        "price_usd": 1528.2,
+        "change_24h_pct": 0.67,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T20:57:45Z"
+        "updated_at": "2026-12-24T03:55:54Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3041e-06,
-        "change_24h_pct": 0.83,
+        "price_usd": 1.3018e-06,
+        "change_24h_pct": 0.45,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T20:57:47Z"
+        "updated_at": "2026-12-24T03:55:55Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2839,
-        "change_24h_pct": 1.06,
+        "price_usd": 0.2854,
+        "change_24h_pct": 0.52,
         "source": "Gate.io",
-        "updated_at": "2026-12-23T20:57:46Z"
+        "updated_at": "2026-12-24T03:55:54Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-23T20:57:50Z",
+      "generated_at": "2026-12-24T03:55:59Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
-      "matured_7d_count": 163,
-      "verdict": "已完成 237 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 71.4%（均值 +1.32%），BTC 7d 胜率 35.7%（均值 -3.61%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 238,
+      "matured_7d_count": 162,
+      "verdict": "已完成 238 条 24h 样本与 162 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 71.4%（均值 +1.32%），BTC 7d 胜率 35.7%（均值 -3.61%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,16 +148,16 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 180,
-          "sample_7d": 119,
-          "trx_win_rate_24h": 50.0,
-          "trx_avg_ret_24h": -0.29,
-          "trx_win_rate_7d": 53.8,
-          "trx_avg_ret_7d": -2.36,
-          "btc_win_rate_24h": 51.1,
-          "btc_avg_ret_24h": -0.56,
-          "btc_win_rate_7d": 10.9,
-          "btc_avg_ret_7d": -10.4
+          "sample_24h": 181,
+          "sample_7d": 118,
+          "trx_win_rate_24h": 50.8,
+          "trx_avg_ret_24h": -0.28,
+          "trx_win_rate_7d": 54.2,
+          "trx_avg_ret_7d": -2.31,
+          "btc_win_rate_24h": 51.9,
+          "btc_avg_ret_24h": -0.53,
+          "btc_win_rate_7d": 11.0,
+          "btc_avg_ret_7d": -10.34
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -261,10 +261,48 @@
       },
       "backtest": {
         "btc_entry": 47052.8,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 0.1,
         "btc_ret_7d": null,
         "trx_entry": 0.2838,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.56,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 36602,
+      "fingerprint": "d7cad91a7c118817aa392aa1",
+      "title": "邵艾伦孙宇晨4小时采访精华建议 给0起步创业者",
+      "content": "邵艾伦孙宇晨4小时采访精华建议 给0起步创业者 微博",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVTk2TC1vNFk2V2tlWC1DUllrZ3BTYjR0U21tbE9mWHFySVNuUGZnc0RnMTZYUkVtNkxfaHhLRHRxV2VIMW9acmRQcFV2QURXVDNYVXVB?oc=5",
+      "source_name": "访谈/视频 · 微博",
+      "source_type": "youtube",
+      "published_at": "2026-12-22T22:38:26Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "adapter": "interview_index",
+        "video_id": "",
+        "has_transcript": false
+      },
+      "collected_at": "2026-12-24T03:55:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "人物访谈",
+        "assets": [],
+        "narratives": [],
+        "summary": "[人物访谈] 围绕 加密市场整体（综合行业动态）：邵艾伦孙宇晨4小时采访精华建议 给0起步创业者",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-24T03:55:55Z"
+      },
+      "backtest": {
+        "btc_entry": 47052.8,
+        "btc_ret_24h": 0.1,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2838,
+        "trx_ret_24h": 0.56,
         "trx_ret_7d": null
       }
     },
@@ -5963,42 +6001,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-08T20:40:56Z"
-      },
-      "backtest": {
-        "btc_entry": 47686.3,
-        "btc_ret_24h": 4.69,
-        "btc_ret_7d": -4.65,
-        "trx_entry": 0.2686,
-        "trx_ret_24h": 1.08,
-        "trx_ret_7d": 4.32
-      }
-    },
-    {
-      "id": 6651,
-      "fingerprint": "2beec1691674f6a79e995dc3",
-      "title": "孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首",
-      "content": "孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首 ForesightNews",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50SmNoOUw4WDR5Y1A3d1VzWUpXM1I4am85Z1hvX0hVM2M1MzBIRktJTnhYZnZzNUVycTRRLVNIajg0dDZSTUVGZDFWcERkcTdVa3ZPWXFCdw?oc=5",
-      "source_name": "ForesightNews",
-      "source_type": "news",
-      "published_at": "2026-12-08T17:34:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T13:11:43Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐款 15 万美元，位列当前公开捐款榜首",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T13:11:57Z"
       },
       "backtest": {
         "btc_entry": 47686.3,
