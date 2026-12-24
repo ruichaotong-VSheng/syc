@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-24T18:00:09Z",
+    "generated_at": "2026-12-24T23:50:32Z",
     "engine": "rule",
-    "pulse_score": 49,
+    "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 0,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -15,14 +15,10 @@
       },
       {
         "name": "BTC",
-        "count": 8
+        "count": 7
       },
       {
         "name": "ETH",
-        "count": 5
-      },
-      {
-        "name": "USDT",
         "count": 4
       },
       {
@@ -31,6 +27,10 @@
       },
       {
         "name": "TRX",
+        "count": 3
+      },
+      {
+        "name": "USDT",
         "count": 3
       },
       {
@@ -45,30 +45,30 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 17
+        "count": 16
       },
       {
         "name": "稳定币/支付",
-        "count": 7
+        "count": 6
       },
       {
         "name": "DeFi/生态质押",
-        "count": 6
+        "count": 5
       },
       {
         "name": "宏观/政经周期",
-        "count": 6
+        "count": 5
+      },
+      {
+        "name": "Meme/情绪热点",
+        "count": 4
       },
       {
         "name": "AI/智能体",
-        "count": 5
-      },
-      {
-        "name": "交易所/资金动向",
-        "count": 5
+        "count": 4
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 49/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、稳定币/支付」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、稳定币/支付」主线。",
     "bullish_signals": [
       "[2026-12-23] 2026年表现最佳的十大加密资产 → 先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
@@ -82,40 +82,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49602.3,
-        "change_24h_pct": 5.65,
+        "price_usd": 49342.9,
+        "change_24h_pct": 4.9,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T18:00:03Z"
+        "updated_at": "2026-12-24T23:50:28Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1572.81,
-        "change_24h_pct": 3.87,
+        "price_usd": 1564.55,
+        "change_24h_pct": 2.57,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T18:00:04Z"
+        "updated_at": "2026-12-24T23:50:28Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3058e-06,
-        "change_24h_pct": 1.2,
+        "price_usd": 1.3122e-06,
+        "change_24h_pct": 0.25,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T18:00:05Z"
+        "updated_at": "2026-12-24T23:50:29Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2871,
-        "change_24h_pct": 0.91,
+        "price_usd": 0.2862,
+        "change_24h_pct": 0.63,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T18:00:05Z"
+        "updated_at": "2026-12-24T23:50:29Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-24T18:00:09Z",
+      "generated_at": "2026-12-24T23:50:32Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 238,
+      "matured_24h_count": 237,
       "matured_7d_count": 164,
-      "verdict": "已完成 238 条 24h 样本与 164 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 73.3%（均值 +1.38%），BTC 7d 胜率 40.0%（均值 -2.83%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "verdict": "已完成 237 条 24h 样本与 164 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 73.3%（均值 +1.36%），BTC 7d 胜率 40.0%（均值 -3.01%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -125,11 +125,11 @@
           "trx_win_rate_24h": 59.1,
           "trx_avg_ret_24h": 0.12,
           "trx_win_rate_7d": 73.3,
-          "trx_avg_ret_7d": 1.38,
+          "trx_avg_ret_7d": 1.36,
           "btc_win_rate_24h": 59.1,
           "btc_avg_ret_24h": 0.25,
           "btc_win_rate_7d": 40.0,
-          "btc_avg_ret_7d": -2.83
+          "btc_avg_ret_7d": -3.01
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -149,34 +149,72 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 182,
-          "sample_7d": 120,
+          "sample_7d": 121,
           "trx_win_rate_24h": 50.5,
           "trx_avg_ret_24h": -0.28,
-          "trx_win_rate_7d": 55.0,
-          "trx_avg_ret_7d": -2.24,
+          "trx_win_rate_7d": 55.4,
+          "trx_avg_ret_7d": -2.19,
           "btc_win_rate_24h": 52.2,
           "btc_avg_ret_24h": -0.53,
-          "btc_win_rate_7d": 12.5,
-          "btc_avg_ret_7d": -10.05
+          "btc_win_rate_7d": 13.2,
+          "btc_avg_ret_7d": -9.89
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 32,
-          "sample_7d": 27,
-          "trx_win_rate_24h": 18.8,
-          "trx_avg_ret_24h": -0.44,
-          "trx_win_rate_7d": 14.8,
-          "trx_avg_ret_7d": -10.84,
-          "btc_win_rate_24h": 50.0,
-          "btc_avg_ret_24h": 0.07,
-          "btc_win_rate_7d": 7.4,
-          "btc_avg_ret_7d": -21.55
+          "sample_24h": 31,
+          "sample_7d": 26,
+          "trx_win_rate_24h": 19.4,
+          "trx_avg_ret_24h": -0.43,
+          "trx_win_rate_7d": 15.4,
+          "trx_avg_ret_7d": -10.71,
+          "btc_win_rate_24h": 51.6,
+          "btc_avg_ret_24h": 0.08,
+          "btc_win_rate_7d": 7.7,
+          "btc_avg_ret_7d": -21.35
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 37329,
+      "fingerprint": "aed00161053900cc27bd570d",
+      "title": "孙宇晨前女友：俞浩的魅力，刘强东无法抗拒",
+      "content": "孙宇晨前女友：俞浩的魅力，刘强东无法抗拒 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRV9abl9pTDZOMGRpRDdkN09SMmlPTl9jREthR1hpSEcyU1h6U0ZEcV8tbzB0d1FsQTlqMDRYaE90NG1lc09Ed3RRaXJhWmdrQm1teTA2RU8zSWNXWUNrcEJoTm0tNXB5dUZlYk04V0haWlQ3TDdNTHhSZWpuZVVIbkRzQ0pWVVZk?oc=5",
+      "source_name": "搜狐网",
+      "source_type": "news",
+      "published_at": "2026-12-24T06:54:31Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-24T23:50:15Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨前女友：俞浩的魅力，刘强东无法抗拒",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-24T23:50:29Z"
+      },
+      "backtest": {
+        "btc_entry": 48320.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2858,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 35515,
       "fingerprint": "ab50613dbc96417c383ba880",
@@ -3138,10 +3176,10 @@
       "backtest": {
         "btc_entry": 44839.0,
         "btc_ret_24h": 2.01,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.04,
         "trx_entry": 0.2786,
         "trx_ret_24h": 0.9,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.73
       }
     },
     {
@@ -3176,10 +3214,10 @@
       "backtest": {
         "btc_entry": 45882.4,
         "btc_ret_24h": -0.22,
-        "btc_ret_7d": 8.07,
+        "btc_ret_7d": 5.41,
         "trx_entry": 0.2809,
         "trx_ret_24h": 0.32,
-        "trx_ret_7d": 2.21
+        "trx_ret_7d": 2.03
       }
     },
     {
@@ -5975,44 +6013,6 @@
         "trx_entry": 0.2683,
         "trx_ret_24h": 0.97,
         "trx_ret_7d": 4.7
-      }
-    },
-    {
-      "id": 5940,
-      "fingerprint": "400ccb320644817e29cfda15",
-      "title": "谷爱凌和孙宇晨已给在美遇袭厨师捐款！总捐款已超860万美金",
-      "content": "谷爱凌和孙宇晨已给在美遇袭厨师捐款！总捐款已超860万美金 虎扑",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53clpmTEJobWVtMDBUNzVsMmEyRUNNVlhGNm00TWdEOEkxSExGRkZmQ2ZqWGFDX3RyTWNJeGVXc254MHI4Sm9WVEdTVQ?oc=5",
-      "source_name": "虎扑",
-      "source_type": "news",
-      "published_at": "2026-12-08T18:36:03Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 谷爱凌和孙宇晨已给在美遇袭厨师捐款！总捐款已超860万美金",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47331.5,
-        "btc_ret_24h": 6.55,
-        "btc_ret_7d": -6.39,
-        "trx_entry": 0.2694,
-        "trx_ret_24h": 0.85,
-        "trx_ret_7d": 3.6
       }
     }
   ]
