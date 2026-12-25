@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-25T11:13:04Z",
+    "generated_at": "2026-12-25T18:00:24Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
+    "recent_24h_count": 1,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -19,6 +19,10 @@
       },
       {
         "name": "ETH",
+        "count": 6
+      },
+      {
+        "name": "TRX",
         "count": 5
       },
       {
@@ -26,19 +30,15 @@
         "count": 5
       },
       {
-        "name": "TRX",
-        "count": 4
-      },
-      {
         "name": "USDT",
         "count": 3
       },
       {
-        "name": "DOGE",
+        "name": "SOL",
         "count": 2
       },
       {
-        "name": "USD1",
+        "name": "DOGE",
         "count": 2
       }
     ],
@@ -82,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 50231.3,
-        "change_24h_pct": 4.09,
+        "price_usd": 49388.8,
+        "change_24h_pct": -0.38,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T11:12:59Z"
+        "updated_at": "2026-12-25T18:00:17Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1609.25,
-        "change_24h_pct": 2.91,
+        "price_usd": 1570.65,
+        "change_24h_pct": -0.05,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T11:13:00Z"
+        "updated_at": "2026-12-25T18:00:18Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3054e-06,
-        "change_24h_pct": -0.06,
+        "price_usd": 1.3142e-06,
+        "change_24h_pct": 0.15,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T11:13:01Z"
+        "updated_at": "2026-12-25T18:00:19Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2861,
-        "change_24h_pct": 0.03,
+        "price_usd": 0.2866,
+        "change_24h_pct": -0.13,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T11:13:01Z"
+        "updated_at": "2026-12-25T18:00:19Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-25T11:13:04Z",
+      "generated_at": "2026-12-25T18:00:24Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 235,
-      "matured_7d_count": 178,
-      "verdict": "已完成 235 条 24h 样本与 178 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 76.5%（均值 +1.40%），BTC 7d 胜率 47.1%（均值 -1.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_7d_count": 190,
+      "verdict": "已完成 235 条 24h 样本与 190 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.27%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 22,
-          "sample_7d": 17,
+          "sample_7d": 19,
           "trx_win_rate_24h": 59.1,
           "trx_avg_ret_24h": 0.12,
-          "trx_win_rate_7d": 76.5,
-          "trx_avg_ret_7d": 1.4,
+          "trx_win_rate_7d": 78.9,
+          "trx_avg_ret_7d": 1.43,
           "btc_win_rate_24h": 59.1,
           "btc_avg_ret_24h": 0.25,
-          "btc_win_rate_7d": 47.1,
-          "btc_avg_ret_7d": -1.25
+          "btc_win_rate_7d": 52.6,
+          "btc_avg_ret_7d": -0.27
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -149,29 +149,29 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 182,
-          "sample_7d": 135,
-          "trx_win_rate_24h": 51.1,
-          "trx_avg_ret_24h": -0.26,
-          "trx_win_rate_7d": 60.7,
-          "trx_avg_ret_7d": -1.68,
-          "btc_win_rate_24h": 52.7,
-          "btc_avg_ret_24h": -0.49,
-          "btc_win_rate_7d": 23.0,
-          "btc_avg_ret_7d": -7.36
+          "sample_7d": 144,
+          "trx_win_rate_24h": 51.6,
+          "trx_avg_ret_24h": -0.25,
+          "trx_win_rate_7d": 63.9,
+          "trx_avg_ret_7d": -1.37,
+          "btc_win_rate_24h": 53.3,
+          "btc_avg_ret_24h": -0.47,
+          "btc_win_rate_7d": 28.5,
+          "btc_avg_ret_7d": -6.19
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
           "sample_24h": 29,
-          "sample_7d": 24,
+          "sample_7d": 25,
           "trx_win_rate_24h": 20.7,
           "trx_avg_ret_24h": -0.39,
-          "trx_win_rate_7d": 16.7,
-          "trx_avg_ret_7d": -10.42,
+          "trx_win_rate_7d": 20.0,
+          "trx_avg_ret_7d": -9.93,
           "btc_win_rate_24h": 55.2,
           "btc_avg_ret_24h": 0.11,
-          "btc_win_rate_7d": 8.3,
-          "btc_avg_ret_7d": -20.91
+          "btc_win_rate_7d": 12.0,
+          "btc_avg_ret_7d": -19.76
         }
       ]
     }
@@ -220,10 +220,10 @@
         "analyzed_at": "2026-12-25T11:13:01Z"
       },
       "backtest": {
-        "btc_entry": 50226.0,
+        "btc_entry": 49462.9,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2861,
+        "trx_entry": 0.2859,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -261,10 +261,10 @@
       },
       "backtest": {
         "btc_entry": 48366.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 2.12,
         "btc_ret_7d": null,
         "trx_entry": 0.2866,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.0,
         "trx_ret_7d": null
       }
     },
@@ -299,10 +299,51 @@
       },
       "backtest": {
         "btc_entry": 48320.7,
-        "btc_ret_24h": 3.94,
+        "btc_ret_24h": 4.18,
         "btc_ret_7d": null,
         "trx_entry": 0.2858,
-        "trx_ret_24h": 0.1,
+        "trx_ret_24h": 0.03,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 38579,
+      "fingerprint": "1835f9a8ebe90728725144ff",
+      "title": "Justin Sun’s TRON Outperforms Bitcoin, Ethereum, and Solana Combined!",
+      "content": "Justin Sun’s TRON Outperforms Bitcoin, Ethereum, and Solana Combined! Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qOWstbER1YkphRXpmd3dRdHZGNXlWd2UxQlQ0U2dkV3lVZEY0dm1rTVN0TDV6dmpOTmJ1ZVg2OWNNZndzeDE1RzdxaDRXR1IyZEV1UUp4U0FoNEMx?oc=5",
+      "source_name": "Cryptonews.net",
+      "source_type": "news",
+      "published_at": "2026-12-23T16:49:42Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-25T18:00:08Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "BTC",
+          "ETH",
+          "TRX",
+          "SOL"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 BTC、ETH、TRX、SOL（综合行业动态）：Justin Sun’s TRON Outperforms Bitcoin, Ethereum, and Solana Combined!",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC/ETH/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-25T18:00:19Z"
+      },
+      "backtest": {
+        "btc_entry": 47086.2,
+        "btc_ret_24h": 2.72,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2836,
+        "trx_ret_24h": 1.06,
         "trx_ret_7d": null
       }
     },
@@ -2137,10 +2178,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2177,10 +2218,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2217,10 +2258,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2255,10 +2296,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2291,10 +2332,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2329,10 +2370,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2371,10 +2412,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2409,10 +2450,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2450,10 +2491,10 @@
       "backtest": {
         "btc_entry": 45782.2,
         "btc_ret_24h": 2.5,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 7.89,
         "trx_entry": 0.2818,
         "trx_ret_24h": 0.57,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.7
       }
     },
     {
@@ -2488,10 +2529,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2526,10 +2567,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2566,10 +2607,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2606,10 +2647,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2642,10 +2683,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2678,10 +2719,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2720,10 +2761,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2761,10 +2802,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2799,10 +2840,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2839,10 +2880,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": 10.71,
+        "btc_ret_7d": 9.03,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": 1.63
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2880,10 +2921,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -2920,10 +2961,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -2956,10 +2997,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -2996,10 +3037,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -3036,10 +3077,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -3072,10 +3113,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -3112,10 +3153,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -3152,10 +3193,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": 12.79,
+        "btc_ret_7d": 13.06,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": 1.56
+        "trx_ret_7d": 1.49
       }
     },
     {
@@ -5981,42 +6022,6 @@
         "assets": [],
         "narratives": [],
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47444.0,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.51,
-        "trx_entry": 0.2683,
-        "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.7
-      }
-    },
-    {
-      "id": 5938,
-      "fingerprint": "8b4688098385a8ac9886788b",
-      "title": "孙宇晨向梁杰财家属捐款15万美元 名人效应引热议",
-      "content": "孙宇晨向梁杰财家属捐款15万美元 名人效应引热议 中华网娱乐",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWOTdVTnhxVFFVRnh3R1F2S3dVdWRCX3pmNzNTTHpXTWxZN0pBb1FXa2NBLWVQU0lWQkl4T2h4aGg2bEwtR2dtZW8ycnVIQU5od3dvby1BZE5uUUJoUFM5SElXSXo0M21qZVh1ZFJqX0tMOUdf?oc=5",
-      "source_name": "中华网娱乐",
-      "source_type": "news",
-      "published_at": "2026-12-09T01:19:39Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐款15万美元 名人效应引热议",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-09T05:14:51Z"
