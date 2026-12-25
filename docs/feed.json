@@ -1,33 +1,33 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-25T03:41:40Z",
+    "generated_at": "2026-12-25T11:13:04Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 1,
+    "recent_24h_count": 2,
     "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 13
+        "count": 12
       },
       {
         "name": "BTC",
-        "count": 7
+        "count": 8
       },
       {
         "name": "ETH",
-        "count": 4
+        "count": 5
       },
       {
         "name": "BNB",
-        "count": 4
+        "count": 5
       },
       {
         "name": "TRX",
-        "count": 3
+        "count": 4
       },
       {
         "name": "USDT",
@@ -45,27 +45,27 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 16
+        "count": 17
       },
       {
         "name": "稳定币/支付",
-        "count": 5
+        "count": 6
       },
       {
         "name": "DeFi/生态质押",
-        "count": 5
+        "count": 6
       },
       {
         "name": "宏观/政经周期",
-        "count": 5
+        "count": 6
       },
       {
         "name": "Meme/情绪热点",
-        "count": 4
+        "count": 5
       },
       {
         "name": "AI/智能体",
-        "count": 4
+        "count": 5
       }
     ],
     "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、稳定币/支付」主线。",
@@ -74,6 +74,7 @@
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
+      "[2026-12-25] 2026 加密编年史：复盘定义 2026 的 20 条最具影响力的推文 → 防御/危机公关信号：涉及 BTC/ETH/TRX 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
       "[2026-12-21] PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励 → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
       "[2026-12-21] 昨夜今晨重要资讯（12月20日-12月21日） → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
     ],
@@ -81,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49407.0,
-        "change_24h_pct": 5.07,
+        "price_usd": 50231.3,
+        "change_24h_pct": 4.09,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T03:41:35Z"
+        "updated_at": "2026-12-25T11:12:59Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1565.83,
-        "change_24h_pct": 2.54,
+        "price_usd": 1609.25,
+        "change_24h_pct": 2.91,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T03:41:35Z"
+        "updated_at": "2026-12-25T11:13:00Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3122e-06,
-        "change_24h_pct": 0.25,
+        "price_usd": 1.3054e-06,
+        "change_24h_pct": -0.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T03:41:37Z"
+        "updated_at": "2026-12-25T11:13:01Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2859,
-        "change_24h_pct": 0.28,
+        "price_usd": 0.2861,
+        "change_24h_pct": 0.03,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T03:41:36Z"
+        "updated_at": "2026-12-25T11:13:01Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-25T03:41:40Z",
+      "generated_at": "2026-12-25T11:13:04Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 237,
-      "matured_7d_count": 163,
-      "verdict": "已完成 237 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 73.3%（均值 +1.36%），BTC 7d 胜率 40.0%（均值 -3.01%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 235,
+      "matured_7d_count": 178,
+      "verdict": "已完成 235 条 24h 样本与 178 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 76.5%（均值 +1.40%），BTC 7d 胜率 47.1%（均值 -1.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 22,
-          "sample_7d": 15,
+          "sample_7d": 17,
           "trx_win_rate_24h": 59.1,
           "trx_avg_ret_24h": 0.12,
-          "trx_win_rate_7d": 73.3,
-          "trx_avg_ret_7d": 1.36,
+          "trx_win_rate_7d": 76.5,
+          "trx_avg_ret_7d": 1.4,
           "btc_win_rate_24h": 59.1,
           "btc_avg_ret_24h": 0.25,
-          "btc_win_rate_7d": 40.0,
-          "btc_avg_ret_7d": -3.01
+          "btc_win_rate_7d": 47.1,
+          "btc_avg_ret_7d": -1.25
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -148,34 +149,125 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 182,
-          "sample_7d": 120,
+          "sample_7d": 135,
           "trx_win_rate_24h": 51.1,
           "trx_avg_ret_24h": -0.26,
-          "trx_win_rate_7d": 55.8,
-          "trx_avg_ret_7d": -2.09,
+          "trx_win_rate_7d": 60.7,
+          "trx_avg_ret_7d": -1.68,
           "btc_win_rate_24h": 52.7,
           "btc_avg_ret_24h": -0.49,
-          "btc_win_rate_7d": 13.3,
-          "btc_avg_ret_7d": -9.75
+          "btc_win_rate_7d": 23.0,
+          "btc_avg_ret_7d": -7.36
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 31,
-          "sample_7d": 26,
-          "trx_win_rate_24h": 19.4,
-          "trx_avg_ret_24h": -0.43,
-          "trx_win_rate_7d": 15.4,
-          "trx_avg_ret_7d": -10.71,
-          "btc_win_rate_24h": 51.6,
-          "btc_avg_ret_24h": 0.08,
-          "btc_win_rate_7d": 7.7,
-          "btc_avg_ret_7d": -21.35
+          "sample_24h": 29,
+          "sample_7d": 24,
+          "trx_win_rate_24h": 20.7,
+          "trx_avg_ret_24h": -0.39,
+          "trx_win_rate_7d": 16.7,
+          "trx_avg_ret_7d": -10.42,
+          "btc_win_rate_24h": 55.2,
+          "btc_avg_ret_24h": 0.11,
+          "btc_win_rate_7d": 8.3,
+          "btc_avg_ret_7d": -20.91
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 38312,
+      "fingerprint": "ae738ddf8813b2065d127242",
+      "title": "2026 加密编年史：复盘定义 2026 的 20 条最具影响力的推文",
+      "content": "作者：Changan I Biteye内容团队，XHunt运营团队 以前每逢熊市，大家总会互相安慰一句，没事，再熬一个周期。 2026 年，连说这句话的人都少了。 资本和人才纷纷涌向 AI，熟悉的项目相继转型、关停。有人把几轮牛熊积累的财富又还给了市场，有人曾经以为这辈子再也不用上班，如今却要重新准备简历。 我们总说币圈四年一个周期，可对于一个普通人而言，四年已经是很长的一段人生了。 这一年，Crypto 仍然在进步，许多曾经遥不可及的愿景，正在逐渐成为现实。真希望那些当初和我们一起畅想未来的朋友，也能看到今天的这些变化。 岁末，Biteye 从中英文 Crypto 社区各挑选了 10 条具有代表性的推文，重新梳理它们背后的故事。 我们综合考量了推文的浏览量、传播力和信息价值，也关注它引发了怎样的社区讨论，以及它在记录行业变迁、凝聚集体记忆中的意义。 希望多年以后，当我们再次翻开这份记录，还能想起那些一起讨论行情的深夜、曾经相信过的故事，以及那个努力在币圈寻找机会的自己。 🇨🇳中文区 TOP 10 1、 孙宇晨｜我的女友景甜 这大概是今年币圈和娱乐圈最意想不到的一次交集。 任谁也没想到，那个花了 456 万美元拍下巴菲特午餐、花了 620 万美元买根香蕉的孙哥 @justinsuntron｜XHunt排名：33，有一天会因为一篇万字长文《我的女友景甜》，成为全网的八卦中心。 那几天，币圈人在补景甜的感情史，娱乐圈的人在研究波场、虚拟货币和孙宇晨到底有多少钱。 入圈这么多年，可能还是头一回，身边的七大姑八大姨，和那些曾经对比特币毫无兴趣的朋友，主动找你聊起了孙哥。 推文链接： https://x.com/justinsuntron/status/2092932777612390850 2、 Pickle Cat｜十三年的牛熊生存法则 2013 年，Pickle Cat @picklecat｜XHunt排名：1759 买入了人生中的第一枚比特币。此后的十三年里，他经历过三次爆仓、钱包被盗、朋友诈骗，也送走了一批又一批曾以为能并肩作战很多年的朋友。 去年 1011 之后，熟悉的告别再次上演。他找来几位依然活跃在币圈的老朋友，聊了聊究竟什么样的人才能熬过一轮又一轮牛熊，于是有了这篇《无惧牛熊：加密生存法则》。 文章里有句话，放在今年年底读，格外有感触。 「那‘赢’到底是什么？是你赚到了钱，且在多年后的今天，还能守住这个钱。」 不知道当初带你进币圈的那个人，现在还在吗？ 推文链接： https://x.com/picklecat/status/2016059049729458207 3、 CZ｜何必东奔西走，币安全部都有 今年 8 月，CZ @cz_binance｜XHunt排名：4 只用了 12 个字，就概括了各大加密交易所一整年的产品布局。 这一年，身边炒币的朋友陆陆续续转战美股，交易所也跟着转型了。从美股代币到股票永续合约，过去需要专门开个券商账户才能交易的资产，如今打开 Cex 就能买到。 年初，美股、大宗商品等传统金融资产仅占币安永续合约交易量的 1.7%，到了 11 月，这一比例已经升至 35%。 年初，群里还有人问，炒美股用哪家券商比较好？ 到了年底，大家又在币安碰头了。 推文链接： https://x.com/cz_binance/status/2084184120046092654 4、 孙宇晨｜与 WLFI 对簿公堂 去年，孙宇晨还是特朗普家族加密事业最坚定的支持者之一，豪掷数千万美元投资 WLFI，成为项目顾问。 4 月 12 日，孙哥却发了一篇长文，控诉 WLFI 在代币合约中暗藏黑名单功能，自己成了「第一个也是最大的受害者」。 孙宇晨 @justinsuntron｜XHunt排名：33 质疑 WLFI 在代币合约中暗藏黑名单功能后，九天后，双方对簿公堂。 这场官司从春天打到了冬天，从联邦法院打到了州法院。直到 12 月 20 日，孙哥还在亲自发推辟谣，谁说我的官司打完了？ 推文链接： https://x.com/justinsuntron/status/2043235063132037268 5、 Ryan｜《Polymarket 套利圣经》 有段时间，推特上隔三差五就能刷到有人靠 Polymarket 套利，几百美元本金滚到了几十万美元。看完策略介绍，感觉自己回去让 AI 写个脚本也能干。 3 月 10 日，Ryan @MrRyanChi｜XHunt排名：5674 翻译并改写了一篇《Polymarket 套利圣经》。 开头还看得懂，YES 和 NO 加起来不到 1 美元，两边都买。再往下翻，整数规划、凸优化、Bregman 投影全出来了。 这篇文章收获了 5,214 个点赞、9,972 次收藏。 不知道这近一万个收藏夹里，有多少人和我一样，至今还停留在「等有空了好好研究一下」。 推文链接： https://x.com/MrRyanChi/status/2031292099384008810 6、 第一美少女｜170 万美元失窃疑云 今年 7 月，第一美少女 @jheioff｜XHunt排名：44784 发推称，几天没看账户，里面约 170 万美元的资产被提空了。 Gate 表示，申请人通过了活体人脸识别等多项验证。当事人随后晒出监控录像，称完成人脸验证的那一分钟，自己正抱着儿子玩，连手机都没碰。 一时间，关于 AI 换脸能否骗过交易所人脸识别的讨论，席卷了整个中文币圈。 尽管此次事件是否涉及 AI 换脸尚无定论，但在 AI 飞速发展的这一年，我们又多了一件需要操心的事。 以前存币，怕黑客偷走自己的私钥。现在，连自己的脸都得防着被偷了。 推文链接： https://x.com/jheioff/status/2074795308022964606 7、 王一石｜重读《十币称侯》 今年 2 月，王一石 @ohyishi｜XHunt排名：932 原封不动地重发了三年前写下的《十币称侯》。当年写这篇文章时，比特币的价格是 34,522 美元。 彼时，比特币即将迎来第四次减半，贝莱德也在申请现货 ETF。王一石感慨，随着越来越多的机构入场，留给普通人低价囤币的时间已经不多了。 谁又能想到，今年年底，BTC 竟从 12.6 万美元的历史高点，一路跌回了 4 万美元附近。 那些曾经在比特币突破 10 万美元时，许愿再给自己一次上车机会的朋友，如今都上车了吗？ 推文链接： https://x.com/ohyishi/status/2017829613200945157 8、 币安｜加密史上最大盗窃案 还记得 10 月 30 日那个早上吗？睡醒一觉，币安 @binancezh｜XHunt排名：1064 被盗了63.4 亿美元。 四天后，币安公布了调查结果。谁能想到，这场加密史上最大的盗窃案，竟然牵扯到一场虚假的招聘面试，连币安内部的 AI 工具都成了攻击者的跳板。 这一年，AI 编程风靡全球，越来越多的人只需要动动嘴，就能开发出一款产品。同样的便利，黑客也享受到了。 那些安稳运行了好几年、经受过多轮安全审计的协议，如今每逢一个更强的 AI 模型发布，都得重新捏一把汗。 推文链接： https://x.com/binancezh/status/2117632624651125019 9、 Cedric｜一个不靠关系的 BNB Chain 创业故事 年初，正值 BNB Chain「山东学」讨论最热闹的时候，Flap 创始人 Cedric @eth_cedric｜XHunt排名：3656 写了一篇文章，讲述一个三人黑客松团队，如何靠产品和迭代速度，一点点从巨头手里抢走市场份额。 至于同行抄袭怎么办？他的回答是，随他们抄。 当月，Flap 在 BNB Chain 发射平台的成交量占比仅为 11.5%。此后，从税币机制、分红金库到 FLAP APPS，产品更新了一轮又一轮。到了 12 月，这个数字变成了 92.7%。 一年过去了，Cedric 也用成绩兑现了文章末尾的那句话。 「你不需要认识何一。你只需要认识你的代码，和你的用户。」 推文链接： https://x.com/eth_cedric/status/2018144338316824603 10、 罗永浩｜请币安下架「罗永浩」 玩过中文 Meme 的朋友都知道，项目方做梦都想等来的两件事，正主辟谣，CZ 回复。 5 月 15 日，罗永浩差点给他们凑齐了。 发现有人拿自己的名字和头像发币后，罗永浩 @luoyonghao｜XHunt排名：4651 特意跑到推特上，客客气气地喊了声「赵总你好」，希望币安帮忙下架，以免大家上当受骗。 不到一个小时，币安钱包里的「罗永浩」就变成了三个星号。老罗看完又追问了一句，「但是头像还在啊。」 好在那天晚上，CZ 忍住了，没回。 推文链接： https://x.com/luoyonghao/status/2055266865442893927 🌍英语区 TOP 10 1、Justin Drake｜该为链上资产大迁移做准备了 以前每逢熊市，总有人开玩笑说，把比特币买好，助记词藏好，坐十年牢出来就财富自由了。 今年看来，这个办法恐怕也有风险了。 10 月 7 日，以太坊研究员 Justin Drake @drakefjustin｜XHunt排名：263 却开始呼吁整个行业进入「地堡模式」，为大规模资产迁移做准备。 今年的比特币实在有些命运多舛。ETF 持续失血，微策略开始卖币，好不容易熬到 12 月，又杀出来个量子危机，短短三天跌去了 31%。 炒了这么多年币，操心过美联储加息、美国大选、地缘战争，唯独没想到，有一天还得操心数学家和物理学家最近在研究什么。 推文链接： https://x.com/drakefjustin/status/2107837081313505768 2、Vitalik｜以太坊还需要这么多 L2 吗？ 还记得前几年，为了撸空投，我们不得不在几十条 L2 之间来回跨链的日子吗？ 今年 2 月，曾经亲手推动 Rollup 路线的 Vitalik @VitalikButerin｜XHunt排名：1 发长文反思，随着以太坊主网不断扩容、Gas 费越来越低，L2 最初承担的扩容使命已经发生了变化。 他给各大 L2 提了个建议，去隐私、AI、社交等领域，找找自己独特的价值。一个多月后，以太坊基金会也正式重新阐述了 L2 的定位。 当年困扰无数撸毛人的那个问题，终于连 V 神自己也开始琢磨了。 以太坊到底需要这么多条 L2 干什么？ 推文链接： https://x.com/VitalikButerin/status/2018711006394843585 3、Saylor｜微策略也卖币了 过去几年，每到周一，大家都习惯了等着 Saylor @saylor｜XHunt排名：25 发推，看看这个男人上周又买了多少枚比特币。 7 月 6 日，还是熟悉的推文格式，只是那个看了无数遍的「acquired（买入）」，变成了「sold（卖出）」。 还记得去年，大家最爱算是照这个速度买下去，微策略什么时候能凑够 100 万枚比特币。 最近翻了翻微策略的财报，算得最多的，倒是它账上的现金还够撑几个月。 推文链接： https://x.com/saylor/status/2074101854875656316 4、美国 SEC｜DeFi Summer 的风吹到了华尔街 2020 年的夏天，很多人第一次听说 AMM、流动性池、无常损失这几个词，都是为了弄明白一件事，在 Uniswap 上给两个币加个池子，一天到底能赚多少钱？ 六年后，这些熟悉的 DeFi 概念出现在了美国 SEC 的正式文件里。 9 月 17 日，美国 SEC @SECGov｜XHunt排名：1633 发布临时有条件豁免，允许符合要求的平台通过许可制 AMM 和流动性池交易部分代币化美股。 当年喊着要用 DeFi 颠覆华尔街的那批人，很多都已经离开了币圈。他们折腾出来的东西，倒是被华尔街看上了。 推文链接： https://x.com/SECGov/status/2100571317128888364 5、Brian｜宁可没有法案，也不要一部坏法案 过去几年，为了让美国政府给加密行业一个明确的监管框架，Coinbase 又是打官司，又是搞游说，花了不少钱。 好不容易等到《CLARITY 法案》即将迎来参议院银行委员会审议，1 月 15 日， Brian Armstrong @brian_armstrong｜XHunt排名：3 却率先站出来反对。 美股代币化、DeFi、稳定币收益，币圈好不容易发展起来的几门生意，在他看来，都可能被这份草案断了财路。 四个月后，随着争议条款陆续修改，Brian 重新站到了支持者的行列。 回想几年前，Coinbase 还在法庭上为自己能否合法经营而辩护。如今，它已经有了坐上谈判桌、参与制定游戏规则的底气。 推文链接： https://x.com/brian_armstrong/status/2011545247105355865 6、Ledger｜连冷钱包也不安全了 每次交易所出事，群里总有人苦口婆心地劝大家，买个冷钱包吧，把币放在自己手里才安心。 今年 10 月，Ledger @Ledger_Support｜XHunt排名：23155 却接连收到来自东南亚用户的资产被盗报告。 有人专门买来正品 Ledger，拆开装上窃取助记词的硬件，再通过官方授权经销商卖给用户。 想想自己第一次用冷钱包的时候，小心翼翼地抄下 24 个单词，反复核对好几遍，还得琢磨这张纸藏在哪里最安全。 结果人家在你抄的时候，也跟着抄了一份。 推文链接： https://x.com/Ledger_Support/status/2108551100613714002 7、Polymarket｜一个在浴室里诞生的商业帝国 7 月 1 日，调查记者 Whitney Webb @_whitneywebb｜XHunt排名：16139 发长文梳理了 Polymarket 的发家史。从备受争议的浴室创业故事，到硅谷顶级资本的入局，Polymarket 的崛起远比外界熟知的创业故事复杂。 今年，无论是美联储加息、中东停火，还是下一任苹果 CEO 是谁，群里只要有人问一句，底下大概率就会有人甩出一张 Polymarket 的截图。 不知不觉间，大家已经习惯了去预测市场寻找答案。 币圈喊了这么多年的 Mass Adoption，终于有了一款产品，连从未使用过加密钱包的人，都在享受它带来的价值。 推文链接： https://x.com/_whitneywebb/status/2072342309123838317 8、纽交所｜美股也要 7×24 小时交易了 以前最羡慕炒美股的朋友，每周还能踏踏实实过个周末。哪像币圈，周五晚上睡前开的多单，周六早上起来，连保证金都没了。 1 月 19 日，纽交所 @NYSE｜XHunt排名：7620 宣布正在开发代币化证券交易平台，计划支持全天候交易、稳定币入金和链上即时结算。 过去几年，每逢牛市，大家都盼着华尔街的资金能流进币圈。 如今，华尔街打算把自己的资产也搬到链上了。 推文链接： https://x.com/NYSE/status/2013263835549819097 9、Hyperliquid｜11 个人，一年赚了 9 亿美元 币圈不缺估值几十亿美元的项目，缺的是一年真能赚几十亿元人民币的项目。 4 月 13 日，Colossus @colossusmag｜XHunt排名：6228 发布了对 Hyperliquid 创始人 Jeff 的深度报道。拒绝过 1 亿美元融资，没拿过一分钱 VC 的钱，却舍得给早期用户发价值数十亿美元的空投，仅靠 11 人的团队，一年创造了 9 亿美元利润。 还记得今年 2 月美伊冲突爆发的那个周末吗？传统金融市场休市，Hyperliquid 上的原油单日成交量却从 2,100 万美元飙升至 37 亿美元。 以前总有人问，除了发币和炒币，Crypto 到底还能做什么？ 今年的 Hyperliquid，算是给这个问了很多年的问题交出了一份答卷。 推文链接： https://x.com/colossusmag/status/2043654616257077548 10、Jesse｜Base 承认押错了方向 去年还在四处推广「万物皆可发币」的 Jesse @jessepollak｜XHunt排名：10，今年亲自出来道歉了。 过去两年，他坚信链上社交能为 Crypto 带来十亿用户。从 Farcaster 到 Zora，再到饱受争议的创作者代币，Base 在社交上押下重注，却错过了预测市场、永续合约等赛道的黄金发展期。 为此，他将 Base App 交还给 Coinbase，由 Cobie 接手，Base 则全面转向交易、稳定币支付和 AI Agent。 曾经最卖力向大家推销链上社交的那个人，亲手给这场持续两年的实验画上了句号。 推文链接： https://x.com/jessepollak/status/2077427261586997745 💡 写在最后 回看这 20 条推文，我们越来越清楚地感受到，2026 年的 Crypto 正在告别一个时代。 曾经盛行的财富密码逐渐失效，行业开始回归真实的商业需求。这个过程或许是 Crypto 走向成熟的必经之路，可对于许多身处其中的人而言，付出的代价实在太大了。 希望有一天，当 Crypto 真正实现 Mass Adoption 时，那些曾经为这个行业付出过青春、财富与热情的普通人，也能分享到行业发展的成果。 如果你心中还有一条值得被记录的 2026 年推文，欢迎在评论区补充。你的经历，也是这段加密历史的一部分。 最后，愿已经离开的朋友前程似锦，愿还在坚守的朋友终有所获。 2027 年，祝我们都好。 *注：数据来源 X & @xhunt_ai 截止时间2026年12月25日",
+      "url": "https://www.panewslab.com/zh/articles/01a2acc6-e11c-723d-94c9-7baa2536a1c6",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-25T10:37:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-25T11:12:50Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "defensive",
+        "sentiment_score": 45,
+        "speech_type": "回应辟谣",
+        "assets": [
+          "BTC",
+          "ETH",
+          "TRX",
+          "WLFI",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "Meme/情绪热点",
+          "AI/智能体",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[回应辟谣] 围绕 BTC、ETH、TRX、WLFI（稳定币/支付 / Meme/情绪热点）：2026 加密编年史：复盘定义 2026 的 20 条最具影响力的推文",
+        "market_hint": "防御/危机公关信号：涉及 BTC/ETH/TRX 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-25T11:13:01Z"
+      },
+      "backtest": {
+        "btc_entry": 50226.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2861,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 38349,
+      "fingerprint": "1db67e93a720357369b4c560",
+      "title": "曾颖戳破孙宇晨‘大水理论’：自买10块大壶蹭免费水投资",
+      "content": "曾颖戳破孙宇晨‘大水理论’：自买10块大壶蹭免费水投资 微博",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JYnNVLXdiRlRpRk55ZXhEakJWMDUzQXhoWDduaERfNnNadmg5ZU5CRjA0bkNjSHJUWVdnOVY3aERFN0JzY2VTNUltQmRHM2xtcDVRcGtR?oc=5",
+      "source_name": "访谈/视频 · 微博",
+      "source_type": "youtube",
+      "published_at": "2026-12-24T15:10:39Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "adapter": "interview_index",
+        "video_id": "",
+        "has_transcript": false
+      },
+      "collected_at": "2026-12-25T11:12:58Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 曾颖戳破孙宇晨‘大水理论’：自买10块大壶蹭免费水投资",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-25T11:13:01Z"
+      },
+      "backtest": {
+        "btc_entry": 48366.1,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2866,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 37329,
       "fingerprint": "aed00161053900cc27bd570d",
@@ -207,10 +299,10 @@
       },
       "backtest": {
         "btc_entry": 48320.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 3.94,
         "btc_ret_7d": null,
         "trx_entry": 0.2858,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.1,
         "trx_ret_7d": null
       }
     },
@@ -2550,10 +2642,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2586,10 +2678,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2628,10 +2720,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2669,10 +2761,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2707,10 +2799,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2747,10 +2839,10 @@
       "backtest": {
         "btc_entry": 45366.9,
         "btc_ret_24h": 4.14,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 10.71,
         "trx_entry": 0.2815,
         "trx_ret_24h": 0.53,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.63
       }
     },
     {
@@ -2788,10 +2880,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2828,10 +2920,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2864,10 +2956,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2904,10 +2996,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2944,10 +3036,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -2980,10 +3072,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -3020,10 +3112,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -3060,10 +3152,10 @@
       "backtest": {
         "btc_entry": 44529.5,
         "btc_ret_24h": 6.06,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 12.79,
         "trx_entry": 0.2817,
         "trx_ret_24h": 0.35,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.56
       }
     },
     {
@@ -3098,10 +3190,10 @@
       "backtest": {
         "btc_entry": 44830.1,
         "btc_ret_24h": 5.4,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.16,
         "trx_entry": 0.2807,
         "trx_ret_24h": 0.82,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.82
       }
     },
     {
@@ -3139,10 +3231,10 @@
       "backtest": {
         "btc_entry": 44830.1,
         "btc_ret_24h": 5.4,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.16,
         "trx_entry": 0.2807,
         "trx_ret_24h": 0.82,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.82
       }
     },
     {
@@ -3177,10 +3269,10 @@
       "backtest": {
         "btc_entry": 44830.1,
         "btc_ret_24h": 5.4,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 11.16,
         "trx_entry": 0.2807,
         "trx_ret_24h": 0.82,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.82
       }
     },
     {
@@ -5927,82 +6019,6 @@
         "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨向梁杰财家属捐款15万美元 名人效应引热议",
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47444.0,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.51,
-        "trx_entry": 0.2683,
-        "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.7
-      }
-    },
-    {
-      "id": 5948,
-      "fingerprint": "fd7b0fc58f809e5a25e6eb41",
-      "title": "谷爱凌为梁杰财捐款111111美元，有网友好奇捐款第一名是不是孙哥。 ​",
-      "content": "谷爱凌为梁杰财捐款111111美元，有网友好奇捐款第一名是不是孙哥。 ​ 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QT3l4MkhtQ0V6R2RPOXdDNVZiNDdycm1Qc2RlN0lsTk4wcXd6Q2phb19UcE1RUVhPc1RXTU8xWG5SRlBMVEdmSG16VExuM2twcFpZT2pCd0tsMm93dW52SjdDRQ?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-09T01:07:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 谷爱凌为梁杰财捐款111111美元，有网友好奇捐款第一名是不是孙哥。 ​",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47444.0,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.51,
-        "trx_entry": 0.2683,
-        "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.7
-      }
-    },
-    {
-      "id": 5958,
-      "fingerprint": "ee89e495cccc4753bc3997dd",
-      "title": "为梁杰财捐款数已超$850万 孙宇晨谷爱凌王嘉尔刘亦菲等纷纷解囊",
-      "content": "为梁杰财捐款数已超$850万 孙宇晨谷爱凌王嘉尔刘亦菲等纷纷解囊 新西兰中文先驱网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaR2JpeXAtdmtWbDlOcGRWSkt3U05ZZWpLSmJrSmd4aWsyejhwOFZlbG1fRWFFOXJ0YzJQamt3T2E5WlkxQ2daNHo0SGlBeU5wWV90WnFoTWVvam1BWTJCMExSaE5FTVZKVWhWMk5vanl1SnRMN1hIaVZCTVNidWc?oc=5",
-      "source_name": "新西兰中文先驱网",
-      "source_type": "news",
-      "published_at": "2026-12-09T01:04:38Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 为梁杰财捐款数已超$850万 孙宇晨谷爱凌王嘉尔刘亦菲等纷纷解囊",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
         "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
