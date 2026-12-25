@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-24T23:50:32Z",
+    "generated_at": "2026-12-25T03:41:40Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -11,7 +11,7 @@
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 12
+        "count": 13
       },
       {
         "name": "BTC",
@@ -34,11 +34,11 @@
         "count": 3
       },
       {
-        "name": "USD1",
-        "count": 3
+        "name": "DOGE",
+        "count": 2
       },
       {
-        "name": "DOGE",
+        "name": "USD1",
         "count": 2
       }
     ],
@@ -49,7 +49,7 @@
       },
       {
         "name": "稳定币/支付",
-        "count": 6
+        "count": 5
       },
       {
         "name": "DeFi/生态质押",
@@ -75,47 +75,46 @@
     ],
     "risk_warnings": [
       "[2026-12-21] PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励 → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
-      "[2026-12-21] 昨夜今晨重要资讯（12月20日-12月21日） → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
-      "[2026-12-19] Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malic → 偏空/风险暴露信号：与 USD1 相关的监管或资金风险升温，建议降低杠杆并密切观察链上稳定币流向。"
+      "[2026-12-21] 昨夜今晨重要资讯（12月20日-12月21日） → 防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49342.9,
-        "change_24h_pct": 4.9,
+        "price_usd": 49407.0,
+        "change_24h_pct": 5.07,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T23:50:28Z"
+        "updated_at": "2026-12-25T03:41:35Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1564.55,
-        "change_24h_pct": 2.57,
+        "price_usd": 1565.83,
+        "change_24h_pct": 2.54,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T23:50:28Z"
+        "updated_at": "2026-12-25T03:41:35Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.3122e-06,
         "change_24h_pct": 0.25,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T23:50:29Z"
+        "updated_at": "2026-12-25T03:41:37Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2862,
-        "change_24h_pct": 0.63,
+        "price_usd": 0.2859,
+        "change_24h_pct": 0.28,
         "source": "Gate.io",
-        "updated_at": "2026-12-24T23:50:29Z"
+        "updated_at": "2026-12-25T03:41:36Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-24T23:50:32Z",
+      "generated_at": "2026-12-25T03:41:40Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 237,
-      "matured_7d_count": 164,
-      "verdict": "已完成 237 条 24h 样本与 164 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 73.3%（均值 +1.36%），BTC 7d 胜率 40.0%（均值 -3.01%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_7d_count": 163,
+      "verdict": "已完成 237 条 24h 样本与 163 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 73.3%（均值 +1.36%），BTC 7d 胜率 40.0%（均值 -3.01%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -149,15 +148,15 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 182,
-          "sample_7d": 121,
-          "trx_win_rate_24h": 50.5,
-          "trx_avg_ret_24h": -0.28,
-          "trx_win_rate_7d": 55.4,
-          "trx_avg_ret_7d": -2.19,
-          "btc_win_rate_24h": 52.2,
-          "btc_avg_ret_24h": -0.53,
-          "btc_win_rate_7d": 13.2,
-          "btc_avg_ret_7d": -9.89
+          "sample_7d": 120,
+          "trx_win_rate_24h": 51.1,
+          "trx_avg_ret_24h": -0.26,
+          "trx_win_rate_7d": 55.8,
+          "trx_avg_ret_7d": -2.09,
+          "btc_win_rate_24h": 52.7,
+          "btc_avg_ret_24h": -0.49,
+          "btc_win_rate_7d": 13.3,
+          "btc_avg_ret_7d": -9.75
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -377,6 +376,44 @@
         "btc_ret_7d": null,
         "trx_entry": 0.2787,
         "trx_ret_24h": 1.83,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 37885,
+      "fingerprint": "4d4d300189f180d82b1db13a",
+      "title": "Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert",
+      "content": "Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV20zNEdORlJZbEN0VjdIb1V3S1cxbnYyQXVZZnRfN2FVN2pQTEdSMTg2LXo3TDZLOXF5dmMzSWtJa1NKaDlzeW1Gc3hETXZKaWViVFNCdUR3bnNxRTNnSmlmSS1JU1Y2d3BWMmdkU0sxV01oUldZWHU0VkZQR3h3eFVuSnBPOGRwbV82ZGgyS08yNVk1UjA0R0ppYWlmQXc?oc=5",
+      "source_name": "CoinMarketCap",
+      "source_type": "news",
+      "published_at": "2026-12-21T20:31:46Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-25T03:41:24Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-25T03:41:37Z"
+      },
+      "backtest": {
+        "btc_entry": 45040.5,
+        "btc_ret_24h": 6.64,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2777,
+        "trx_ret_24h": 2.02,
         "trx_ret_7d": null
       }
     },
@@ -3176,10 +3213,10 @@
       "backtest": {
         "btc_entry": 44839.0,
         "btc_ret_24h": 2.01,
-        "btc_ret_7d": 10.04,
+        "btc_ret_7d": 9.75,
         "trx_entry": 0.2786,
         "trx_ret_24h": 0.9,
-        "trx_ret_7d": 2.73
+        "trx_ret_7d": 2.76
       }
     },
     {
@@ -5967,44 +6004,6 @@
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
         "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47444.0,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.51,
-        "trx_entry": 0.2683,
-        "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.7
-      }
-    },
-    {
-      "id": 10529,
-      "fingerprint": "754fd4ab69eca126e140c61c",
-      "title": "谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元",
-      "content": "谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元 QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqZ3ZOd2xGZ1JtNk1OamFOZmZFaFVMS2tJN2tfMmp6azl4YzBobWNMdHJ5V1RONW9KQVRLRmV1M1hnN0Jtd3A3TVlZU2JibEZqcWgycTZ3?oc=5",
-      "source_name": "QQ News",
-      "source_type": "news",
-      "published_at": "2026-12-08T22:06:41Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-11T09:35:32Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 谷爱凌为梁杰财捐111111美元孙宇晨捐15万 捐款总额已超825万美元",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-11T09:35:46Z"
       },
       "backtest": {
         "btc_entry": 47444.0,
