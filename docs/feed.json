@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-25T23:37:02Z",
+    "generated_at": "2026-12-26T03:39:23Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
@@ -82,40 +82,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49891.4,
-        "change_24h_pct": 1.11,
+        "price_usd": 49488.0,
+        "change_24h_pct": 0.32,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T23:36:58Z"
+        "updated_at": "2026-12-26T03:39:19Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1588.63,
-        "change_24h_pct": 1.6,
+        "price_usd": 1573.55,
+        "change_24h_pct": 0.6,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T23:36:58Z"
+        "updated_at": "2026-12-26T03:39:20Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3142e-06,
-        "change_24h_pct": 0.15,
+        "price_usd": 1.3047e-06,
+        "change_24h_pct": -0.13,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T23:36:59Z"
+        "updated_at": "2026-12-26T03:39:21Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2862,
-        "change_24h_pct": -0.03,
+        "price_usd": 0.2861,
+        "change_24h_pct": 0.06,
         "source": "Gate.io",
-        "updated_at": "2026-12-25T23:36:59Z"
+        "updated_at": "2026-12-26T03:39:20Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-25T23:37:02Z",
+      "generated_at": "2026-12-26T03:39:23Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 235,
-      "matured_7d_count": 192,
-      "verdict": "已完成 235 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 234,
+      "matured_7d_count": 195,
+      "verdict": "已完成 234 条 24h 样本与 195 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,30 +148,30 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 182,
-          "sample_7d": 146,
-          "trx_win_rate_24h": 51.6,
+          "sample_24h": 181,
+          "sample_7d": 147,
+          "trx_win_rate_24h": 51.9,
           "trx_avg_ret_24h": -0.25,
-          "trx_win_rate_7d": 64.4,
-          "trx_avg_ret_7d": -1.33,
-          "btc_win_rate_24h": 53.3,
+          "trx_win_rate_7d": 65.3,
+          "trx_avg_ret_7d": -1.2,
+          "btc_win_rate_24h": 53.6,
           "btc_avg_ret_24h": -0.47,
-          "btc_win_rate_7d": 29.5,
-          "btc_avg_ret_7d": -5.98
+          "btc_win_rate_7d": 30.6,
+          "btc_avg_ret_7d": -5.68
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
           "sample_24h": 29,
-          "sample_7d": 25,
+          "sample_7d": 27,
           "trx_win_rate_24h": 20.7,
           "trx_avg_ret_24h": -0.39,
-          "trx_win_rate_7d": 20.0,
-          "trx_avg_ret_7d": -9.93,
+          "trx_win_rate_7d": 25.9,
+          "trx_avg_ret_7d": -9.1,
           "btc_win_rate_24h": 55.2,
           "btc_avg_ret_24h": 0.11,
-          "btc_win_rate_7d": 12.0,
-          "btc_avg_ret_7d": -19.75
+          "btc_win_rate_7d": 18.5,
+          "btc_avg_ret_7d": -17.89
         }
       ]
     }
@@ -1155,6 +1155,45 @@
       }
     },
     {
+      "id": 39370,
+      "fingerprint": "efd85881dfe17525f0363131",
+      "title": "孙宇晨发文“我的女友景甜”4个月了，这次营销他赚了多少钱？-yeeyi",
+      "content": "孙宇晨发文“我的女友景甜”4个月了，这次营销他赚了多少钱？-yeeyi yeeyi",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFT1d1ektlUzBfUkMyaXByS0kxUlBEMzdtcEJjOUdqeUlTREJsT1IyZmg1YmFQQXRFd1lZbk1YWXlabEJHWWY2aW10dDFLS05pZzV5MzZ3?oc=5",
+      "source_name": "X · yeeyi",
+      "source_type": "x",
+      "published_at": "2026-12-21T01:47:45Z",
+      "language": "zh",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "x_index",
+        "query": "X 推文中文追踪"
+      },
+      "collected_at": "2026-12-26T03:39:16Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 50,
+        "speech_type": "花边/非市场",
+        "assets": [],
+        "narratives": [
+          "花边/舆论噪音"
+        ],
+        "summary": "[花边/非市场] 孙宇晨发文“我的女友景甜”4个月了，这次营销他赚了多少钱？-yeeyi",
+        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
+        "confidence": 0.8,
+        "analyzed_at": "2026-12-26T03:39:21Z"
+      },
+      "backtest": {
+        "btc_entry": 45583.1,
+        "btc_ret_24h": 0.59,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2798,
+        "trx_ret_24h": -0.64,
+        "trx_ret_7d": null
+      }
+    },
+    {
       "id": 30850,
       "fingerprint": "8a8fe3fdcc4a5239137b3a13",
       "title": "孙宇晨发文“我的女友景甜”4个月了，这次营销他赚了多少钱？",
@@ -1926,10 +1965,10 @@
       "backtest": {
         "btc_entry": 46937.4,
         "btc_ret_24h": -0.92,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.43,
         "trx_entry": 0.2824,
         "trx_ret_24h": -0.28,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.31
       }
     },
     {
@@ -1975,10 +2014,10 @@
       "backtest": {
         "btc_entry": 46937.4,
         "btc_ret_24h": -0.92,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.43,
         "trx_entry": 0.2824,
         "trx_ret_24h": -0.28,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.31
       }
     },
     {
@@ -2016,10 +2055,10 @@
       "backtest": {
         "btc_entry": 46937.4,
         "btc_ret_24h": -0.92,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.43,
         "trx_entry": 0.2824,
         "trx_ret_24h": -0.28,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.31
       }
     },
     {
@@ -2056,10 +2095,10 @@
       "backtest": {
         "btc_entry": 46937.4,
         "btc_ret_24h": -0.92,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.43,
         "trx_entry": 0.2824,
         "trx_ret_24h": -0.28,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.31
       }
     },
     {
@@ -2098,10 +2137,10 @@
       "backtest": {
         "btc_entry": 45741.9,
         "btc_ret_24h": 2.92,
-        "btc_ret_7d": 9.06,
+        "btc_ret_7d": 9.1,
         "trx_entry": 0.2811,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": 1.81
+        "trx_ret_7d": 1.85
       }
     },
     {
@@ -2138,10 +2177,10 @@
       "backtest": {
         "btc_entry": 45741.9,
         "btc_ret_24h": 2.92,
-        "btc_ret_7d": 9.06,
+        "btc_ret_7d": 9.1,
         "trx_entry": 0.2811,
         "trx_ret_24h": 0.78,
-        "trx_ret_7d": 1.81
+        "trx_ret_7d": 1.85
       }
     },
     {
@@ -5997,42 +6036,6 @@
         "trx_entry": 0.2694,
         "trx_ret_24h": 0.78,
         "trx_ret_7d": 4.97
-      }
-    },
-    {
-      "id": 5942,
-      "fingerprint": "7523aa09d25639f04dbb56d1",
-      "title": "为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊",
-      "content": "为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊 美国中文网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdjRTTy13UVR0MVY5UFpBSWlJWEZTUGpCWUZRRTZ2LW1TeWo3NmctTmZCcXk0R0UzSERfLUV5YWQ4eFVPalVSeGhLdW9pSGVfQjg5bzlhNHJVVGZpOS1xNVVPVWpVc2FyY1BQcVZtOC0?oc=5",
-      "source_name": "美国中文网",
-      "source_type": "news",
-      "published_at": "2026-12-09T01:34:16Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：为梁杰财捐款数已超$830万 孙宇晨刘亦菲等纷纷解囊",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 47444.0,
-        "btc_ret_24h": 3.07,
-        "btc_ret_7d": -5.51,
-        "trx_entry": 0.2683,
-        "trx_ret_24h": 0.97,
-        "trx_ret_7d": 4.7
       }
     }
   ]
