@@ -1,13 +1,13 @@
 # SunPulse · 孙宇晨全网言论与市场风向简报
 
-- **更新时间**：2026-12-28 01:35 (UTC+8)
+- **更新时间**：2026-12-28 07:22 (UTC+8)
 - **分析引擎**：`rule`
 - **SunPulse 情绪温度**：**50 / 100**（中性蓄势 / 观察主线）
-- **采集统计**：近 24h `0` 条 · 近 7 天 `31` 条 · 累计分析 `150` 条
+- **采集统计**：近 24h `0` 条 · 近 7 天 `32` 条 · 累计分析 `150` 条
 
 ## 一、核心市场判断
 
-> 当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、DeFi/生态质押」主线。
+> 当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、宏观/政经周期」主线。
 
 ### 前瞻看多 / 叙事催化线索
 - [2026-12-23] 2026年表现最佳的十大加密资产 → 先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。
@@ -24,18 +24,18 @@
 ## 二、高频提及标的与叙事热度
 
 - **高频标的**：`$WLFI` (12) · `$BTC` (8) · `$ETH` (6) · `$TRX` (5) · `$BNB` (5) · `$USDT` (3) · `$SOL` (2) · `$DOGE` (2)
-- **核心赛道**：`监管/法律博弈` (17) · `DeFi/生态质押` (6) · `宏观/政经周期` (6) · `花边/舆论噪音` (5) · `稳定币/支付` (5) · `Meme/情绪热点` (5)
+- **核心赛道**：`监管/法律博弈` (17) · `宏观/政经周期` (6) · `花边/舆论噪音` (5) · `稳定币/支付` (5) · `Meme/情绪热点` (5) · `DeFi/生态质押` (5)
 
 ## 二（附）、言论发布后 24h / 7d 真实涨跌幅历史回测（数据源：Gate.io）
 
-> 已完成 234 条 24h 样本与 208 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。
+> 已完成 234 条 24h 样本与 207 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。
 
 | 信号分组 | 样本 (24h/7d) | TRX +24h 胜率(均值) | TRX +7d 胜率(均值) | BTC +24h 胜率(均值) | BTC +7d 胜率(均值) |
 | --- | --- | --- | --- | --- | --- |
 | 先行看多 / 预判信号 | 22/19 | 59.1% (+0.12%) | 78.9% (+1.43%) | 59.1% (+0.25%) | 52.6% (-0.25%) |
 | 高调造势 / 亢奋极值 | 2/2 | 0.0% (-1.20%) | 50.0% (-3.88%) | 50.0% (+0.21%) | 0.0% (-12.50%) |
-| 中性生态 / 常规动态 | 181/161 | 51.9% (-0.25%) | 68.3% (-0.93%) | 53.6% (-0.47%) | 36.6% (-4.63%) |
-| 争议辟谣 / 风险防御 | 29/26 | 24.1% (-0.35%) | 26.9% (-8.91%) | 55.2% (+0.11%) | 19.2% (-17.63%) |
+| 中性生态 / 常规动态 | 182/161 | 52.2% (-0.24%) | 68.3% (-0.93%) | 53.8% (-0.45%) | 36.6% (-4.62%) |
+| 争议辟谣 / 风险防御 | 28/25 | 25.0% (-0.33%) | 28.0% (-8.70%) | 57.1% (+0.12%) | 20.0% (-17.27%) |
 
 ## 三、最新发言时间线（按时间倒序）
 
@@ -87,107 +87,107 @@
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 9. [Justin Sun escalates his legal battle over a $78.4 million sculpture](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFMwTm9MSDNVSW1tWUpYcEpxZDYxTjRFVlVyaXdwVWVzSVQwQzl2VXpJS3d4MWRpSExnaGJEanpIaE9hZjBkRktkZWY0aWwzcXhrSzA0VGdvU3FoM2NEUm1MUWMxaU9aX3FsR3dXWWltYmxGM2MtZnVRWkVUdjNPS2pzYVhucmlSb25UWDhENmVQdkJka1FnY0xnMXdaNUNWeTFhOHV4NGZDb3A3Nk5IbFA4d3lTcU9Xb1lldnRrcUZoQQ?oc=5)
+### 9. [从黑胶带到水上屋，景甜说时间会证明一切|孙宇晨|景甜|爱情|法律_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9od0hmRDdLWlBRdjQxWWtNSUt0Q1EyNXQxMkxxdzBfUWZJcGhlUHVHcm4yaFBNNThGWDByS1JwVEpCZDlwTDNIeXVLejlZSGhrYS1Lb3pyV2VaYUQxb0xwb2U2MA?oc=5)
+- **时间**：2026-12-22 23:34 (UTC+8) | **来源**：新浪网 (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
+- **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：从黑胶带到水上屋，景甜说时间会证明一切|孙宇晨|景甜|爱情|法律_新浪新闻
+- **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
+- **关联标的**：无明确单一标的
+
+### 10. [Justin Sun escalates his legal battle over a $78.4 million sculpture](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFMwTm9MSDNVSW1tWUpYcEpxZDYxTjRFVlVyaXdwVWVzSVQwQzl2VXpJS3d4MWRpSExnaGJEanpIaE9hZjBkRktkZWY0aWwzcXhrSzA0VGdvU3FoM2NEUm1MUWMxaU9aX3FsR3dXWWltYmxGM2MtZnVRWkVUdjNPS2pzYVhucmlSb25UWDhENmVQdkJka1FnY0xnMXdaNUNWeTFhOHV4NGZDb3A3Nk5IbFA4d3lTcU9Xb1lldnRrcUZoQQ?oc=5)
 - **时间**：2026-12-22 14:44 (UTC+8) | **来源**：صوت الإمارات (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun escalates his legal battle over a $78.4 million sculpture
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 10. [Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV20zNEdORlJZbEN0VjdIb1V3S1cxbnYyQXVZZnRfN2FVN2pQTEdSMTg2LXo3TDZLOXF5dmMzSWtJa1NKaDlzeW1Gc3hETXZKaWViVFNCdUR3bnNxRTNnSmlmSS1JU1Y2d3BWMmdkU0sxV01oUldZWHU0VkZQR3h3eFVuSnBPOGRwbV82ZGgyS08yNVk1UjA0R0ppYWlmQXc?oc=5)
+### 11. [Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV20zNEdORlJZbEN0VjdIb1V3S1cxbnYyQXVZZnRfN2FVN2pQTEdSMTg2LXo3TDZLOXF5dmMzSWtJa1NKaDlzeW1Gc3hETXZKaWViVFNCdUR3bnNxRTNnSmlmSS1JU1Y2d3BWMmdkU0sxV01oUldZWHU0VkZQR3h3eFVuSnBPOGRwbV82ZGgyS08yNVk1UjA0R0ppYWlmQXc?oc=5)
 - **时间**：2026-12-22 04:31 (UTC+8) | **来源**：CoinMarketCap (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun kaliforniai állami bíróság elé viszi a WLFI-pert
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 11. [Justin Sun Takes WLFI Lawsuit to California State Court](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnNMV0xMMUNjdUxzTGVkQUxQS01yZVMySHFzWWw2VERMZmFqMThVWWNPSEo1dkNhbmpnVzVUckh0aXh1NjV2NHhLWnc1TDVvSnpKNmpxTmxGX2hkNW5Zd1RUZnNSV3VCTXlZc1J6aTYwVjdWbE9hbFlzbllPbjcwODF4MDhmTDV3M1BHNnRqY2ZVdnNSa2RUUlVlYw?oc=5)
+### 12. [Justin Sun Takes WLFI Lawsuit to California State Court](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnNMV0xMMUNjdUxzTGVkQUxQS01yZVMySHFzWWw2VERMZmFqMThVWWNPSEo1dkNhbmpnVzVUckh0aXh1NjV2NHhLWnc1TDVvSnpKNmpxTmxGX2hkNW5Zd1RUZnNSV3VCTXlZc1J6aTYwVjdWbE9hbFlzbllPbjcwODF4MDhmTDV3M1BHNnRqY2ZVdnNSa2RUUlVlYw?oc=5)
 - **时间**：2026-12-22 04:31 (UTC+8) | **来源**：CoinMarketCap (`news`) | **类型**：市场动态 | **情绪**：`neutral` (41/100)
 - **要点**：[市场动态] 围绕 WLFI（监管/法律博弈）：Justin Sun Takes WLFI Lawsuit to California State Court
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 12. [Justin Sun ate a $6.2 million banana, but his Bitcoin gift was pricier](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmdpN2RDNzFCM1lQX2FvazlDVTJ1UWV5eVpGNk5hTGpSbnpVWVp0eWtQVXViR0d4N0tMb3h2bk5PU1R2ZWFleFN3WjlpSEVLd0JEazhfUjJHZllLcllhTzRTYlhRa3JjV3dhR2J4UXdsbmRmWmZ6UjBYVmF4ZEt1enpsZFBmMlR2TTVja3FteGc1eHU3SjE4dnpsVjhrQTZaVDZ3UlZHcHRncWd3dEE?oc=5)
+### 13. [Justin Sun ate a $6.2 million banana, but his Bitcoin gift was pricier](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmdpN2RDNzFCM1lQX2FvazlDVTJ1UWV5eVpGNk5hTGpSbnpVWVp0eWtQVXViR0d4N0tMb3h2bk5PU1R2ZWFleFN3WjlpSEVLd0JEazhfUjJHZllLcllhTzRTYlhRa3JjV3dhR2J4UXdsbmRmWmZ6UjBYVmF4ZEt1enpsZFBmMlR2TTVja3FteGc1eHU3SjE4dnpsVjhrQTZaVDZ3UlZHcHRncWd3dEE?oc=5)
 - **时间**：2026-12-22 01:00 (UTC+8) | **来源**：TheStreet (`news`) | **类型**：市场动态 | **情绪**：`neutral` (56/100)
 - **要点**：[市场动态] 围绕 BTC（Meme/情绪热点）：Justin Sun ate a $6.2 million banana, but his Bitcoin gift was pricier
 - **市场提示**：中性观察信号：信息聚焦 Meme/情绪热点（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 13. [Crypto billionaire Justin Sun gives $150K to family of man killed in NYC subway attack](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlQyTFMxNGdMZlp1V3JORFNxLWJKQWUxbXBieV9RQUVWS0dhUk8tb2JYZnV1ZlNnNnhtb1JmdnVyVDZXTGFhZl9RVENIcnFCX194SThXTTdpRUhLSG9qcjRZUnNfWS1zdFVyY3d4YmVLNFE0S0ZEZXNWTnJKNFBUamJ2LXJfbHpVRzE2UC1CTU55ek5VUi1FQmR5dERhaUFzREE?oc=5)
+### 14. [Crypto billionaire Justin Sun gives $150K to family of man killed in NYC subway attack](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlQyTFMxNGdMZlp1V3JORFNxLWJKQWUxbXBieV9RQUVWS0dhUk8tb2JYZnV1ZlNnNnhtb1JmdnVyVDZXTGFhZl9RVENIcnFCX194SThXTTdpRUhLSG9qcjRZUnNfWS1zdFVyY3d4YmVLNFE0S0ZEZXNWTnJKNFBUamJ2LXJfbHpVRzE2UC1CTU55ek5VUi1FQmR5dERhaUFzREE?oc=5)
 - **时间**：2026-12-21 23:53 (UTC+8) | **来源**：New Haven Register (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Crypto billionaire Justin Sun gives $150K to family of man killed in NYC subway attack
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 14. [Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit](https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/)
+### 15. [Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit](https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/)
 - **时间**：2026-12-21 21:40 (UTC+8) | **来源**：CryptoSlate (`news`) | **类型**：宏观观点 | **情绪**：`neutral` (41/100)
 - **要点**：[宏观观点] 围绕 WLFI（监管/法律博弈 / 宏观/政经周期）：Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$WLFI`
 
-### 15. [Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistake](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEtISXdCeF82bU0taE9INWljcGxnM0YweFA2VjM5STl0Mk00Z1pwbXVvdzNZSm1TbG52SHc2VnNuWExzYTRHNWJhM2IwNkR1LWhNWWppeTRNZm43TnNmSXpvd1ExbVFCSmtZQzZyQndCNlhRNDV0elFvMTMtNHRwbDBXSy1wWEV0bmhabGk2b1c?oc=5)
+### 16. [Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistake](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEtISXdCeF82bU0taE9INWljcGxnM0YweFA2VjM5STl0Mk00Z1pwbXVvdzNZSm1TbG52SHc2VnNuWExzYTRHNWJhM2IwNkR1LWhNWWppeTRNZm43TnNmSXpvd1ExbVFCSmtZQzZyQndCNlhRNDV0elFvMTMtNHRwbDBXSy1wWEV0bmhabGk2b1c?oc=5)
 - **时间**：2026-12-21 21:12 (UTC+8) | **来源**：Yahoo Finance (`news`) | **类型**：市场预判 | **情绪**：`neutral` (52/100)
 - **要点**：[市场预判] 围绕 BTC（综合行业动态）：Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistak…
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC`
 
-### 16. [WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees to Pay About ¥5.9 Million in Legal Fees](https://news.google.com/rss/articles/CBMidkFVX3lxTE93U2tFVkJ5Z3d3OGFRekxhX2ZWdHlNYzVqaXNHTFBxTTB4b256WmRzLVAyYXFjREhkRlBxM2d3Z0xuWk5fQlRHWHVJZEowMWtqQjhBcldOdTdhTGR1WmFKMEthaGk0UW9wUXZfd2Q2cFNjcU9YdlE?oc=5)
+### 17. [WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees to Pay About ¥5.9 Million in Legal Fees](https://news.google.com/rss/articles/CBMidkFVX3lxTE93U2tFVkJ5Z3d3OGFRekxhX2ZWdHlNYzVqaXNHTFBxTTB4b256WmRzLVAyYXFjREhkRlBxM2d3Z0xuWk5fQlRHWHVJZEowMWtqQjhBcldOdTdhTGR1WmFKMEthaGk0UW9wUXZfd2Q2cFNjcU9YdlE?oc=5)
 - **时间**：2026-12-21 17:35 (UTC+8) | **来源**：finance.biggo.com (`news`) | **类型**：市场动态 | **情绪**：`bullish` (61/100)
 - **要点**：[市场动态] 围绕 WLFI（综合行业动态）：WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees to Pay About ¥5.9 Million …
 - **市场提示**：偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。
 - **关联标的**：`$WLFI`
 
-### 17. [PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励](https://www.panewslab.com/zh/articles/01a297d6-d080-72e1-8951-39d741bc0e4f)
+### 18. [PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励](https://www.panewslab.com/zh/articles/01a297d6-d080-72e1-8951-39d741bc0e4f)
 - **时间**：2026-12-21 17:21 (UTC+8) | **来源**：PANews (`news`) | **类型**：回应辟谣 | **情绪**：`defensive` (45/100)
 - **要点**：[回应辟谣] 围绕 BTC、ETH、USDT、DOGE（稳定币/支付 / Meme/情绪热点）：PA日报 | 芝商所今日上线Anthropic股票期货，FLOP 测试网上线矿工区块奖励
 - **市场提示**：防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。
 - **关联标的**：`$BTC` `$ETH` `$USDT` `$DOGE` `$BNB`
 
-### 18. [USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWC1sdHBoTTBXUUZ4RU5ycC1rYllGMkVDZnRzUXZ6MmwzRElMTlFRV3NDZi1zaF80MEEtREkxVjNmcW9lQ1pMS040N0lnc2JyMUtpNGFQa0ZJVkZ1b3piNndNbVJMbmlQTm1lVS1yQm9VVldKSUVBTmtyRTRwU2NZeXltaVlraldYZ0hzMzZqUWpIbEw0?oc=5)
+### 19. [USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWC1sdHBoTTBXUUZ4RU5ycC1rYllGMkVDZnRzUXZ6MmwzRElMTlFRV3NDZi1zaF80MEEtREkxVjNmcW9lQ1pMS040N0lnc2JyMUtpNGFQa0ZJVkZ1b3piNndNbVJMbmlQTm1lVS1yQm9VVldKSUVBTmtyRTRwU2NZeXltaVlraldYZ0hzMzZqUWpIbEw0?oc=5)
 - **时间**：2026-12-21 16:28 (UTC+8) | **来源**：Yahoo Finance (`news`) | **类型**：生态发布 | **情绪**：`neutral` (52/100)
 - **要点**：[生态发布] 围绕 USD1、WLFI（稳定币/支付）：USD1 holds near $2B after Justin Sun’s exit call as WLFI’s CEO calls him a liar
 - **市场提示**：中性观察信号：信息聚焦 稳定币/支付（USD1/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$USD1` `$WLFI`
 
-### 19. [孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVldIa0VGSENYajdZanlBSk12bFRoLWxvSFo2dk5OejlwbjN6aWw4a3dFQk5zcDQ3YU9EZkZQWTNmZ2dkcGJGZkRCTG4xTjlObFBSWmRGcmxNaFBmNWY3ZUlidjJDZw?oc=5)
+### 20. [孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVldIa0VGSENYajdZanlBSk12bFRoLWxvSFo2dk5OejlwbjN6aWw4a3dFQk5zcDQ3YU9EZkZQWTNmZ2dkcGJGZkRCTG4xTjlObFBSWmRGcmxNaFBmNWY3ZUlidjJDZw?oc=5)
 - **时间**：2026-12-21 15:05 (UTC+8) | **来源**：X · TradingView (`x`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（监管/法律博弈）：孙宇晨就情感与财产纠纷再度发文，称已进入司法程序，尊重法院判决，事件到此为止
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 20. [Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVdQWFp1cE1FSllBdG1LRV9OUEdEdW1GQ3haNVA2QU9waTUzQVpvQ1hNMzhnNTZ3aHFSMVUweFZIXzJrSnBydG41Qi01dl9yeEZjc3JhVURqNmJMMW1fTk9SNGlkQ1ROQmNBTkpONlE0ZEdVUHl2NUNRb1NpRm5VWFJqNjVuU04zRjNJQ1VXV3Z5cjNRX3hfWjNNcnFoQTY5cGZIRGRSdVBrdXFOc19Mc2d5U0lNNVFU?oc=5)
+### 21. [Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVdQWFp1cE1FSllBdG1LRV9OUEdEdW1GQ3haNVA2QU9waTUzQVpvQ1hNMzhnNTZ3aHFSMVUweFZIXzJrSnBydG41Qi01dl9yeEZjc3JhVURqNmJMMW1fTk9SNGlkQ1ROQmNBTkpONlE0ZEdVUHl2NUNRb1NpRm5VWFJqNjVuU04zRjNJQ1VXV3Z5cjNRX3hfWjNNcnFoQTY5cGZIRGRSdVBrdXFOc19Mc2d5U0lNNVFU?oc=5)
 - **时间**：2026-12-21 14:18 (UTC+8) | **来源**：CryptoRank (`news`) | **类型**：回应辟谣 | **情绪**：`neutral` (41/100)
 - **要点**：[回应辟谣] 围绕 加密市场整体（监管/法律博弈）：Justin Sun Calls Lawsuit Rumors ‘Fake News’ as $45M World Liberty Battle Continues
 - **市场提示**：中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 21. [Justin Sun said he gave friends about 5,000 Bit...](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHlVVmY1SHhoTWpPeWh6TFZ0SlBNc1Jad1ROSWYwcHNzaTlUNGU2MEk5RFpLcEg5UWVjV0dQVkpLODdnZU95dTBWZzZwM3RVa0JfZWlyazIxSl9KMzZIU2hXaHlCLXM5ZVZwNnlvdXo1eVVlazZKTS04N18zaTV2c096MA?oc=5)
+### 22. [Justin Sun said he gave friends about 5,000 Bit...](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHlVVmY1SHhoTWpPeWh6TFZ0SlBNc1Jad1ROSWYwcHNzaTlUNGU2MEk5RFpLcEg5UWVjV0dQVkpLODdnZU95dTBWZzZwM3RVa0JfZWlyazIxSl9KMzZIU2hXaHlCLXM5ZVZwNnlvdXo1eVVlazZKTS04N18zaTV2c096MA?oc=5)
 - **时间**：2026-12-21 12:37 (UTC+8) | **来源**：Pluang (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun said he gave friends about 5,000 Bit...
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 22. [TRON Founder Justin Sun Reveals He Once Gave Away 5,000 Bitcoin to Friends](https://news.google.com/rss/articles/CBMifEFVX3lxTE51UFZaNGJVRGRWakJQOVFIal9kSHFrQmJzTFdDLVZUNkZGWWtMN1NCT2M2VDU0N2Y3VmlDUVFvd1YyOTBvUzB5VjZnSFNUeUhaN3lPUGhjSFVPUkJqX2txa2JDNUVWeExhX2VRRURZVWJSalhQX1d6Z3R2RnQ?oc=5)
+### 23. [TRON Founder Justin Sun Reveals He Once Gave Away 5,000 Bitcoin to Friends](https://news.google.com/rss/articles/CBMifEFVX3lxTE51UFZaNGJVRGRWakJQOVFIal9kSHFrQmJzTFdDLVZUNkZGWWtMN1NCT2M2VDU0N2Y3VmlDUVFvd1YyOTBvUzB5VjZnSFNUeUhaN3lPUGhjSFVPUkJqX2txa2JDNUVWeExhX2VRRURZVWJSalhQX1d6Z3R2RnQ?oc=5)
 - **时间**：2026-12-21 12:06 (UTC+8) | **来源**：Kriptofoni (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 BTC、TRX（综合行业动态）：TRON Founder Justin Sun Reveals He Once Gave Away 5,000 Bitcoin to Friends
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（BTC/TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：`$BTC` `$TRX`
 
-### 23. [Justin Sun secures $36.5K legal costs from World Liberty](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFVPNWV2MnF2d3oxaE84bVB0MkxUWTBxelNoY0N4SUs0WlpQMnhuR29NdTNDVlhwc20tcTNxSkl3bXdEa3VOWUw3NmhtRDMyVll0OG1GYTAtOThCVHlMdGVwVFVqVzFtaGNMLVE0WFpfU2kwd2daOTJzcWVIV3Q1VjRjZE1LVFZpbk9HN0pB?oc=5)
+### 24. [Justin Sun secures $36.5K legal costs from World Liberty](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFVPNWV2MnF2d3oxaE84bVB0MkxUWTBxelNoY0N4SUs0WlpQMnhuR29NdTNDVlhwc20tcTNxSkl3bXdEa3VOWUw3NmhtRDMyVll0OG1GYTAtOThCVHlMdGVwVFVqVzFtaGNMLVE0WFpfU2kwd2daOTJzcWVIV3Q1VjRjZE1LVFZpbk9HN0pB?oc=5)
 - **时间**：2026-12-21 11:51 (UTC+8) | **来源**：grafa.com (`news`) | **类型**：市场动态 | **情绪**：`neutral` (52/100)
 - **要点**：[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun secures $36.5K legal costs from World Liberty
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
 
-### 24. [孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15V2w5Y0NzQnlkWjh1MFBTSzVkUjVqYm11T0d2cjdrSUZjcHFmd2tITUxOWDZkZDZ3eGd4ZWRVZWhOcXRzNkc2cXhHeWo1Wk9qbE9ETmp3?oc=5)
+### 25. [孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15V2w5Y0NzQnlkWjh1MFBTSzVkUjVqYm11T0d2cjdrSUZjcHFmd2tITUxOWDZkZDZ3eGd4ZWRVZWhOcXRzNkc2cXhHeWo1Wk9qbE9ETmp3?oc=5)
 - **时间**：2026-12-21 10:47 (UTC+8) | **来源**：访谈/视频 · 微博 (`youtube`) | **类型**：人物访谈 | **情绪**：`neutral` (52/100)
 - **要点**：[人物访谈] 围绕 加密市场整体（综合行业动态）：孙宇晨近日访谈中曝光前五大重仓资产表： ​​​​
 - **市场提示**：中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。
 - **关联标的**：无明确单一标的
-
-### 25. [昨夜今晨重要资讯（12月20日-12月21日）](https://www.panewslab.com/zh/articles/01a29653-bdde-75e5-8bd0-1485c0d7d06e)
-- **时间**：2026-12-21 10:10 (UTC+8) | **来源**：PANews (`news`) | **类型**：回应辟谣 | **情绪**：`defensive` (45/100)
-- **要点**：[回应辟谣] 围绕 BTC、ETH、USDT、DOGE（稳定币/支付 / Meme/情绪热点）：昨夜今晨重要资讯（12月20日-12月21日）
-- **市场提示**：防御/危机公关信号：涉及 BTC/ETH/USDT 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。
-- **关联标的**：`$BTC` `$ETH` `$USDT` `$DOGE` `$BNB`
 
 ---
 *免责声明：本简报由 SunPulse 自动化采集并生成，仅用于信息聚合与市场情绪研究，不构成任何投资建议 (DYOR)。*
