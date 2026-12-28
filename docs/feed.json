@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-28T03:43:11Z",
+    "generated_at": "2026-12-28T12:38:10Z",
     "engine": "rule",
-    "pulse_score": 50,
+    "pulse_score": 52,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 2,
-    "recent_7d_count": 26,
+    "recent_24h_count": 3,
+    "recent_7d_count": 19,
     "top_assets": [
       {
         "name": "WLFI",
@@ -15,27 +15,27 @@
       },
       {
         "name": "BTC",
-        "count": 8
+        "count": 9
       },
       {
         "name": "ETH",
-        "count": 6
+        "count": 7
       },
       {
         "name": "TRX",
-        "count": 5
+        "count": 6
       },
       {
         "name": "BNB",
-        "count": 5
+        "count": 6
+      },
+      {
+        "name": "SOL",
+        "count": 3
       },
       {
         "name": "USDT",
         "count": 3
-      },
-      {
-        "name": "SOL",
-        "count": 2
       },
       {
         "name": "DOGE",
@@ -48,28 +48,29 @@
         "count": 16
       },
       {
-        "name": "花边/舆论噪音",
-        "count": 5
-      },
-      {
         "name": "稳定币/支付",
-        "count": 5
-      },
-      {
-        "name": "Meme/情绪热点",
-        "count": 5
-      },
-      {
-        "name": "宏观/政经周期",
-        "count": 5
+        "count": 6
       },
       {
         "name": "交易所/资金动向",
+        "count": 6
+      },
+      {
+        "name": "RWA/美股合规",
+        "count": 5
+      },
+      {
+        "name": "DeFi/生态质押",
+        "count": 5
+      },
+      {
+        "name": "花边/舆论噪音",
         "count": 5
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、花边/舆论噪音」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 52/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、稳定币/支付」主线。",
     "bullish_signals": [
+      "[2026-12-28] 加密财库大溃败：105 家上市公司，仅剩 11 家还在“买币” → 先行看多预判（情绪 84）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-23] 2026年表现最佳的十大加密资产 → 先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
     ],
@@ -82,54 +83,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48541.2,
-        "change_24h_pct": -1.5,
+        "price_usd": 48338.5,
+        "change_24h_pct": -2.94,
         "source": "Gate.io",
-        "updated_at": "2026-12-28T03:43:06Z"
+        "updated_at": "2026-12-28T12:38:03Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1562.5,
-        "change_24h_pct": -1.03,
+        "price_usd": 1535.99,
+        "change_24h_pct": -3.59,
         "source": "Gate.io",
-        "updated_at": "2026-12-28T03:43:06Z"
+        "updated_at": "2026-12-28T12:38:04Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3108e-06,
-        "change_24h_pct": 0.35,
+        "price_usd": 1.3085e-06,
+        "change_24h_pct": -0.08,
         "source": "Gate.io",
-        "updated_at": "2026-12-28T03:43:07Z"
+        "updated_at": "2026-12-28T12:38:05Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2859,
-        "change_24h_pct": -0.24,
+        "price_usd": 0.2837,
+        "change_24h_pct": -1.39,
         "source": "Gate.io",
-        "updated_at": "2026-12-28T03:43:07Z"
+        "updated_at": "2026-12-28T12:38:05Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-28T03:43:11Z",
+      "generated_at": "2026-12-28T12:38:10Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 232,
-      "matured_7d_count": 211,
-      "verdict": "已完成 232 条 24h 样本与 211 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 231,
+      "matured_7d_count": 218,
+      "verdict": "已完成 231 条 24h 样本与 218 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 80.0%（均值 +1.46%），BTC 7d 胜率 55.0%（均值 +0.09%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
           "sample_24h": 22,
-          "sample_7d": 19,
+          "sample_7d": 20,
           "trx_win_rate_24h": 59.1,
           "trx_avg_ret_24h": 0.12,
-          "trx_win_rate_7d": 78.9,
-          "trx_avg_ret_7d": 1.43,
+          "trx_win_rate_7d": 80.0,
+          "trx_avg_ret_7d": 1.46,
           "btc_win_rate_24h": 59.1,
           "btc_avg_ret_24h": 0.25,
-          "btc_win_rate_7d": 52.6,
-          "btc_avg_ret_7d": -0.25
+          "btc_win_rate_7d": 55.0,
+          "btc_avg_ret_7d": 0.09
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -149,34 +150,82 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 181,
-          "sample_7d": 165,
+          "sample_7d": 171,
           "trx_win_rate_24h": 52.5,
           "trx_avg_ret_24h": -0.24,
-          "trx_win_rate_7d": 69.7,
-          "trx_avg_ret_7d": -0.76,
+          "trx_win_rate_7d": 70.8,
+          "trx_avg_ret_7d": -0.67,
           "btc_win_rate_24h": 54.1,
           "btc_avg_ret_24h": -0.45,
-          "btc_win_rate_7d": 38.8,
-          "btc_avg_ret_7d": -4.16
+          "btc_win_rate_7d": 40.9,
+          "btc_avg_ret_7d": -3.82
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 27,
+          "sample_24h": 26,
           "sample_7d": 25,
-          "trx_win_rate_24h": 25.9,
-          "trx_avg_ret_24h": -0.31,
-          "trx_win_rate_7d": 32.0,
-          "trx_avg_ret_7d": -8.05,
-          "btc_win_rate_24h": 59.3,
-          "btc_avg_ret_24h": 0.14,
-          "btc_win_rate_7d": 24.0,
-          "btc_avg_ret_7d": -15.98
+          "trx_win_rate_24h": 26.9,
+          "trx_avg_ret_24h": -0.28,
+          "trx_win_rate_7d": 36.0,
+          "trx_avg_ret_7d": -7.42,
+          "btc_win_rate_24h": 61.5,
+          "btc_avg_ret_24h": 0.15,
+          "btc_win_rate_7d": 28.0,
+          "btc_avg_ret_7d": -14.7
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 42184,
+      "fingerprint": "b3f25b001fe2a25ab5f4472b",
+      "title": "加密财库大溃败：105 家上市公司，仅剩 11 家还在“买币”",
+      "content": "作者：Golem ，Odaily星球日报 年底仅剩11家还在买币。 2026年，加密财库（DAT）遭遇大溃败。Odaily 星球日报统计了市场上105家主流加密财库公司2026年的动向，结果如下： 至少36家加密财库上市公司在2026年至少减持过一次；其中16家完全清空了至少一种财库代币，8家明确终止原有财库战略； 全年至少有一次公开增持记录的公司有39家；截至12月，当年仍能查到公开增持记录的仅剩11家，其中9家为 BTC 财库公司，另外两家分别为 ETH 财库公司 BitMine 和 TRX 财库公司 Tron Inc.； 4家加密财库公司的上市交易计划告吹； 另有40家加密财库公司在2026年近乎“装死”，暂未查到明确的年内买卖记录。 2025年，加密行业最性感的商业模式之一，是找一家上市公司，融资、买币，再融资、再买币。彼时，华尔街愿意为上市公司资产负债表上的加密货币支付数倍溢价。 但潮水退去的速度比多数人预想得更快：2026年，曾被视作加密市场增量资金来源的 DAT 公司，开始成为威胁市场的潜在卖盘来源；曾经享受高估值溢价的财库股，如今打折也无人问津…… Odaily 注：本文统计样本包括105家加密财库公司，增持与减持公司中有14家重叠；样本不包含主要从事加密货币挖矿业务的矿企，也不包含仅将加密货币作为部分资产配置、未明确开展财库业务的上市公司。除特别说明外，数据截至2026年12月28日。 币越买越多，公司却越来越不值钱 Odaily 星球日报选取了20家具有代表性的加密财库上市公司，对比了其在2025年底和2026年底的持币数量、持币价值、公司市值和 mNAV（市值与资产净值之比）的变化。 如图，这20家加密财库上市公司中，有15家在2026年仍增持了加密资产，但其中仅6家持币价值实现增长；20家公司中仅6家市值在2026年增长，仅2家 mNAV 大于1。 作为全球最大的 BTC 财库公司，Strategy 今年依旧保持近乎每周一买的频率，BTC 持仓量从去年年底的672,500枚增至855,000枚，增幅达27.1%。 不过，Strategy 忙活一年，虽增持了18.25万枚 BTC，但所持 BTC 价值比去年年底少173亿美元，公司市值也缩水约158亿美元。 全球第二大 BTC 财库公司 Metaplanet 今年同样不好过，年内虽增持8,898枚 BTC，但持币价值缩水约30%，公司市值缩水近60%。 全球最大的 ETH 财库公司 BitMine 也是如此。今年 BitMine 的 ETH 持仓量从411万枚增至611.6万枚，增长近49%，但所持 ETH 价值从121.96亿美元降至95.39亿美元，缩水约22%。 与两家 BTC 财库公司形成对比的是，BitMine 今年实现了市值增长，从去年年底的63.72亿美元增至85.82亿美元，年内涨幅达34.7%。 对加密财库公司而言，除持币价值缩水外，另一个棘手问题是估值长期处于折价。按最基础的 mNAV 计算方式，截至12月28日，上述20家加密财库上市公司中有18家 mNAV 低于1，较去年年底多1家。 其中，Strategy 的 mNAV 从0.74降至0.67，Metaplanet 从0.96降至约0.55，全球最大的 SOL 财库公司 Forward Industries 从0.66降至0.41，Nakamoto 从0.33降至约0.26。 当然，今年也有一些表现相当不错的加密财库公司，主要集中在 HYPE、ZEC 和 TRX 三个币种上。 Hyperliquid Strategies 年内 HYPE 持仓量增长超200%，持币价值增长约724%，公司市值增长约418%。Cypherpunk 的 ZEC 持仓量增长约20%，持币价值增长约86%，公司市值增长约208%。孙宇晨支持的 Tron Inc. 年内 TRX 持仓价值仅增长约8%，公司市值却增长约144%，mNAV 从1.66升至3.73，在上述20家加密财库公司中遥遥领先。 三者跑赢其他加密财库公司，并非策略更高明，而在于“选择大于努力”。 HYPE、ZEC 和 TRX 分别是今年 Perp DEX、隐私和支付赛道的代表性标的，相关代币价格年内大幅上涨，以它们为储备的财库公司无需像 Strategy 那样担心越买越跌和融资困难。但从投资角度看，投资这些公司的收益仍未跑赢其底层储备代币。 年初拿1万美元买财库股，现在还剩多少钱？ 2025年加密财库最火热时，投资者若看好某种加密货币的未来表现，往往倾向于买入对应的加密财库股——当时美股愿意为1美元加密资产支付2美元以上。到了2026年，美股面对1美元加密资产，连折价甩卖都看不上。 那么，如果你是在2026年仍相信 DAT 叙事的“大冤种”，今年抄底这些打折的财库股，收益会如何？ Odaily 星球日报选取 BTC、ETH、TRX、HYPE、BNB、ZEC、SOL 及对应的7家加密财库公司，假设年初分别投入1万美元买入加密货币和对应财库股，期间不做任何操作，持有至12月25日，账户余额变化如下： 结果是，7家加密财库公司中有6家的股价表现跑输了对应的加密货币。即使是让投资者赚到钱的加密财库股，也没能跑赢对应的加密货币。 年初花1万美元买入 BTC 的投资者，账户里还剩5,697美元，而买入 Strategy 股票的投资者只剩4,337美元；买入 SOL 的投资者还剩4,929美元，买入 DeFi Development 股票的投资者则只剩3,980美元。 这里面的唯一例外是 Tron Inc.，年初花1万美元买入 TRX，一年只能赚了63美元，而买入 Tron Inc. 的股票则能赚3,226美元。 在亏钱方面，DAT 是加密资产的放大器，底层资产表现不佳，对应的财库股表现将更惨；在赚钱方面，DAT 是加密资产的限制器，底层资产上涨，对应的财库股表现却不及本币。 这可能与加密财库上市公司增发股票有关。 以 BitMine 为例，今年其持有的 ETH 数量增长近49%，持币价值缩水21.8%，股价从去年年底的27.15美元跌至13.7美元，投资者亏损49.54%，但 BitMine 市值反倒增长近35%。 这种看似离奇的数据表现，主要源于 BitMine 不断增发股票。过去一年，BitMine 普通股数量从约2.35亿股增至约6.26亿股，增幅达167%。虽然 BitMine 仍持续买入 ETH，但其增发股票的速度远快于买入 ETH 的速度。 谁还在买币，谁已经清仓？ 在此次统计的101家加密财库上市公司中，有44家以 BTC 为主要财库资产，12家以 ETH 为主要财库资产，两者合计占比约55.45%。 Odaily 星球日报根据这56家加密财库公司的公告、财报及 SEC 文件，对其2026年内的加密货币买卖情况进行了整理。其中有24家公司在年内卖出过储备资产，有10家公司清仓了所储备的代币。 在已统计的 BTC 买入记录中，Strategy 仍是第一大买家，年内累计买入189,448枚 BTC；其次是 Strive，扣除收购 Semler Scientific 带来的5,048枚 BTC 后，年内估算买入约31,675枚 BTC；排名第三的是 Metaplanet，年内买入8,898枚 BTC。 按上图已统计的买入量计算，Strategy 一家贡献了约八成 BTC 买盘，但同时也是今年卖出 BTC 最多的公司。 6月1日，Strategy 披露于5月26日至31日出售32枚 BTC，这是其自2022年12月以来首次公开披露出售比特币。彼时该消息引发加密市场广泛讨论与恐慌，BTC 一度跌幅超10%。 此后，Strategy 又多次进行更大规模减持。截至12月28日，其年内累计卖出6,948枚 BTC。这一数字已超过上述44家 BTC 财库公司中，除 Strategy、Strive、Twenty One Capital 和 Metaplanet 外，其余任何一家公司的最新公开持币量。 与 BTC 财库公司相比，ETH 财库公司的持币量和买盘更为集中。 根据最新公开披露的数据，上述12家 ETH 财库公司合计持有约716.87万枚 ETH。其中 BitMine 一家公司就持有约611.6万枚，占比约85.3%；剩余11家公司的 ETH 持仓总和，也只有 BitMine 的六分之一左右。 扣除估算的质押收益等因素后，BitMine 年内购入了约191万枚 ETH。剩余11家公司中，年内已统计的 ETH 买入量能达到1万枚的，仅有韩国上市公司 Parataxis Ethereum 和曾经的全球第一大 ETH 财库公司 SharpLink。 到了年底，仍有公开增持记录的加密财库公司仅剩11家，其中9家是 BTC 财库公司（Strategy、Strive、Metaplanet、Twenty One Capital、The Smarter Web Company、Capital B、Superplanet、B HODL、Bitcoin Treasury Capita），剩下两家是 ETH 财库公司 BitMine 和 TRX 财库公司 Tron Inc.。 至于2027年，DAT 还会不会是一门好生意，尚不得而知；但或许我们都会怀念2025年那个几乎每隔几天就有一家上市公司宣布要融资买币的夏天。",
+      "url": "https://www.panewslab.com/zh/articles/01a2bc14-1d35-71b3-b192-070a5e0ff3a5",
+      "source_name": "PANews",
+      "source_type": "news",
+      "published_at": "2026-12-28T11:22:00Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "PANews"
+      },
+      "collected_at": "2026-12-28T12:37:55Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 84,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "ETH",
+          "TRX",
+          "SOL",
+          "BNB"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、ETH、TRX、SOL（稳定币/支付 / RWA/美股合规）：加密财库大溃败：105 家上市公司，仅剩 11 家还在“买币”",
+        "market_hint": "先行看多预判（情绪 84）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-28T12:38:05Z"
+      },
+      "backtest": {
+        "btc_entry": 48355.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2837,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 41547,
       "fingerprint": "5227fddba937258203f1dfc4",
@@ -205,10 +254,10 @@
         "analyzed_at": "2026-12-28T03:43:07Z"
       },
       "backtest": {
-        "btc_entry": 48541.2,
+        "btc_entry": 48599.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2859,
+        "trx_entry": 0.286,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -923,10 +972,10 @@
       "backtest": {
         "btc_entry": 45159.3,
         "btc_ret_24h": 0.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.63,
         "trx_entry": 0.2788,
         "trx_ret_24h": -0.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.01
       }
     },
     {
@@ -975,10 +1024,10 @@
       "backtest": {
         "btc_entry": 45159.3,
         "btc_ret_24h": 0.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.63,
         "trx_entry": 0.2788,
         "trx_ret_24h": -0.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.01
       }
     },
     {
@@ -1016,10 +1065,10 @@
       "backtest": {
         "btc_entry": 45159.3,
         "btc_ret_24h": 0.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.63,
         "trx_entry": 0.2788,
         "trx_ret_24h": -0.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.01
       }
     },
     {
@@ -1055,10 +1104,10 @@
       "backtest": {
         "btc_entry": 45159.3,
         "btc_ret_24h": 0.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.63,
         "trx_entry": 0.2788,
         "trx_ret_24h": -0.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.01
       }
     },
     {
@@ -1093,10 +1142,10 @@
       "backtest": {
         "btc_entry": 45159.3,
         "btc_ret_24h": 0.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.63,
         "trx_entry": 0.2788,
         "trx_ret_24h": -0.04,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.01
       }
     },
     {
@@ -1129,10 +1178,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 4.42,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.71
       }
     },
     {
@@ -1168,10 +1217,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 4.42,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.71
       }
     },
     {
@@ -1204,10 +1253,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 4.42,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": null
+        "trx_ret_7d": 1.71
       }
     },
     {
@@ -1242,10 +1291,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": 5.58,
+        "btc_ret_7d": 4.42,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": 2.03
+        "trx_ret_7d": 1.71
       }
     },
     {
@@ -1294,10 +1343,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": 5.58,
+        "btc_ret_7d": 4.42,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": 2.03
+        "trx_ret_7d": 1.71
       }
     },
     {
@@ -1333,10 +1382,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -1371,10 +1420,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -1411,10 +1460,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -1449,10 +1498,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -1489,10 +1538,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -1529,10 +1578,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": 6.49,
+        "btc_ret_7d": 6.62,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": 2.18
+        "trx_ret_7d": 2.22
       }
     },
     {
@@ -5977,42 +6026,6 @@
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
         "analyzed_at": "2026-12-09T13:11:57Z"
-      },
-      "backtest": {
-        "btc_entry": 48266.7,
-        "btc_ret_24h": 0.44,
-        "btc_ret_7d": -7.65,
-        "trx_entry": 0.2694,
-        "trx_ret_24h": 0.78,
-        "trx_ret_7d": 4.97
-      }
-    },
-    {
-      "id": 5943,
-      "fingerprint": "01b93e25316124818f1015d9",
-      "title": "震惊！孙宇晨排在“梁杰财募捐榜”第一名",
-      "content": "震惊！孙宇晨排在“梁杰财募捐榜”第一名 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTMxWWpjUDQtcmNBMWdJYnhuWC1IVVFDOUhCeDA4b0o5azFHU3pLUE9jWUpsdkxWYTM4NXFlb0hIVUNHYmFLNDE4WjBESFNISkFlUGJfeFc2TlZpUDJ5MVNBYUxLWWlIdmUxMWNaVGlHOU5NSnNJNmhnT2M5cFlveEVkZkNSVnhJ?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-12-09T03:12:40Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T05:14:34Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：震惊！孙宇晨排在“梁杰财募捐榜”第一名",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T05:14:51Z"
       },
       "backtest": {
         "btc_entry": 48266.7,
