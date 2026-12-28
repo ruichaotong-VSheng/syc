@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-27T23:22:35Z",
+    "generated_at": "2026-12-28T03:43:11Z",
     "engine": "rule",
     "pulse_score": 50,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 0,
-    "recent_7d_count": 32,
+    "recent_24h_count": 2,
+    "recent_7d_count": 26,
     "top_assets": [
       {
         "name": "WLFI",
-        "count": 12
+        "count": 11
       },
       {
         "name": "BTC",
@@ -45,11 +45,7 @@
     "top_narratives": [
       {
         "name": "监管/法律博弈",
-        "count": 17
-      },
-      {
-        "name": "宏观/政经周期",
-        "count": 6
+        "count": 16
       },
       {
         "name": "花边/舆论噪音",
@@ -64,11 +60,15 @@
         "count": 5
       },
       {
-        "name": "DeFi/生态质押",
+        "name": "宏观/政经周期",
+        "count": 5
+      },
+      {
+        "name": "交易所/资金动向",
         "count": 5
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、宏观/政经周期」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 50/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 WLFI、BTC、ETH 及「监管/法律博弈、花边/舆论噪音」主线。",
     "bullish_signals": [
       "[2026-12-23] 2026年表现最佳的十大加密资产 → 先行看多预判（情绪 64）：重点锚定 稳定币/支付 与 BTC/ETH/TRX，可结合成交量与资金费率验证是否形成板块共振。",
       "[2026-12-21] WLFI Settles With Crypto Entrepreneur Justin Sun's Side, Agrees t → 偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。"
@@ -82,40 +82,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49138.0,
-        "change_24h_pct": -0.31,
+        "price_usd": 48541.2,
+        "change_24h_pct": -1.5,
         "source": "Gate.io",
-        "updated_at": "2026-12-27T23:22:30Z"
+        "updated_at": "2026-12-28T03:43:06Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1572.43,
-        "change_24h_pct": -0.24,
+        "price_usd": 1562.5,
+        "change_24h_pct": -1.03,
         "source": "Gate.io",
-        "updated_at": "2026-12-27T23:22:30Z"
+        "updated_at": "2026-12-28T03:43:06Z"
       },
       {
         "symbol": "HTX",
         "price_usd": 1.3108e-06,
-        "change_24h_pct": 0.77,
+        "change_24h_pct": 0.35,
         "source": "Gate.io",
-        "updated_at": "2026-12-27T23:22:32Z"
+        "updated_at": "2026-12-28T03:43:07Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2867,
-        "change_24h_pct": 0.27,
+        "price_usd": 0.2859,
+        "change_24h_pct": -0.24,
         "source": "Gate.io",
-        "updated_at": "2026-12-27T23:22:31Z"
+        "updated_at": "2026-12-28T03:43:07Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-27T23:22:35Z",
+      "generated_at": "2026-12-28T03:43:11Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 234,
-      "matured_7d_count": 207,
-      "verdict": "已完成 234 条 24h 样本与 207 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
+      "matured_24h_count": 232,
+      "matured_7d_count": 211,
+      "verdict": "已完成 232 条 24h 样本与 211 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 78.9%（均值 +1.43%），BTC 7d 胜率 52.6%（均值 -0.25%）； 「高调造势」组 24h TRX 均值 -1.20%（样本 2 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -148,35 +148,107 @@
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 182,
-          "sample_7d": 161,
-          "trx_win_rate_24h": 52.2,
+          "sample_24h": 181,
+          "sample_7d": 165,
+          "trx_win_rate_24h": 52.5,
           "trx_avg_ret_24h": -0.24,
-          "trx_win_rate_7d": 68.3,
-          "trx_avg_ret_7d": -0.93,
-          "btc_win_rate_24h": 53.8,
+          "trx_win_rate_7d": 69.7,
+          "trx_avg_ret_7d": -0.76,
+          "btc_win_rate_24h": 54.1,
           "btc_avg_ret_24h": -0.45,
-          "btc_win_rate_7d": 36.6,
-          "btc_avg_ret_7d": -4.62
+          "btc_win_rate_7d": 38.8,
+          "btc_avg_ret_7d": -4.16
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 28,
+          "sample_24h": 27,
           "sample_7d": 25,
-          "trx_win_rate_24h": 25.0,
-          "trx_avg_ret_24h": -0.33,
-          "trx_win_rate_7d": 28.0,
-          "trx_avg_ret_7d": -8.7,
-          "btc_win_rate_24h": 57.1,
-          "btc_avg_ret_24h": 0.12,
-          "btc_win_rate_7d": 20.0,
-          "btc_avg_ret_7d": -17.27
+          "trx_win_rate_24h": 25.9,
+          "trx_avg_ret_24h": -0.31,
+          "trx_win_rate_7d": 32.0,
+          "trx_avg_ret_7d": -8.05,
+          "btc_win_rate_24h": 59.3,
+          "btc_avg_ret_24h": 0.14,
+          "btc_win_rate_7d": 24.0,
+          "btc_avg_ret_7d": -15.98
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 41547,
+      "fingerprint": "5227fddba937258203f1dfc4",
+      "title": "孙宇晨：巴菲特给我的忠告，找老婆一定慎重",
+      "content": "孙宇晨：巴菲特给我的忠告，找老婆一定慎重 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGJFUFVHM2h6bThidHpZWThBQXBWalkxdkUxZVRnZGdSanZpUUIxLU1oNm9tckptbm5CeXoxWTRhNWpaNHRzbkdBNlYybDN6czJjZU5yMm15a3VsaFlnZXQ2ZlpEZThiek9TbWp5YTl3azJEb0hHZUhNS3pZN3JMZG5qOFJtVXdN?oc=5",
+      "source_name": "搜狐网",
+      "source_type": "news",
+      "published_at": "2026-12-28T01:04:24Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-28T03:42:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：巴菲特给我的忠告，找老婆一定慎重",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-28T03:43:07Z"
+      },
+      "backtest": {
+        "btc_entry": 48541.2,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2859,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 41546,
+      "fingerprint": "7db5e52aa1ef6039f164635d",
+      "title": "景甜在孙宇晨风波后复出，网友：断崖式衰老了！",
+      "content": "景甜在孙宇晨风波后复出，网友：断崖式衰老了！ 文学城",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SldBcV9JUXdTVEh4TGhLdERSdlloS2ZReGZrMG5vQU5zekRkdWh1NUhuT3JkZGdjeUhza1FQc1VsQUU0SDRPd1M5SWdydjhmNkd4Yy1kZHdGN3EwUFhONVNDeW55WkZSUlE?oc=5",
+      "source_name": "文学城",
+      "source_type": "news",
+      "published_at": "2026-12-27T17:28:32Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2026-12-28T03:42:52Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：景甜在孙宇晨风波后复出，网友：断崖式衰老了！",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-28T03:43:07Z"
+      },
+      "backtest": {
+        "btc_entry": 50199.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2866,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 39436,
       "fingerprint": "187dcca8e9ed901040866717",
@@ -1170,10 +1242,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.58,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.03
       }
     },
     {
@@ -1222,10 +1294,10 @@
       "backtest": {
         "btc_entry": 45977.0,
         "btc_ret_24h": -2.22,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.58,
         "trx_entry": 0.2802,
         "trx_ret_24h": -0.68,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.03
       }
     },
     {
@@ -1261,10 +1333,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -1299,10 +1371,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -1339,10 +1411,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -1377,10 +1449,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -1417,10 +1489,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -1457,10 +1529,10 @@
       "backtest": {
         "btc_entry": 45583.1,
         "btc_ret_24h": 0.59,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 6.49,
         "trx_entry": 0.2798,
         "trx_ret_24h": -0.64,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.18
       }
     },
     {
@@ -5941,78 +6013,6 @@
         "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.62,
         "analyzed_at": "2026-12-09T05:14:51Z"
-      },
-      "backtest": {
-        "btc_entry": 48266.7,
-        "btc_ret_24h": 0.44,
-        "btc_ret_7d": -7.65,
-        "trx_entry": 0.2694,
-        "trx_ret_24h": 0.78,
-        "trx_ret_7d": 4.97
-      }
-    },
-    {
-      "id": 6339,
-      "fingerprint": "b54c4d2538b68c8f85ab568d",
-      "title": "华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠",
-      "content": "华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠 香港01",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQeWdEaTZwNGU4dGVsdV96OEYxM1hELS1YejRFTHNuTEN5NEJ0Y0lVaDkwVXM4WGFPNzdtczNkT3BzLWYwWHpkT21JU0xoWXJNNVFOdy1jeTJ1c21LLU1hMXdia0YzaTFUT0UxQ0hjSkk4MzN5MUNuRFVsdjlqV1AxQURXaDVITXVTdVNNTnVuNTlRZ0NnUFNmb3k3TnZNdFdxR0N2a1pQQTlWUElhVzFJaWJmXzZ1bm0yN21Bem9MeGpmcEZSRFBud09VZjlQT0twc3Q2ekp2V1FXYTJqeHVscjh4Y3NfWDJuWmhjYUNiN1hoRGM3aXl6WFA4MHpTQzAtN2NXTEtsZ01nQzlVeFMxMk81M3RKcm4yTUxoQS1iRHprR3ZfRmxybUNXM0VzdDJhUElscFVuWkY1RTM2SF9iVi1qRWVuNXRrb3gwd040Y0RMUXY1YkNpSTI0VTgxS3JjMXBVUDFGSUwwdTBURG10NDRmU0tlUXFYbUt3NTVuMEJmTk5sWGVBT0hqS2RfeDcya2R6bFZaVWNCTE9MY1h5Sk9BU3RVMmdJN2o2OEo1Y2haTmFKZVozQw?oc=5",
-      "source_name": "香港01",
-      "source_type": "news",
-      "published_at": "2026-12-09T03:05:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T09:43:33Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：华人厨师纽约遇袭亡｜各界已捐千万善款 孙宇晨据报捐120万居冠",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T09:43:46Z"
-      },
-      "backtest": {
-        "btc_entry": 48266.7,
-        "btc_ret_24h": 0.44,
-        "btc_ret_7d": -7.65,
-        "trx_entry": 0.2694,
-        "trx_ret_24h": 0.78,
-        "trx_ret_7d": 4.97
-      }
-    },
-    {
-      "id": 6298,
-      "fingerprint": "7195881bc8da8452b9083721",
-      "title": "孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元",
-      "content": "孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元 链捕手ChainCatcher",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJM045aWwxY2lZWUhRUEM2M0RIeTd2aDVKa2pJVGZRVjFCSjY2Sjk1djZpbDlCaWR0MHgxbXZna255UGZqc2dRSGNZY0p1Zlo5a29hXzBiMA?oc=5",
-      "source_name": "链捕手ChainCatcher",
-      "source_type": "news",
-      "published_at": "2026-12-09T02:57:26Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-09T09:43:33Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：已向遇袭华裔厨师梁杰才家人捐款 15 万美元",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-09T09:43:46Z"
       },
       "backtest": {
         "btc_entry": 48266.7,
