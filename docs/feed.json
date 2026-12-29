@@ -1,21 +1,17 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-29T11:49:22Z",
+    "generated_at": "2026-12-29T19:19:33Z",
     "engine": "rule",
     "pulse_score": 54,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 12,
-    "recent_7d_count": 25,
+    "recent_24h_count": 14,
+    "recent_7d_count": 28,
     "top_assets": [
       {
         "name": "BTC",
-        "count": 10
-      },
-      {
-        "name": "TRX",
-        "count": 8
+        "count": 9
       },
       {
         "name": "ETH",
@@ -30,8 +26,12 @@
         "count": 7
       },
       {
+        "name": "TRX",
+        "count": 7
+      },
+      {
         "name": "USDT",
-        "count": 3
+        "count": 4
       },
       {
         "name": "SOL",
@@ -39,13 +39,21 @@
       },
       {
         "name": "USDD",
-        "count": 1
+        "count": 2
       }
     ],
     "top_narratives": [
       {
+        "name": "AI/智能体",
+        "count": 9
+      },
+      {
+        "name": "稳定币/支付",
+        "count": 9
+      },
+      {
         "name": "监管/法律博弈",
-        "count": 10
+        "count": 9
       },
       {
         "name": "DeFi/生态质押",
@@ -56,19 +64,11 @@
         "count": 9
       },
       {
-        "name": "稳定币/支付",
-        "count": 8
-      },
-      {
-        "name": "AI/智能体",
-        "count": 8
-      },
-      {
         "name": "Meme/情绪热点",
         "count": 6
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 54/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、TRX、ETH 及「监管/法律博弈、DeFi/生态质押」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 54/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 BTC、ETH、BNB 及「AI/智能体、稳定币/支付」主线。",
     "bullish_signals": [
       "[2026-12-29] Spark近日已销毁2亿余枚SPK，SPK质押量增至14.6亿枚 → 偏多催化信号：聚焦 DeFi/生态质押，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
       "[2026-12-28] Justin Sun's Father Is Selling $223M in Tron Stock, With One Catc → 偏多催化信号：聚焦 交易所/资金动向，留意 TRX 及波场/HTX 关联生态的联动弹性。",
@@ -83,52 +83,52 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48362.6,
-        "change_24h_pct": 0.23,
+        "price_usd": 47926.9,
+        "change_24h_pct": -1.29,
         "source": "Gate.io",
-        "updated_at": "2026-12-29T11:49:17Z"
+        "updated_at": "2026-12-29T19:19:30Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1551.01,
-        "change_24h_pct": 1.1,
+        "price_usd": 1530.78,
+        "change_24h_pct": -1.01,
         "source": "Gate.io",
-        "updated_at": "2026-12-29T11:49:17Z"
+        "updated_at": "2026-12-29T19:19:30Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3018e-06,
-        "change_24h_pct": -0.22,
+        "price_usd": 1.3035e-06,
+        "change_24h_pct": 0.53,
         "source": "Gate.io",
-        "updated_at": "2026-12-29T11:49:18Z"
+        "updated_at": "2026-12-29T19:19:31Z"
       },
       {
         "symbol": "TRX",
         "price_usd": 0.2867,
-        "change_24h_pct": 0.8,
+        "change_24h_pct": 0.91,
         "source": "Gate.io",
-        "updated_at": "2026-12-29T11:49:18Z"
+        "updated_at": "2026-12-29T19:19:31Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-29T11:49:22Z",
+      "generated_at": "2026-12-29T19:19:33Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 222,
-      "matured_7d_count": 212,
-      "verdict": "已完成 222 条 24h 样本与 212 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 81.0%（均值 +1.44%），BTC 7d 胜率 57.1%（均值 +0.44%）； 「高调造势」组 24h TRX 均值 -0.37%（样本 3 条）。",
+      "matured_24h_count": 220,
+      "matured_7d_count": 209,
+      "verdict": "已完成 220 条 24h 样本与 209 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 81.0%（均值 +1.44%），BTC 7d 胜率 57.1%（均值 +0.44%）； 「高调造势」组 24h TRX 均值 -0.40%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 22,
+          "sample_24h": 24,
           "sample_7d": 21,
-          "trx_win_rate_24h": 59.1,
-          "trx_avg_ret_24h": 0.12,
+          "trx_win_rate_24h": 62.5,
+          "trx_avg_ret_24h": 0.2,
           "trx_win_rate_7d": 81.0,
           "trx_avg_ret_7d": 1.44,
-          "btc_win_rate_24h": 59.1,
-          "btc_avg_ret_24h": 0.25,
+          "btc_win_rate_24h": 54.2,
+          "btc_avg_ret_24h": 0.15,
           "btc_win_rate_7d": 57.1,
           "btc_avg_ret_7d": 0.44
         },
@@ -138,11 +138,11 @@
           "sample_24h": 3,
           "sample_7d": 2,
           "trx_win_rate_24h": 33.3,
-          "trx_avg_ret_24h": -0.37,
+          "trx_avg_ret_24h": -0.4,
           "trx_win_rate_7d": 50.0,
           "trx_avg_ret_7d": -3.88,
           "btc_win_rate_24h": 33.3,
-          "btc_avg_ret_24h": 0.01,
+          "btc_avg_ret_24h": -0.05,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -12.5
         },
@@ -150,34 +150,110 @@
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 177,
-          "sample_7d": 170,
+          "sample_7d": 171,
           "trx_win_rate_24h": 54.2,
           "trx_avg_ret_24h": -0.23,
-          "trx_win_rate_7d": 74.7,
-          "trx_avg_ret_7d": 0.0,
+          "trx_win_rate_7d": 74.9,
+          "trx_avg_ret_7d": 0.02,
           "btc_win_rate_24h": 53.7,
           "btc_avg_ret_24h": -0.51,
-          "btc_win_rate_7d": 44.7,
-          "btc_avg_ret_7d": -2.42
+          "btc_win_rate_7d": 45.0,
+          "btc_avg_ret_7d": -2.38
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 20,
-          "sample_7d": 19,
-          "trx_win_rate_24h": 35.0,
-          "trx_avg_ret_24h": -0.26,
-          "trx_win_rate_7d": 47.4,
-          "trx_avg_ret_7d": -5.1,
-          "btc_win_rate_24h": 55.0,
-          "btc_avg_ret_24h": -0.16,
-          "btc_win_rate_7d": 36.8,
-          "btc_avg_ret_7d": -10.6
+          "sample_24h": 16,
+          "sample_7d": 15,
+          "trx_win_rate_24h": 43.8,
+          "trx_avg_ret_24h": -0.22,
+          "trx_win_rate_7d": 60.0,
+          "trx_avg_ret_7d": -2.5,
+          "btc_win_rate_24h": 43.8,
+          "btc_avg_ret_24h": -0.47,
+          "btc_win_rate_7d": 46.7,
+          "btc_avg_ret_7d": -6.11
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 43244,
+      "fingerprint": "f06730022b77dd6cc647ca8b",
+      "title": "2026 很精彩，2027 会更精彩",
+      "content": "2026 很精彩，2027 会更精彩 杀破狼 WolfyXBT: 我让 AI 总结我了眼中的 2026 主力模型 @claudeai Opus 5.6 图像生成 @ChatGPT Codex ImageGen 信息收集 @build Grok Build 视频框架 @Remotion 3D 场景 @threejs 天才提示词工程师 @wolfyxbt Link: https://x.com/wolfyxbt/status/2137765937483014584",
+      "url": "https://x.com/justinsuntron/status/2137887926231183871",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-29T12:26:16Z",
+      "language": "mixed",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-29T19:19:26Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：2026 很精彩，2027 会更精彩",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-29T19:19:31Z"
+      },
+      "backtest": {
+        "btc_entry": 48275.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2865,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 43245,
+      "fingerprint": "c547961474847c2969755c46",
+      "title": "abc conjecture. Still open. #JustinSunPrize",
+      "content": "abc conjecture. Still open. #JustinSunPrize The Justin Sun Prize: Open problem: the abc conjecture (JSP-000010), proposed by Masser and Oesterlé in 1985. For coprime positive integers a + b = c and any ε > 0, are there only a finite number of triples with c > rad(abc)^(1+ε)? Status: open, no Lean proof. #JustinSunPrize Link: https://x.com/JustinSunPrize/status/2137860248941789338",
+      "url": "https://x.com/justinsuntron/status/2137862207279161833",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-29T10:44:04Z",
+      "language": "en",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-29T19:19:26Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：abc conjecture. Still open. #JustinSunPrize",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-29T19:19:31Z"
+      },
+      "backtest": {
+        "btc_entry": 48275.7,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2865,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 42801,
       "fingerprint": "5bd521cd645d8c6a8895ca77",
@@ -206,10 +282,10 @@
         "analyzed_at": "2026-12-29T11:49:18Z"
       },
       "backtest": {
-        "btc_entry": 48367.6,
+        "btc_entry": 48275.7,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2865,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -257,10 +333,10 @@
         "analyzed_at": "2026-12-29T11:49:18Z"
       },
       "backtest": {
-        "btc_entry": 48367.6,
+        "btc_entry": 48285.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -293,10 +369,10 @@
         "analyzed_at": "2026-12-29T11:49:18Z"
       },
       "backtest": {
-        "btc_entry": 48367.6,
+        "btc_entry": 48285.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -332,10 +408,10 @@
         "analyzed_at": "2026-12-29T11:49:18Z"
       },
       "backtest": {
-        "btc_entry": 48367.6,
+        "btc_entry": 48285.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -370,10 +446,89 @@
         "analyzed_at": "2026-12-29T11:49:18Z"
       },
       "backtest": {
-        "btc_entry": 48367.6,
+        "btc_entry": 48285.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 43246,
+      "fingerprint": "0160d154c5cd8a61de4534fc",
+      "title": "USDD PSM is fully lived on @Uniswap",
+      "content": "USDD PSM is fully lived on @Uniswap Uniswap: Uniswap now routes through USDD PSM That means users can swap between USDD and USDT at a 1:1 rate with zero slippage Live in the Uniswap Web App, Wallet, and API Link: https://x.com/Uniswap/status/2137615531934933373",
+      "url": "https://x.com/justinsuntron/status/2137788867923292511",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-29T05:52:38Z",
+      "language": "en",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-29T19:19:26Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "生态发布",
+        "assets": [
+          "USDD",
+          "USDT"
+        ],
+        "narratives": [
+          "稳定币/支付"
+        ],
+        "summary": "[生态发布] 围绕 USDD、USDT（稳定币/支付）：USDD PSM is fully lived on @Uniswap",
+        "market_hint": "中性观察信号：信息聚焦 稳定币/支付（USDD/USDT），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2026-12-29T19:19:31Z"
+      },
+      "backtest": {
+        "btc_entry": 48510.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2861,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 43247,
+      "fingerprint": "77ce96e9792b3f3fc9bbacd7",
+      "title": "挺写实的",
+      "content": "挺写实的 乘平安X: 8岁的孙宇晨在校门口等妈妈送饭，等来的却是长大后的自己。 “那咱们后来……赢过吗？” 他讲了自己如何考上北大，如何白手起家，如何花了456万美元和巴菲特吃了一顿饭。 可当他说起这辈子最想再吃一次的那顿饭时，8岁的自己摸了摸口袋。 原来，这顿饭，我也请得起。 Link: https://x.com/kasper1144408/status/2137371843732644275",
+      "url": "https://x.com/justinsuntron/status/2137788089527636032",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-29T05:49:33Z",
+      "language": "mixed",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-29T19:19:26Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：挺写实的",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2026-12-29T19:19:31Z"
+      },
+      "backtest": {
+        "btc_entry": 48510.9,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2861,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -616,10 +771,10 @@
       },
       "backtest": {
         "btc_entry": 48592.3,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -1.38,
         "btc_ret_7d": null,
         "trx_entry": 0.284,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.95,
         "trx_ret_7d": null
       }
     },
@@ -656,10 +811,10 @@
       },
       "backtest": {
         "btc_entry": 48552.4,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2831,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 1.2,
         "trx_ret_7d": null
       }
     },
@@ -704,10 +859,10 @@
       },
       "backtest": {
         "btc_entry": 48552.4,
-        "btc_ret_24h": -0.38,
+        "btc_ret_24h": -0.57,
         "btc_ret_7d": null,
         "trx_entry": 0.2831,
-        "trx_ret_24h": 1.27,
+        "trx_ret_24h": 1.2,
         "trx_ret_7d": null
       }
     },
@@ -740,10 +895,10 @@
       },
       "backtest": {
         "btc_entry": 48151.9,
-        "btc_ret_24h": 0.45,
+        "btc_ret_24h": 0.28,
         "btc_ret_7d": null,
         "trx_entry": 0.2844,
-        "trx_ret_24h": 0.81,
+        "trx_ret_24h": 0.84,
         "trx_ret_7d": null
       }
     },
@@ -1186,10 +1341,10 @@
       "backtest": {
         "btc_entry": 45441.8,
         "btc_ret_24h": 3.62,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 5.46,
         "trx_entry": 0.2795,
         "trx_ret_24h": 1.47,
-        "trx_ret_7d": null
+        "trx_ret_7d": 2.58
       }
     },
     {
@@ -1222,10 +1377,10 @@
       "backtest": {
         "btc_entry": 45277.4,
         "btc_ret_24h": 4.32,
-        "btc_ret_7d": 6.83,
+        "btc_ret_7d": 6.64,
         "trx_entry": 0.2787,
         "trx_ret_24h": 1.83,
-        "trx_ret_7d": 2.87
+        "trx_ret_7d": 2.91
       }
     },
     {
@@ -5906,168 +6061,6 @@
         "trx_entry": 0.2712,
         "trx_ret_24h": -0.44,
         "trx_ret_7d": 2.73
-      }
-    },
-    {
-      "id": 8679,
-      "fingerprint": "e4ca2680e907236369954c74",
-      "title": "熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？",
-      "content": "作者：Changan | Biteye内容团队 过去一周，我用 Binance AI Pro 进行了一次交易实测。累计开仓 12 组，成交额达到初始本金的 11.4 倍，在大盘下跌10%的市场中，亏损仅占本金的 1.65%。 相比交易结果，这次体验更让我感兴趣的是，从最初的交易想法，到自动开仓、平仓，再到交易复盘和策略优化，几乎全程都可以通过与 AI 对话完成。 这次交易的灵感，其实来自孙哥的一句话。 孙哥 @justinsuntron 说，人类最大单一企业的市值，可能很难超过美国国债规模的一半。 顺着孙哥的思路，不同资产之间，会不会也存在某种相对稳定的估值比例？比如，同一赛道中，第二梯队项目的市值可能长期维持在龙头的 20%～40%。当这个比例明显偏离正常区间时，是否就意味着潜在的交易机会？ 如果能从历史数据中找到这些相对稳定的市值关系，再利用比例偏离进行交易，或许就能形成一套量化策略。 恰好，币安最近推出了新版 AI Pro，我也想借此机会验证一下这个交易想法。 于是，我决定做个实验：先让 AI 寻找不同代币之间的市值规律，再投入一笔真实资金，交给 Binance AI Pro 自动执行，看看一个交易想法能否真正变成一套可运行的自动化策略。 🌟这篇文章会完整分享这次实测的过程，包括： 如何与 AI 讨论交易想法，制定自己的量化策略 如何使用 Binance AI Pro 创建策略并部署实盘 近一周的真实交易表现，以及如何让 AI 复盘和优化策略 两个可以直接复制的提示词：每日市场报告、BTC 越跌越买策略 如果你也想尝试 AI Trading，可以先收藏这篇文章，跟着步骤搭建自己的交易策略。 1️⃣ 从交易想法到策略制定 有了交易想法后，我通常会先找 Claude、ChatGPT 等 AI 工具讨论，看看这个想法有没有值得探讨的地方。 这里有一个使用经验：尽量让 AI 多挑自己的毛病。人很容易对自己提出的交易想法产生偏爱，而 AI 有时也会顺着你的思路往下分析，越聊越觉得这个策略能赚钱。 所以，在写代码之前，可以先让 AI 找出交易逻辑中的漏洞，再通过历史数据验证自己的想法。 这次我使用的是 Claude，之前在与它讨论交易策略时，整体体验比较不错。 最初给 Claude 的指令并不复杂： 我发现不同资产之间可能存在相对稳定的市值比例，能否通过这种比例的变化寻找交易机会？帮我分析这个想法的可行性，需要哪些数据来验证，以及有哪些潜在的交易策略。先不急着写代码，我们一步步讨论。不要急着认同我的观点，也先不要写代码，我们一步步讨论。 经过几轮讨论，我决定先研究两类代币之间的市值关系： 1、同赛道项目，例如 ETH 和 SOL。这类项目受到相似的行业叙事和市场环境影响，可以通过市值比例观察彼此的强弱变化。 2、公链与其生态代币，例如 ETH 和 AAVE。随着市场热点的变化，资金可能在底层公链与生态项目之间轮动，带来相对估值的变化。 随后，我让 Claude 收集历史市值数据，并制作了一个可视化看板，方便观察不同代币之间的市值比例、历史高低点，以及当前估值处于什么位置。 如图所示，近几年 ETH 的市值最低约为 BTC 的 11%。按照最初的想法，当 ETH/BTC 市值比再次接近历史低位时，或许就存在做多 ETH、做空 BTC 的机会。 但进一步分析数据后发现，历史高低点经常被突破，仅凭市值比例很难找到合适的开仓位置。在部分交易组合中，顺势交易的表现反而更好。 于是，我继续与 Claude 讨论，最终调整了策略方向：通过过去 7 天和 30 天的价格相关性筛选代币，在走势相近的代币中做多强势币、做空弱势币。 确定交易逻辑后，就可以让 Claude 将选币条件、开仓规则、资金分配和止盈止损等内容整理成一份完整的策略指令，交给 Binance AI Pro 执行。 2️⃣ AI Pro 如何把想法变成策略 2.1、入口：别把 Binance AI 和 AI Pro 混淆 制定好交易策略后，接下来就可以交给 Binance AI Pro 执行。 需要注意的是，币安首页的 Binance AI 和 Binance AI Pro 是两个不同的产品，前者主要用于聊天和行情分析，后者才支持生成、测试和部署自动化交易策略。 AI Pro 的网页端网页入口： ai.binance.com 2.2、模型与积分：不同模型怎么选 进入网页后，可以选择 Claude、GPT、DeepSeek、GLM 等模型，并自行调整推理强度。 我的使用思路是： 讨论交易策略、梳理复杂逻辑：优先使用 Claude。 交易规则已经明确、生成代码或修改简单参数：可以尝试 DeepSeek 等积分消耗较低的模型。 AI Pro 的积分还需要留给后台运行的策略，前期能省一点，后面就能多跑一段时间。 费用方面，标准套餐每月赠送 25 万积分，付费套餐为每月 $19.99，包含 1,000 万积分，最多同时运行 10 个策略。 除了 AI 对话，策略在后台运行也会持续消耗积分，因此没必要全程使用高消耗的模型，扫描频率也可以根据策略需求灵活调整。 目前 AI Pro 不支持导入自己的 API Key。积分耗尽后，策略会自动暂停，但已有持仓和挂单不会自动处理，实盘用户需要特别留意。 2.3、提交策略：先让 AI 复述一遍 将整理好的策略指令提交给 AI Pro 后，它会先梳理交易逻辑，并针对指令中不够明确的地方主动提问，比如交易模式、资金规模、杠杆倍数和选币条件。 这里建议先让 AI 复述一遍完整的交易逻辑，重点确认开仓条件、资金分配和止盈止损是否符合自己的预期。 如果发现理解有偏差，可以直接通过对话纠正。尽量在这个阶段把交易规则敲定，避免后续反复修改代码，浪费积分。 2.4、生成流程：重点检查哪些参数 确认交易逻辑后，AI Pro 会生成一张可视化流程图，将行情获取、指标计算、信号判断、开仓和平仓等操作拆分成独立节点。 这是我比较喜欢的一个 AI Pro 的设计。以前让 AI 写交易策略，动辄就是几百行代码，没有编程基础，很难判断它写得对不对。现在可以直接顺着流程图检查交易逻辑，发现问题就在对应节点添加备注，让 AI 修改。 这一步建议重点检查四个地方：交易触发条件、开仓金额、重复下单限制和异常情况下的风控处理。确认无误后，再进入自动化测试。 2.5、开始运行：先模拟还是直接实盘 自动化测试通过后，就可以选择模拟盘或实盘运行。 对于新策略，建议先在模拟盘运行一段时间。模拟盘使用真实市场行情和虚拟资金，不会产生真实交易费用，但仍会消耗积分。 在这个阶段，除了观察策略的盈亏，还需要重点检查开仓频率、仓位大小、止盈止损是否符合预期，以及是否存在重复下单、遗漏交易信号等问题。 确认策略运行符合预期后，再考虑部署实盘。实盘需要创建或绑定独立的策略账户，设置投入资金和亏损上限，并完成资金划转。 3️⃣把 110 USDT 交给 AI，实盘跑了近一周 11 月 19 日，我向策略账户转入了 110 USDT，正式开启这次 AI 自动交易实验。 策略每隔 15 分钟扫描一次市场，从六个主流公链及 L2 代币中寻找交易机会，满足条件时自动做多强势币、做空弱势币。 那么，让 AI 自动交易近一周，结果怎么样？ 截至 11 月 25 日： 初始资金：110 USDT 累计开仓：12 组 已完整平仓：10 组 累计成交额：1,256.67 USDT 累计已实现盈亏：-1.82 USDT 虽然暂时没有实现盈利，但从行情扫描、标的筛选到开仓和平仓，整个交易流程已经实现了自动化。 而且自动化交易还有一个好处，就是可以减少情绪对交易执行的干扰，避免临时改变开仓条件、提前止盈或随意扛单。 3.1、让 AI 给自己做一次交易复盘 实盘运行近一周后，我尝试让 AI Pro 对自己的交易进行一次复盘，看看过去几天到底做了哪些交易。 只需要输入一段简单的提示词： 帮我整理过去一周的交易记录，包括每笔交易的开平仓时间、交易标的、成交价格、开仓原因和盈亏情况，并检查当前持仓是否存在异常。 从复盘结果来看，策略虽然有约 50% 的胜率，但单组亏损明显大于盈利，这可能是策略亏损的主要原因之一。 此外，AI 还发现账户中存在一笔未被当前策略管理的 NEAR 多头仓位。 除了自动交易，我们也可以让 AI 定期核对策略持仓与账户实际持仓，及时发现异常。 3.2、让 AI 根据实盘数据优化策略 找到问题后，我继续让 AI 分析：如果保持策略的核心逻辑不变，哪些参数最值得优化？ 如果你的策略已经运行了一段时间，也可以直接复制下面的提示词，让 AI Pro 为你的策略做一次诊断： 请根据过去一周的真实交易记录，对当前策略进行复盘和诊断： 1. 哪些交易组合贡献了最多的盈利和亏损？ 2. 亏损主要来自选币、开仓时机、平仓条件，还是交易手续费？ 3. 是否存在交易过于频繁、过早止盈或止损不合理的情况？ 4. 如果保持现有交易策略的核心逻辑不变，你认为最值得优化的三个参数是什么？为什么？ 请结合实际交易数据给出分析，注明数据不足的地方，不要编造数据，暂时不要修改或部署策略。 AI Pro 给出了三个建议： 1、提高开仓门槛，减少潜在利润空间较小的交易。 2、将原本 2.5% 和 6% 的止盈目标调整为更贴近实际市场波动的 0.8% 和 1.5%，或者根据价差回归程度止盈。 3、增加最短持仓时间或退出信号的二次确认机制，减少短期行情波动导致的频繁进出。 这也是我比较喜欢 AI Pro 的一个地方。过去复盘需要逐笔翻看交易记录、对照 K 线图，而且很容易带入自己的主观判断，甚至事后为一些错误的交易寻找合理的解释。 现在，只需要一段提示词，就能让 AI 从交易数据出发，分析盈亏来源、寻找策略漏洞，并给出具体的优化建议。相比自己复盘，这种方式少了一些情绪干扰，也提供了一个相对客观的第三方视角。 4️⃣除了自动交易，AI Pro 还能怎么用？ AI Pro 的功能大致可以分为两类：一类只负责分析和提醒，不会动用资金；另一类则可以按照设定规则自动交易。 在不交易的情况下，可以让它研究某个代币、定时生成市场报告、持续监控价格和链上数据，或者在满足条件时发送信号提醒。 如果需要自动执行，AI Pro 还可以创建现货定投、分批买卖、USDT 永续合约、多空对冲和仓位风控等策略。 4.1、定时生成市场报告 例如，让 AI Pro 每天固定时间整理行情： 每天北京时间早上 8 点生成一份市场报告。 内容包括： BTC、ETH 过去 24 小时的价格和成交量变化； 合约资金费率、持仓量和多空比； 当日涨跌幅最大的主流代币； 重要新闻和未来 24 小时需要关注的事件； 只生成报告，不执行交易。 4.2、执行定投或分批买入 之前一姐（@heyibinance）也晒出自己在 Binance AI Pro 中创建的两套策略，分别是「BTC 阶梯限价分批买入（79000 以内）」和「BTC 低价持续买入」。 如果你也想分批抄底，不妨尝试类似的阶梯买入策略，提前规划好资金，价格越低，买入金额越大。 在制定策略时，AI Pro 还主动提出了一些我之前没有考虑到的问题，比如当 BTC 突然下跌、一次性跌破多个买入档位时，应该如何执行买入。 这也是我认为 AI Pro 做得比较好的地方，有很多细节是最开始制定计划的时候自己想不到的。 提示词： 创建一个 BTC/USDT 现货分批买入策略，总预算为 1,000 USDT，以策略启动时的 BTC 价格为固定基准。 策略启动时：买入 100 USDT； 下跌 5%：买入 100 USDT； 下跌 10%：买入 150 USDT； 下跌 15%：买入 150 USDT； 下跌 20%：买入 200 USDT； 下跌 30%：买入 300 USDT。 每 15 分钟检查一次价格，每个档位只允许成功买入一次。如果价格同时跌破多个未成交档位，则执行对应档位的累计买入金额。 总支出（含手续费）不得超过 1,000 USDT，不使用杠杆，不自动卖出，全部档位完成后停止策略。 先生成策略并部署模拟盘。 当然，大家也可以根据自己的心理价位和资金规模，直接告诉 AI 想在哪些价格买入、每次买入多少，让 AI 制定一套适合自己的分批买入计划。 🌟 AI Trading 才刚刚开始 体验了近一周的 AI Trading 后，我越来越觉得，未来的交易可能会走向人和 AI 的协作。 过去，在推特上看到技术大佬的各种套利、量化各种操作都会像模范，奈何没有一点技术背景，即使有不错的点子，自己也无法实现。但现在，从策略制定、自动交易到复盘优化，几乎都可以通过自然语言完成。 随着 AI Trading 工具逐渐成熟，交易者之间的差距，或许将越来越取决于对市场的理解、交易想法的质量，以及驾驭 AI 的能力。 虽然这次实盘没有赚到钱，但通过 Binance AI Pro，我似乎已经提前看到了未来交易的一种可能。 See the Future.",
-      "url": "https://www.panewslab.com/zh/articles/01a25eb3-b808-76bd-a413-d827e0682a81",
-      "source_name": "PANews",
-      "source_type": "news",
-      "published_at": "2026-12-10T06:43:00Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "PANews"
-      },
-      "collected_at": "2026-12-10T09:51:54Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 71,
-        "speech_type": "市场预判",
-        "assets": [
-          "BTC",
-          "ETH",
-          "USDT",
-          "SOL",
-          "BNB"
-        ],
-        "narratives": [
-          "稳定币/支付",
-          "Meme/情绪热点",
-          "AI/智能体",
-          "RWA/美股合规",
-          "DeFi/生态质押",
-          "宏观/政经周期",
-          "交易所/资金动向"
-        ],
-        "summary": "[市场预判] 围绕 BTC、ETH、USDT、SOL（稳定币/支付 / Meme/情绪热点）：熊市实测 AI Trading：一周开仓 12 组，AI 的交易表现如何？",
-        "market_hint": "先行看多预判（情绪 71）：重点锚定 稳定币/支付 与 BTC/ETH/USDT，可结合成交量与资金费率验证是否形成板块共振。",
-        "confidence": 0.85,
-        "analyzed_at": "2026-12-10T09:52:05Z"
-      },
-      "backtest": {
-        "btc_entry": 48242.3,
-        "btc_ret_24h": -2.69,
-        "btc_ret_7d": -5.15,
-        "trx_entry": 0.2712,
-        "trx_ret_24h": -0.44,
-        "trx_ret_7d": 2.73
-      }
-    },
-    {
-      "id": 8325,
-      "fingerprint": "fddd8b069de1c3e3f5d541d1",
-      "title": "孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份",
-      "content": "PANews 12月10日消息，SEC文件显示，TRON Inc.董事长、孙宇晨的父亲Weike Sun通过其全资持有的Bravemorning Limited，于12月4日以每股1.606美元的价格，向Wanda Vision Limited、Nexus International Group Limited和Global Ayn Limited三家公司出售合计6730万股TRON Inc.普通股，交易总额约1.08亿美元。此次交易完成后，Bravemorning仍持有2.83亿股TRON Inc.股票。",
-      "url": "https://www.panewslab.com/zh/articles/01a25e69-89f5-7758-93e9-c6cdf0183f81",
-      "source_name": "PANews",
-      "source_type": "news",
-      "published_at": "2026-12-10T05:25:04Z",
-      "language": "mixed",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "PANews"
-      },
-      "collected_at": "2026-12-10T05:29:55Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "TRX"
-        ],
-        "narratives": [
-          "监管/法律博弈"
-        ],
-        "summary": "[市场动态] 围绕 TRX（监管/法律博弈）：孙宇晨父亲Weike Sun关联公司出售约1.08亿美元TRON Inc.股份",
-        "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.78,
-        "analyzed_at": "2026-12-10T05:30:06Z"
-      },
-      "backtest": {
-        "btc_entry": 48481.1,
-        "btc_ret_24h": -4.5,
-        "btc_ret_7d": -6.71,
-        "trx_entry": 0.2715,
-        "trx_ret_24h": -0.85,
-        "trx_ret_7d": 2.84
-      }
-    },
-    {
-      "id": 8400,
-      "fingerprint": "57422d7f7fe68043a0dd461a",
-      "title": "孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段",
-      "content": "孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段 文学城",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTEFxM282RmVfMkpXelE0YmlFbmJWNUNOYjVzaVhnXzZWTW5uRUJVNFUtd1N0MFZwcy1rdmMwTWI5Znh4Z1EwbGZZbXNhOU16NVRzd1cxRkJMSnZmTDVEVEgxR2k?oc=5",
-      "source_name": "文学城",
-      "source_type": "news",
-      "published_at": "2026-12-10T04:16:20Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-10T09:51:52Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨成为梁杰财募捐榜首，竞捐也成了博曝光度的手段",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-10T09:52:05Z"
-      },
-      "backtest": {
-        "btc_entry": 48481.1,
-        "btc_ret_24h": -4.5,
-        "btc_ret_7d": -6.71,
-        "trx_entry": 0.2715,
-        "trx_ret_24h": -0.85,
-        "trx_ret_7d": 2.84
-      }
-    },
-    {
-      "id": 8047,
-      "fingerprint": "b8df23f3105e07e9010c12e8",
-      "title": "孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元",
-      "content": "孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元 CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NVFkaVpkQWp6UU9Ibkd5REw5X2c4Sm9mYWNkNFg4eERSWFZEampPaVgzVmN6OTBIaU8yRnJ4ZERhYndqZHBCT0FzNGlUWlNiUnJoOGJmQ3VFcmR1?oc=5",
-      "source_name": "CryptoRank",
-      "source_type": "news",
-      "published_at": "2026-12-10T03:01:51Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-10T05:29:53Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨通过律师向遇害华裔厨师梁杰才捐款 15 万美元",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-10T05:30:06Z"
-      },
-      "backtest": {
-        "btc_entry": 48481.1,
-        "btc_ret_24h": -4.5,
-        "btc_ret_7d": -6.71,
-        "trx_entry": 0.2715,
-        "trx_ret_24h": -0.85,
-        "trx_ret_7d": 2.84
       }
     }
   ]
