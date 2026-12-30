@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-30T11:25:01Z",
+    "generated_at": "2026-12-30T18:49:51Z",
     "engine": "rule",
     "pulse_score": 54,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 5,
-    "recent_7d_count": 29,
+    "recent_24h_count": 4,
+    "recent_7d_count": 28,
     "top_assets": [
       {
         "name": "TRX",
@@ -82,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 48923.8,
-        "change_24h_pct": 1.36,
+        "price_usd": 48404.5,
+        "change_24h_pct": 1.12,
         "source": "Gate.io",
-        "updated_at": "2026-12-30T11:24:56Z"
+        "updated_at": "2026-12-30T18:49:48Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1586.8,
-        "change_24h_pct": 2.43,
+        "price_usd": 1561.01,
+        "change_24h_pct": 2.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-30T11:24:56Z"
+        "updated_at": "2026-12-30T18:49:48Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3052e-06,
-        "change_24h_pct": 0.01,
+        "price_usd": 1.3067e-06,
+        "change_24h_pct": 0.0,
         "source": "Gate.io",
-        "updated_at": "2026-12-30T11:24:58Z"
+        "updated_at": "2026-12-30T18:49:49Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.286,
-        "change_24h_pct": -0.03,
+        "price_usd": 0.2862,
+        "change_24h_pct": -0.1,
         "source": "Gate.io",
-        "updated_at": "2026-12-30T11:24:57Z"
+        "updated_at": "2026-12-30T18:49:49Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-30T11:25:01Z",
+      "generated_at": "2026-12-30T18:49:51Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
       "matured_24h_count": 229,
       "matured_7d_count": 208,
-      "verdict": "已完成 229 条 24h 样本与 208 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 81.8%（均值 +1.41%），BTC 7d 胜率 59.1%（均值 +0.58%）； 「高调造势」组 24h TRX 均值 -0.40%（样本 3 条）。",
+      "verdict": "已完成 229 条 24h 样本与 208 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 82.6%（均值 +1.41%），BTC 7d 胜率 60.9%（均值 +1.10%）； 「高调造势」组 24h TRX 均值 -0.40%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 27,
-          "sample_7d": 22,
-          "trx_win_rate_24h": 59.3,
-          "trx_avg_ret_24h": 0.19,
-          "trx_win_rate_7d": 81.8,
+          "sample_24h": 28,
+          "sample_7d": 23,
+          "trx_win_rate_24h": 60.7,
+          "trx_avg_ret_24h": 0.2,
+          "trx_win_rate_7d": 82.6,
           "trx_avg_ret_7d": 1.41,
-          "btc_win_rate_24h": 55.6,
-          "btc_avg_ret_24h": 0.11,
-          "btc_win_rate_7d": 59.1,
-          "btc_avg_ret_7d": 0.58
+          "btc_win_rate_24h": 57.1,
+          "btc_avg_ret_24h": 0.31,
+          "btc_win_rate_7d": 60.9,
+          "btc_avg_ret_7d": 1.1
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -150,28 +150,28 @@
           "description": "常规生态建设、合作与中性行业观点",
           "sample_24h": 183,
           "sample_7d": 170,
-          "trx_win_rate_24h": 53.0,
-          "trx_avg_ret_24h": -0.21,
-          "trx_win_rate_7d": 76.5,
-          "trx_avg_ret_7d": 0.26,
-          "btc_win_rate_24h": 55.2,
-          "btc_avg_ret_24h": -0.48,
-          "btc_win_rate_7d": 46.5,
-          "btc_avg_ret_7d": -1.94
+          "trx_win_rate_24h": 55.2,
+          "trx_avg_ret_24h": -0.19,
+          "trx_win_rate_7d": 77.6,
+          "trx_avg_ret_7d": 0.44,
+          "btc_win_rate_24h": 56.3,
+          "btc_avg_ret_24h": -0.43,
+          "btc_win_rate_7d": 47.1,
+          "btc_avg_ret_7d": -1.67
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 16,
-          "sample_7d": 14,
-          "trx_win_rate_24h": 43.8,
-          "trx_avg_ret_24h": -0.22,
-          "trx_win_rate_7d": 64.3,
-          "trx_avg_ret_7d": -1.77,
-          "btc_win_rate_24h": 43.8,
-          "btc_avg_ret_24h": -0.48,
-          "btc_win_rate_7d": 50.0,
-          "btc_avg_ret_7d": -4.84
+          "sample_24h": 15,
+          "sample_7d": 13,
+          "trx_win_rate_24h": 46.7,
+          "trx_avg_ret_24h": -0.16,
+          "trx_win_rate_7d": 69.2,
+          "trx_avg_ret_7d": -0.99,
+          "btc_win_rate_24h": 46.7,
+          "btc_avg_ret_24h": -0.26,
+          "btc_win_rate_7d": 53.8,
+          "btc_avg_ret_7d": -3.46
         }
       ]
     }
@@ -210,10 +210,10 @@
         "analyzed_at": "2026-12-30T11:24:58Z"
       },
       "backtest": {
-        "btc_entry": 48920.1,
+        "btc_entry": 48890.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.286,
+        "trx_entry": 0.2867,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -247,10 +247,10 @@
         "analyzed_at": "2026-12-30T11:24:58Z"
       },
       "backtest": {
-        "btc_entry": 48920.1,
+        "btc_entry": 48890.4,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.286,
+        "trx_entry": 0.2867,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -368,10 +368,10 @@
       },
       "backtest": {
         "btc_entry": 48275.7,
-        "btc_ret_24h": null,
+        "btc_ret_24h": 1.27,
         "btc_ret_7d": null,
         "trx_entry": 0.2865,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.07,
         "trx_ret_7d": null
       }
     },
@@ -405,10 +405,10 @@
       },
       "backtest": {
         "btc_entry": 48275.7,
-        "btc_ret_24h": 1.33,
+        "btc_ret_24h": 1.27,
         "btc_ret_7d": null,
         "trx_entry": 0.2865,
-        "trx_ret_24h": -0.17,
+        "trx_ret_24h": 0.07,
         "trx_ret_7d": null
       }
     },
@@ -441,10 +441,10 @@
       },
       "backtest": {
         "btc_entry": 48275.7,
-        "btc_ret_24h": 1.33,
+        "btc_ret_24h": 1.27,
         "btc_ret_7d": null,
         "trx_entry": 0.2865,
-        "trx_ret_24h": -0.17,
+        "trx_ret_24h": 0.07,
         "trx_ret_7d": null
       }
     },
@@ -492,7 +492,7 @@
       },
       "backtest": {
         "btc_entry": 48285.4,
-        "btc_ret_24h": 1.31,
+        "btc_ret_24h": 0.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
         "trx_ret_24h": -0.28,
@@ -528,7 +528,7 @@
       },
       "backtest": {
         "btc_entry": 48285.4,
-        "btc_ret_24h": 1.31,
+        "btc_ret_24h": 0.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
         "trx_ret_24h": -0.28,
@@ -567,7 +567,7 @@
       },
       "backtest": {
         "btc_entry": 48285.4,
-        "btc_ret_24h": 1.31,
+        "btc_ret_24h": 0.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
         "trx_ret_24h": -0.28,
@@ -605,7 +605,7 @@
       },
       "backtest": {
         "btc_entry": 48285.4,
-        "btc_ret_24h": 1.31,
+        "btc_ret_24h": 0.8,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
         "trx_ret_24h": -0.28,
@@ -1334,10 +1334,10 @@
       "backtest": {
         "btc_entry": 47086.2,
         "btc_ret_24h": 2.72,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 2.79,
         "trx_entry": 0.2836,
         "trx_ret_24h": 1.06,
-        "trx_ret_7d": null
+        "trx_ret_7d": 0.92
       }
     },
     {
@@ -1387,7 +1387,7 @@
       "backtest": {
         "btc_entry": 47235.2,
         "btc_ret_24h": 2.3,
-        "btc_ret_7d": 3.57,
+        "btc_ret_7d": 3.04,
         "trx_entry": 0.2838,
         "trx_ret_24h": 0.7,
         "trx_ret_7d": 0.78
@@ -4036,6 +4036,44 @@
       }
     },
     {
+      "id": 44179,
+      "fingerprint": "63e0e323157e2861ce0e0d9b",
+      "title": "孙宇晨：市场过度放大 AI 与加密冲突，AI 加区块链才是未来",
+      "content": "孙宇晨：市场过度放大 AI 与加密冲突，AI 加区块链才是未来 CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52dmdlOTZLQzZmQkhSUmhrWW04X09fbG02Q19BVE5xOGFyTGRRMGlXajZLd0daXy0zNk5qZ3hjT0xCZC1EcjlFVm1vOWxTU2lwU09yLTdyUmU?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2026-12-18T08:00:00Z",
+      "language": "zh",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 市场观点专题"
+      },
+      "collected_at": "2026-12-30T18:49:13Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场预判",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场预判] 围绕 加密市场整体（AI/智能体）：孙宇晨：市场过度放大 AI 与加密冲突，AI 加区块链才是未来",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-30T18:49:49Z"
+      },
+      "backtest": {
+        "btc_entry": 44529.5,
+        "btc_ret_24h": 6.06,
+        "btc_ret_7d": 13.06,
+        "trx_entry": 0.2817,
+        "trx_ret_24h": 0.35,
+        "trx_ret_7d": 1.49
+      }
+    },
+    {
       "id": 27519,
       "fingerprint": "2ffafb0d10fca39b1b9b173d",
       "title": "“如果我把加密货币卖了，拿这钱买什么呢？” 12 月 17 日，孙宇晨做客《When Shift Happens》播客…｜长桥证券",
@@ -5527,6 +5565,45 @@
       }
     },
     {
+      "id": 44248,
+      "fingerprint": "ad994111773a015a7d0a49c7",
+      "title": "Justin Sun Says Judge Rebuked World Liberty Financial Over Disclosure Failures",
+      "content": "Justin Sun Says Judge Rebuked World Liberty Financial Over Disclosure Failures Bitcoin Foundation",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXFrdFA4SVc0MmVZM21jOUl1ZllGcXlSRzNFM0cwbW1XUlhDM2U1S0RoUkU0cTlxRXgzSTVZYjA4TmFLQXFJVl8xZU1seDBPTmE0YVNwVndwRGNjSkVieVQ3ZGtZdUVrWUhKU29ieG1xZjBEVVUtMlZtUFFxY2xhaENoLVdsTTY1VnZ5emc1bXNZVFU2TnQ2SkR1SFRoR1pNOXhGTkpMTXVvQXE1UXA4Rm03MmRsdnlIVnlid3ZMMWN6Zw?oc=5",
+      "source_name": "Bitcoin Foundation",
+      "source_type": "news",
+      "published_at": "2026-12-11T13:37:20Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-30T18:49:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [
+          "BTC",
+          "WLFI"
+        ],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 BTC、WLFI（综合行业动态）：Justin Sun Says Judge Rebuked World Liberty Financial Over Disclosure Failures",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（BTC/WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-30T18:49:49Z"
+      },
+      "backtest": {
+        "btc_entry": 46706.6,
+        "btc_ret_24h": 3.01,
+        "btc_ret_7d": -2.87,
+        "trx_entry": 0.2687,
+        "trx_ret_24h": 1.41,
+        "trx_ret_7d": 4.76
+      }
+    },
+    {
       "id": 11425,
       "fingerprint": "4c4b18c0fcc0a5afcb23b21b",
       "title": "Justin Sun World Liberty Financial Court Hearing Dispute",
@@ -5973,82 +6050,6 @@
         "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
         "confidence": 0.8,
         "analyzed_at": "2026-12-12T12:49:51Z"
-      },
-      "backtest": {
-        "btc_entry": 46946.3,
-        "btc_ret_24h": 1.54,
-        "btc_ret_7d": -5.15,
-        "trx_entry": 0.27,
-        "trx_ret_24h": 0.63,
-        "trx_ret_7d": 4.33
-      }
-    },
-    {
-      "id": 11079,
-      "fingerprint": "f8995173f851c88bde60463f",
-      "title": "Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures",
-      "content": "Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures Kriptofoni",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG5aakxLVzBJamZkUHB0UHRralA1aXNpRkR6YTlmakhDTy1WclFVOEVEelJkMTVzTkh5MlVnd2pOd0VEUnpZUkF6bVoxNzl0SWRIVWI2Yy1oejdKdC1kTzFRYk5CdGVqLWNpanhuWEZJYTh0cmxIODBUMXVzdnA1U2xXcjFjM0hs?oc=5",
-      "source_name": "Kriptofoni",
-      "source_type": "news",
-      "published_at": "2026-12-11T07:10:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-11T13:06:51Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun vs. World Liberty Financial: Court Orders Sanctions Over Ownership Disclosures",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-11T13:07:03Z"
-      },
-      "backtest": {
-        "btc_entry": 46946.3,
-        "btc_ret_24h": 1.54,
-        "btc_ret_7d": -5.15,
-        "trx_entry": 0.27,
-        "trx_ret_24h": 0.63,
-        "trx_ret_7d": 4.33
-      }
-    },
-    {
-      "id": 10720,
-      "fingerprint": "3dd05f99cd23e8bb6eed3682",
-      "title": "Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling",
-      "content": "Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0luaEFkNXpKc1J1OERad3BtQVZ6dlJoeF9za2Z2RlBJNUE5Y3pnUmRVdnVuSEpyRkdHM1NSUVV3VmJVMmFRMldIQkczYjhkTE9UaWM3Z29OMlpaN1pxX21VWjItUXhDZVZSclY5a2I2QXRRUWVmdHJQeGotSWM0QTlXNWV3WVdPaGRRNEwxaER1elZzaThnSlRXTy0?oc=5",
-      "source_name": "Crypto News",
-      "source_type": "news",
-      "published_at": "2026-12-11T07:08:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-11T09:35:33Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and Zach Witkoff clash over World Liberty Financial court ruling",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-11T09:35:46Z"
       },
       "backtest": {
         "btc_entry": 46946.3,
