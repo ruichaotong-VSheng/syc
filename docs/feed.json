@@ -1,17 +1,21 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2026-12-31T11:44:03Z",
+    "generated_at": "2026-12-31T19:11:25Z",
     "engine": "rule",
-    "pulse_score": 57,
+    "pulse_score": 58,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 6,
-    "recent_7d_count": 34,
+    "recent_24h_count": 9,
+    "recent_7d_count": 36,
     "top_assets": [
       {
         "name": "TRX",
-        "count": 9
+        "count": 11
+      },
+      {
+        "name": "BTC",
+        "count": 8
       },
       {
         "name": "ETH",
@@ -19,11 +23,11 @@
       },
       {
         "name": "BNB",
-        "count": 7
+        "count": 6
       },
       {
-        "name": "BTC",
-        "count": 6
+        "name": "USDD",
+        "count": 4
       },
       {
         "name": "USDT",
@@ -34,45 +38,41 @@
         "count": 4
       },
       {
-        "name": "USDD",
-        "count": 3
-      },
-      {
         "name": "HTX",
         "count": 2
       }
     ],
     "top_narratives": [
       {
-        "name": "DeFi/生态质押",
-        "count": 11
+        "name": "AI/智能体",
+        "count": 14
       },
       {
-        "name": "AI/智能体",
-        "count": 11
+        "name": "DeFi/生态质押",
+        "count": 12
       },
       {
         "name": "稳定币/支付",
-        "count": 9
+        "count": 11
       },
       {
         "name": "交易所/资金动向",
-        "count": 8
+        "count": 10
       },
       {
         "name": "RWA/美股合规",
-        "count": 6
+        "count": 8
       },
       {
         "name": "监管/法律博弈",
-        "count": 5
+        "count": 7
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 57/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、ETH、BNB 及「DeFi/生态质押、AI/智能体」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 58/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、ETH 及「AI/智能体、DeFi/生态质押」主线。",
     "bullish_signals": [
-      "[2026-12-31] PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz. → 偏多催化信号：聚焦 稳定币/支付，留意 ETH/USDD/USDT 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-31] Big 2026 for #JustinSunPrize. Looking forward to even more milest → 偏多催化信号：聚焦 情绪主线，留意 TRX 与主流币 及波场/HTX 关联生态的联动弹性。",
-      "[2026-12-31] Passkeys and post-quantum security on TRON. → 偏多催化信号：聚焦 稳定币/支付，留意 TRX 及波场/HTX 关联生态的联动弹性。"
+      "[2026-12-31] The Third Question → 高调造势信号（情绪 74）：关注 BTC/TRX/USDD 短期脉冲热度，同时警惕情绪过热后的“利好兑现/反向指标”回撤风险。",
+      "[2026-12-31] 第三个问题 → 先行看多预判（情绪 66）：重点锚定 稳定币/支付 与 BTC/TRX，可结合成交量与资金费率验证是否形成板块共振。",
+      "[2026-12-31] PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz. → 偏多催化信号：聚焦 稳定币/支付，留意 ETH/USDD/USDT 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
       "[2026-12-29] 昨夜今晨重要资讯（12月28日-12月29日） → 防御/危机公关信号：涉及 BTC/ETH/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
@@ -82,54 +82,54 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 51104.1,
-        "change_24h_pct": 4.57,
+        "price_usd": 49174.5,
+        "change_24h_pct": 1.73,
         "source": "Gate.io",
-        "updated_at": "2026-12-31T11:43:57Z"
+        "updated_at": "2026-12-31T19:11:22Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1642.53,
-        "change_24h_pct": 3.63,
+        "price_usd": 1582.09,
+        "change_24h_pct": 1.46,
         "source": "Gate.io",
-        "updated_at": "2026-12-31T11:43:58Z"
+        "updated_at": "2026-12-31T19:11:22Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3022e-06,
-        "change_24h_pct": -0.51,
+        "price_usd": 1.2992e-06,
+        "change_24h_pct": -0.52,
         "source": "Gate.io",
-        "updated_at": "2026-12-31T11:43:59Z"
+        "updated_at": "2026-12-31T19:11:23Z"
       },
       {
         "symbol": "TRX",
         "price_usd": 0.2867,
-        "change_24h_pct": 0.27,
+        "change_24h_pct": 0.2,
         "source": "Gate.io",
-        "updated_at": "2026-12-31T11:43:59Z"
+        "updated_at": "2026-12-31T19:11:23Z"
       }
     ],
     "backtest": {
-      "generated_at": "2026-12-31T11:44:03Z",
+      "generated_at": "2026-12-31T19:11:25Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 227,
-      "matured_7d_count": 201,
-      "verdict": "已完成 227 条 24h 样本与 201 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 82.6%（均值 +1.41%），BTC 7d 胜率 60.9%（均值 +1.10%）； 「高调造势」组 24h TRX 均值 +0.25%（样本 3 条）。",
+      "matured_24h_count": 224,
+      "matured_7d_count": 198,
+      "verdict": "已完成 224 条 24h 样本与 198 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 86.4%（均值 +1.89%），BTC 7d 胜率 63.6%（均值 +2.08%）； 「高调造势」组 24h TRX 均值 +0.23%（样本 3 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 31,
-          "sample_7d": 23,
-          "trx_win_rate_24h": 58.1,
-          "trx_avg_ret_24h": 0.18,
-          "trx_win_rate_7d": 82.6,
-          "trx_avg_ret_7d": 1.41,
-          "btc_win_rate_24h": 61.3,
-          "btc_avg_ret_24h": 0.74,
-          "btc_win_rate_7d": 60.9,
-          "btc_avg_ret_7d": 1.1
+          "sample_24h": 30,
+          "sample_7d": 22,
+          "trx_win_rate_24h": 60.0,
+          "trx_avg_ret_24h": 0.23,
+          "trx_win_rate_7d": 86.4,
+          "trx_avg_ret_7d": 1.89,
+          "btc_win_rate_24h": 60.0,
+          "btc_avg_ret_24h": 0.57,
+          "btc_win_rate_7d": 63.6,
+          "btc_avg_ret_7d": 2.08
         },
         {
           "label": "高调造势 / 亢奋极值",
@@ -137,46 +137,182 @@
           "sample_24h": 3,
           "sample_7d": 1,
           "trx_win_rate_24h": 33.3,
-          "trx_avg_ret_24h": 0.25,
+          "trx_avg_ret_24h": 0.23,
           "trx_win_rate_7d": 100.0,
           "trx_avg_ret_7d": 2.73,
           "btc_win_rate_24h": 33.3,
-          "btc_avg_ret_24h": 0.42,
+          "btc_avg_ret_24h": -0.57,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -5.15
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 179,
-          "sample_7d": 165,
-          "trx_win_rate_24h": 57.0,
-          "trx_avg_ret_24h": -0.15,
-          "trx_win_rate_7d": 80.0,
-          "trx_avg_ret_7d": 0.8,
-          "btc_win_rate_24h": 57.5,
+          "sample_24h": 178,
+          "sample_7d": 164,
+          "trx_win_rate_24h": 56.7,
+          "trx_avg_ret_24h": -0.16,
+          "trx_win_rate_7d": 80.5,
+          "trx_avg_ret_7d": 0.86,
+          "btc_win_rate_24h": 57.9,
           "btc_avg_ret_24h": -0.36,
-          "btc_win_rate_7d": 48.5,
-          "btc_avg_ret_7d": -1.05
+          "btc_win_rate_7d": 48.8,
+          "btc_avg_ret_7d": -0.92
         },
         {
           "label": "争议辟谣 / 风险防御",
           "description": "涉及监管博弈、争议回应或偏空预警的发言",
-          "sample_24h": 14,
-          "sample_7d": 12,
-          "trx_win_rate_24h": 50.0,
-          "trx_avg_ret_24h": -0.03,
-          "trx_win_rate_7d": 75.0,
-          "trx_avg_ret_7d": -0.2,
-          "btc_win_rate_24h": 42.9,
-          "btc_avg_ret_24h": -0.5,
-          "btc_win_rate_7d": 58.3,
-          "btc_avg_ret_7d": -2.09
+          "sample_24h": 13,
+          "sample_7d": 11,
+          "trx_win_rate_24h": 53.8,
+          "trx_avg_ret_24h": 0.13,
+          "trx_win_rate_7d": 81.8,
+          "trx_avg_ret_7d": 0.72,
+          "btc_win_rate_24h": 38.5,
+          "btc_avg_ret_24h": -0.81,
+          "btc_win_rate_7d": 63.6,
+          "btc_avg_ret_7d": -0.54
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 45181,
+      "fingerprint": "5f165fe788161abb37570872",
+      "title": "Justin Sun Says He Once Missed the Chance to Own About 13% of Anthropic, Plans to Step Up AI Investment in 2027",
+      "content": "Justin Sun Says He Once Missed the Chance to Own About 13% of Anthropic, Plans to Step Up AI Investment in 2027 WEEX",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOVFkR1dZQkwybVZ3cldBaUxPandSek5aQXppQlVSTlYzQ3NJLS1OdXpCa0Z3dVZxSDAySF84OWdhelRaTHljMmtiQVFhYXpZNm9yVGdWNkFUZGtvTzNRVFVvVzJWVDVyOVVuYmVPQjNVNzVMOHQ5TWtRa21uLWp2TWZFb2lmUFpZSWlvY2NWbVVKeGJsMVU1bTFEdHVWR3FXX0xMczlNQ0lOTGFYcnFxejdGM05id3JKTk5UUkZxcUItQmw0Y1BLTHVESDEwQ2Nwelh1Nlo4T0dSX2tMODRqZGdwODNZNVUxZEd5eUlnOWNIMU5NckcyM01pbw?oc=5",
+      "source_name": "WEEX",
+      "source_type": "news",
+      "published_at": "2026-12-31T17:16:42Z",
+      "language": "en",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News EN · Justin Sun Crypto"
+      },
+      "collected_at": "2026-12-31T19:11:14Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [
+          "AI/智能体"
+        ],
+        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：Justin Sun Says He Once Missed the Chance to Own About 13% of Anthropic, Plans to Step Up …",
+        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.7,
+        "analyzed_at": "2026-12-31T19:11:23Z"
+      },
+      "backtest": {
+        "btc_entry": 49171.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2867,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 45268,
+      "fingerprint": "6f42382d11cd50e9a7594dad",
+      "title": "The Third Question",
+      "content": "To the TRON community, our friends, and my colleagues: I want to start this year’s letter with something I missed. ⠀ In November 2022, on the eve of FTX’s bankruptcy, I was one of the buyers willing to step in. During due diligence, FTX sent over a spreadsheet of its assets, close to $10 billion in all. One line jumped out at me: $500 million in a company called Anthropic. I had never seen the name before. I asked two questions on the spot: What’s Anthropic? Why have you invested $500 million into this company? The first asked who they were. The second asked what made them worth it. Back then, AI still meant cameras and computer vision to me. How could a company that new be worth that much money? I even wondered if it was a sweetheart deal. Time was short. The person walking me through it hadn’t worked on that investment and couldn’t really tell me what was so special about the company. There was a third question. I never asked it. Nineteen days after FTX filed for bankruptcy, ChatGPT came out. We missed Anthropic. If we had bought FTX’s stake, we would have owned about 13 percent of the company. It was a hundred-billion-dollar miss, and it cost us a head start in AI. All we can do now is make sure we don’t miss anything bigger, and bring this one up at every post-mortem, so none of us forgets what arrogance, complacency and ignorance can cost. ⠀ Four years on, the details don’t matter much anymore. But three things have stayed with me. The first is about arrogance. It doesn’t matter how far a company has come. When a new wave of technology hits, the first position to get liquidated is always arrogance. That day I thought I understood AI. All I really understood was cameras. Stay humble, keep learning, keep an open mind. If you build new things for a living, you never graduate from that. The second is about crisis. That week, a huge number of people had their savings stuck in FTX, and our whole industry was having its Lehman moment. Everyone was staring at the hole in the balance sheet, me included. But one line on that same sheet was the future. Nobody had hidden it. It was right in front of me. Everyone will tell you there’s opportunity in a crisis. When it actually landed on my desk, I didn’t recognize it. The third is about what one person can do. If I had asked one more question that day, or if the person across from me had kept talking for a few more minutes, things might have turned out a little differently. Every effort matters. ⠀ As this year was winding down, the name came up again. In late November, Anthropic published several cryptography papers produced with the help of AI, one of them on a quantum attack. Within days, the US government was pushing for a faster move to new cryptographic algorithms, the crypto market was panicking, and bitcoin had fallen to its lowest point in nearly three years. The cryptography we all use had not been broken. Still, people started to worry that a quantum computer could empty their wallets overnight. A lot of people are asking whether crypto can survive AI. Can companies like ours? I believe we can. Socrates spent his life questioning other people, and himself. The unexamined life, he said, is not worth living. I feel the same way about winning. If nothing ever tested you, it doesn’t mean much. Crypto got here one fight at a time. We had to make the business work, solve the technical problems and get through the regulatory ones. None of it was easy, and it made us who we are. We never signed up for a quiet life. This team is used to hard fights. When the problem is a technical one, solving it is our job, and I’m confident we can. AI doesn’t play favorites. Crypto was just one of the first industries to get hit. Government agencies, banks and the rest of traditional finance will get hit too. This month alone, hackers using AI broke into nearly 80 federal, state and local government agencies in the US, and the big banks are on high alert. We started out in technology, we move fast, and we put AI first. I believe we’ll handle this crisis faster and better than traditional finance will, and more responsibly. This year, we kept our users’ assets safe. That’s our job, and we don’t expect credit for it. TRON’s post-quantum signatures are already running on testnet, and we plan to bring them to mainnet in the first quarter of next year. New algorithms won’t settle this for good. We’ll have to keep checking, and keep upgrading. What we want is for people to feel comfortable keeping their money here, even when the seas get rough. ⠀ TRON’s vision is freedom of money for all eight billion people in the world. For years, we’ve been using blockchain to get there. If you have a phone, you can send and receive money, no matter how far you are from the nearest bank. But eight billion is a lot of people. We’re nowhere near that yet, and nobody has done this before. A lot of people see AI as a threat to crypto. I see it as the best tool we have for getting this done, and the best teacher. Every time AI tests our protocols, they’ll come out stronger, and truer to the promise of decentralization we started with. So how did we do this year? TRON now has more than 420 million accounts. Over the year, the network brought in $2.6 billion in protocol revenue and settled more than $8.4 trillion in stablecoins. USDD, the decentralized stablecoin, has more than $1.4 billion in circulation. Some of that was hard work. Some of it was luck. The exchange business hit some rough patches, and we were slow to react to some of the changes. But we caught up quickly, launching US stock perpetuals and spot trading in tokenized US stocks. I still see plenty of room to grow in the new year, because what we do is part of everyday life for ordinary people all over the world. ⠀ But whether we’re still here years from now depends on how we use AI. AI is going to upend this whole industry, and that includes everything we do: the exchange business, the TRON blockchain, BitTorrent, JUST, SunX, WINkLink, B.AI and the listed company. It will touch every job here. Starting today, getting more out of AI is everyone’s top priority. It comes down to two things: how much of your work you do with AI, and how much you’ve learned about it. We expect this of everyone here, me included. I spent a big part of this year trying to understand AI, and I’ve put it to work on the front lines of our business. In 2027 we’ll be putting even more into AI, with bigger moves to come. Noah built his ark before the rain. For us, it’s already raining, so we have to move faster. I want every one of my colleagues on board with me. Please hurry. And once we’re on board, where are we headed? The same place as always: freedom of money for all eight billion people in the world. We have blockchain, we have AI, and we’ve never been this close. We want a financial system where anyone can start with a single dollar, money moves in seconds, and people everywhere have a part to play in what comes next. That puts a responsibility on us. Where a new technology ends up often depends on who gets good at it first, and what they do with it. If we learn it first, we have a chance to put it to good use, and we’ll be in a position to bring others along. It starts with me. Then my colleagues, then the community, then the rest of the eight billion, one person at a time. We owe that to the public, and to everyone in blockchain. ⠀ AI is making answers cheap. You can get one anywhere. The cheaper answers get, the more a good question is worth. Machines will keep getting better at answering. But what to ask, why it’s worth asking, and whether you have the nerve to prove yourself wrong: all of that still has to do with human beings. I only learned later what the word “anthropic” means: having to do with human beings. To our users: thank you for using what we build, and for believing in it. To our supporters in the community: thank you. Every time you criticize us, or just keep an eye on us, you’re asking a question we forgot to ask. To my colleagues: thank you for everything you put into this year. I also have a favor to ask of you. When I think I already understand something, please keep talking for a few more minutes. ⠀ Before I finish, let me go back to that spreadsheet. Four years ago, one line jumped out at me. I asked two questions and let it go. Missing Anthropic was the first price I paid for overlooking AI, and a steep one. What unsettles me most is that on the day I paid it, I didn’t feel a thing. If we underestimate AI, or brush off something new in our own industry, or start to coast, we’ll pay for it the same way, without noticing. The first two questions were for someone else. The third was one I should have asked myself: What if I’m wrong? Four years ago, I never asked. I’m putting this story out here for everyone to see. AI will keep changing, and new technologies will keep coming. The only way to meet them is with humility and an open mind. I’ve paid this price once. Once is enough. But I don’t want to end on a lesson. I’ll only be 37 next year. Bitcoin turns 18 in a few days. We’re still young, and we still have a shot. People ask if we’ll survive. The fact that you’re reading this letter is an answer in itself. We’re still here, and we still have hope. I want to go for it one more time, with all of you. In the new year, if something jumps out at you and you don’t understand it, don’t be too quick to let it go. Ask the third question. Happy New Year. ⠀ Justin Sun https://www.hejustinsun.com/ https://github.com/HEJustinSun",
+      "url": "https://x.com/justinsuntron/status/2138663024864960964",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-31T15:46:14Z",
+      "language": "en",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-31T19:11:19Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "hype",
+        "sentiment_score": 74,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "TRX",
+          "USDD",
+          "BTT"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "宏观/政经周期",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、TRX、USDD、BTT（稳定币/支付 / AI/智能体）：The Third Question",
+        "market_hint": "高调造势信号（情绪 74）：关注 BTC/TRX/USDD 短期脉冲热度，同时警惕情绪过热后的“利好兑现/反向指标”回撤风险。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-31T19:11:23Z"
+      },
+      "backtest": {
+        "btc_entry": 49171.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2867,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 45269,
+      "fingerprint": "cfac5a0177593fedcb0d9d15",
+      "title": "第三个问题",
+      "content": "各位波场社区用户、朋友们、各位同事： 今年的信，我想从一件自己错过的事讲起。 ⠀ 2022年11月，FTX崩溃的前夜，我是愿意出手的买家之一。 尽调的时候，对方发来一张表格，FTX的资产都列在上面，加起来近百亿美元。有一行一下子跳到我眼前：5亿美元，投给了一家叫Anthropic的公司。 那是我人生中第一次看到这个名字。我当场问了两个问题： What’s Anthropic? Why have you invested $500 million into this company? 第一句问它是谁，第二句问它凭什么。那时我对AI的理解，还停留在摄像头和视觉算法。一家刚成立不久的公司，怎么可能值这么多钱？我甚至想过，这里面有没有利益输送。时间很紧，跟我对接的人没有经手过这笔投资，也说不清这家公司到底好在哪里。 第三个问题，我再也没有问出口。 FTX申请破产十九天后，ChatGPT发布。 我们错过了Anthropic。 如果当时接下FTX手里的这笔份额，我们会持有这家公司约13%的股份。 这是一次千亿美元的错过，也让我们失去了进入AI时代的优先权。我们唯一能做的，是不再让更大的错过发生，把这一笔永远留在复盘里，记住傲慢、懈怠和无知的代价。 ⠀ 四年过去，当时的细节已经不重要，这件事却一直在提醒我三点。 第一，关于傲慢。 无论一家公司走到哪个阶段，当新的科技浪潮来临，最先被清算的资产，永远是傲慢。那天我以为自己懂AI，其实我懂的只是摄像头。保持谦逊，保持学习，保持开放，是创新者永恒的宿命。 第二，关于危机。 那几天，无数用户的积蓄困在FTX里，整个行业走到了自己的雷曼时刻。所有人都盯着那张资产负债表上的窟窿，我也一样。可是就在同一张表上，有一行写着未来。它没有藏起来，就在我眼前。 危中有机这句话人人都会说，真摆到我面前，我没认出来。 第三，关于每一个人。 如果那天我多问一句，如果跟我对接的人多讲几分钟，后来的历史也许会有些不同。 Every effort matters. ⠀ 今年冬天，这个名字又一次来到我面前。11月底，Anthropic公布了几篇借助AI完成的密码学论文。几天之内，美国政府敦促加快更换密码算法，加密市场一片恐慌，比特币跌到近三年来的低点。现在用的密码系统并没有因此被攻破，可是所有人都开始担心，自己的币会不会一夜之间被量子计算机转走。 很多人在问：AI的浪潮这么大，加密行业还活得下来吗？我们这些公司，还活得下来吗？ 我坚信可以。 苏格拉底一生都在追问别人，也追问自己。他说，未经审视的生活不值得过。同样，没有经历过大挑战的胜利，也没有意义。加密行业能有今天，是一仗一仗打过来的，商业的难关打过，技术的难关算过，监管的难关也熬过。关关难过，关关过，才成就了今天的我们。平静的日子，本来就不是我们的选择。我们这支队伍打惯了硬仗，有责任、也有信心，去解决任何一个技术难题。 AI对众生是平等的，加密行业只是最先受到冲击的一个，传统金融机构、银行和政府机构也躲不过。就在这个月，近80家美国政府机构被黑客借助AI攻破，各大银行也如临大敌。我相信，有技术基因、迭代快、AI优先的我们，在应对这场危机上，会比传统金融做得更快、更好、更负责任。 今年，我们守住了用户资产的安全。 这是本分，算不上功劳。波场的抗量子签名已经在测试网上运行，计划明年一季度走向主网。换了新算法也不等于一劳永逸，以后还要接着查，接着换。我们想做到的是，风浪再大的时候，人们仍然放心把钱放在这里。 ⠀ 波场的愿景，是让全世界80亿人实现金融自由。这些年，我们靠的是区块链。一个人只要有一部手机，哪怕离最近的银行很远，也能收到一笔钱，付出一笔钱。可是离80亿人还有很长的路，而这条路，以前没有人走过。 很多人把AI看成加密行业的威胁。在我看来，它是我们完成这项使命最好的工具，也是最好的老师。我们的区块链协议，会随着AI的考验，越来越坚韧，越来越牢固，越来越对得起当初我们去中心化的承诺。 先看看我们自己。这一年，波场账户超过 4.2亿个 ，全年协议收入 26亿美元 ，全年结算的稳定币超过 8.4万亿美元 ，去中心化稳定币USDD流通量超过 14亿美元 ，这里面有努力，也有运气。 交易所业务遇到一些挑战与瓶颈，有些变化我们反应慢了，但是我们很快上线了美股合约和美股现货，迎头赶上。新的一年，我们的业务仍有良好的增长前景，因为我们做的事，和全世界普通人的生活息息相关。 ⠀ 但未来，我们能否继续走下去，将取决于我们怎么用AI。 它会给整个行业带来革命性的变化，从交易所业务、公链，到BitTorrent、JUST、SunX、WINkLink、 B.AI ，再到上市公司，每一个岗位都在其中。 从今天起，怎样让AI发挥更大的作用，就是我们每个人工作中的头等大事。具体说有两条： 自己的产出里，有多少是和AI一起完成的；自己对AI，又学到了什么程度。 这是我们对每一位同事的明确要求，我自己也不例外。 这一年，我把大量时间花在理解AI上，也把它用到了业务的第一线。2027年，我们对AI的投入只会增加，不会减少，还会有更大的动作。 诺亚造船，是在下雨之前。 现在雨已经下起来了，我们只能更快。我愿意带着每一位同事一起上船，也请大家带着紧迫感来。 上了船，往哪里去？还是那个愿景，让全世界80亿人实现金融自由。我们手里有区块链，也有AI，离这个目标从来没有这样近过。我们想让金融小到可以从一块钱开始，快到几秒钟就能完成，让每一个角落的人，都能在这场变化里找到属于自己的角色。 所以，我们是带着责任去学的。一项新技术最后走向哪里，往往取决于谁先掌握它，拿它来做什么。我们先学会，才有机会让它用在好的地方，也才有资格带着更多人一起走。从我自己开始，到每一位同事，到社区里的每一个人，再到全世界80亿人，一个一个地学会，一个一个地上船。 这是我们对公众的责任，也是对区块链世界里每一个人的责任。 ⠀ 有了AI，答案会越来越便宜，随手就能得到一个。 答案越便宜，问题就越贵重。 机器会回答得越来越好，可是问什么，为什么问，问过之后敢不敢推翻自己，仍然是与人有关的事。 后来我才知道，Anthropic这个词的意思，是“与人有关的”。 谢谢每一位用户，谢谢你们的使用与认可。 谢谢社区的支持者们，你们的每一次批评与关注，都是在替我们多问一句。 谢谢每一位同事，这一年辛苦了。 我对同事们还有一个请求： 当我自以为已经懂了的时候，请你们多讲几分钟。 ⠀ 写到最后，我想再回到开头那张表格。 四年前，有一行字跳到我眼前，我问了两句，就让它过去了。错过Anthropic，是我为忽视AI交的第一笔学费，非常惨痛。最让我警醒的是，付出去的那一天，我毫无察觉。轻视AI，轻视行业里的新机会，或者在工作中有所懈怠，代价都会这样，在不知不觉中付出去。 前两个问题，我问的都是别人。第三个问题，我本该问自己： What if I’m wrong? 如果我错了呢？四年前，我没有问出口。 我把这段经历写在这里，就是想请大家看一看。AI还会变，新的技术还会一个接一个地来。面对它们，我们只有一种姿态，就是谦卑地学习，把自己打开。这样的代价，有我付过这一次就够了。 但我不想把这封信停在教训上。明年我才37岁。再过几天，比特币也才满18岁。我们都还年轻，都还有机会。有人问，我们还活得下来吗？今天大家还能读到这封信，本身就是一个回答：我们还在，我们还有希望。 我想带着大家，再冲一次。 新的一年，要是又有什么看不懂的东西跳到你眼前，先别急着让它过去。 问出第三个问题。 新年快乐。 ⠀ 孙宇晨 https://www.hejustinsun.com/ https://github.com/HEJustinSun",
+      "url": "https://x.com/justinsuntron/status/2138660385679159452",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2026-12-31T15:35:44Z",
+      "language": "mixed",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2026-12-31T19:11:19Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 66,
+        "speech_type": "市场预判",
+        "assets": [
+          "BTC",
+          "TRX"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "AI/智能体",
+          "抗量子/底层安全",
+          "RWA/美股合规",
+          "监管/法律博弈",
+          "DeFi/生态质押",
+          "交易所/资金动向"
+        ],
+        "summary": "[市场预判] 围绕 BTC、TRX（稳定币/支付 / AI/智能体）：第三个问题",
+        "market_hint": "先行看多预判（情绪 66）：重点锚定 稳定币/支付 与 BTC/TRX，可结合成交量与资金费率验证是否形成板块共振。",
+        "confidence": 0.85,
+        "analyzed_at": "2026-12-31T19:11:23Z"
+      },
+      "backtest": {
+        "btc_entry": 49171.0,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2867,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 45014,
       "fingerprint": "bba5c95cf04f795b2a4657b8",
@@ -213,10 +349,10 @@
         "analyzed_at": "2026-12-31T11:43:59Z"
       },
       "backtest": {
-        "btc_entry": 51104.0,
+        "btc_entry": 49652.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2865,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -249,10 +385,10 @@
         "analyzed_at": "2026-12-31T11:43:59Z"
       },
       "backtest": {
-        "btc_entry": 51104.0,
+        "btc_entry": 51066.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -287,10 +423,10 @@
         "analyzed_at": "2026-12-31T11:43:59Z"
       },
       "backtest": {
-        "btc_entry": 51104.0,
+        "btc_entry": 51066.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -329,10 +465,10 @@
         "analyzed_at": "2026-12-31T11:43:59Z"
       },
       "backtest": {
-        "btc_entry": 51104.0,
+        "btc_entry": 51066.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -366,10 +502,10 @@
         "analyzed_at": "2026-12-31T11:43:59Z"
       },
       "backtest": {
-        "btc_entry": 51104.0,
+        "btc_entry": 51066.8,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2867,
+        "trx_entry": 0.2868,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -448,10 +584,10 @@
       },
       "backtest": {
         "btc_entry": 48890.4,
-        "btc_ret_24h": 4.53,
+        "btc_ret_24h": 1.56,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.0,
+        "trx_ret_24h": -0.07,
         "trx_ret_7d": null
       }
     },
@@ -489,10 +625,10 @@
       },
       "backtest": {
         "btc_entry": 48890.4,
-        "btc_ret_24h": 4.53,
+        "btc_ret_24h": 1.56,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.0,
+        "trx_ret_24h": -0.07,
         "trx_ret_7d": null
       }
     },
@@ -526,10 +662,10 @@
       },
       "backtest": {
         "btc_entry": 48890.4,
-        "btc_ret_24h": 4.53,
+        "btc_ret_24h": 1.56,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.0,
+        "trx_ret_24h": -0.07,
         "trx_ret_7d": null
       }
     },
@@ -1533,10 +1669,10 @@
       "backtest": {
         "btc_entry": 48366.1,
         "btc_ret_24h": 2.26,
-        "btc_ret_7d": null,
+        "btc_ret_7d": 1.66,
         "trx_entry": 0.2866,
         "trx_ret_24h": 0.0,
-        "trx_ret_7d": null
+        "trx_ret_7d": 0.03
       }
     },
     {
@@ -1571,10 +1707,10 @@
       "backtest": {
         "btc_entry": 48320.7,
         "btc_ret_24h": 4.18,
-        "btc_ret_7d": 5.76,
+        "btc_ret_7d": 5.68,
         "trx_entry": 0.2858,
         "trx_ret_24h": 0.03,
-        "trx_ret_7d": 0.31
+        "trx_ret_7d": 0.35
       }
     },
     {
@@ -5948,118 +6084,6 @@
         "market_hint": "中性观察信号：信息聚焦 监管/法律博弈（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
         "confidence": 0.7,
         "analyzed_at": "2026-12-14T05:33:27Z"
-      },
-      "backtest": {
-        "btc_entry": 46706.6,
-        "btc_ret_24h": 3.01,
-        "btc_ret_7d": -2.87,
-        "trx_entry": 0.2687,
-        "trx_ret_24h": 1.41,
-        "trx_ret_7d": 4.76
-      }
-    },
-    {
-      "id": 12133,
-      "fingerprint": "7be70b273bf2e9d21cb3312d",
-      "title": "Justin Sun and WLFI Clash Over Court Ruling",
-      "content": "Justin Sun and WLFI Clash Over Court Ruling FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXS0ZDY05SaUJYSHFWb2xDcFFTbnZ5X3c5Sk10aVA0X2dsVVJjNm54TzZPV0h3MzRldnp5aWFjaHZ4V29XenBMTXhWM3NEYV9zLVo5VVZtejFYaUZLaUs2N1B1bjZtYUZ0YTdQR2pUT2t6SjdHdEhQYw?oc=5",
-      "source_name": "FinanceFeeds",
-      "source_type": "news",
-      "published_at": "2026-12-11T13:15:47Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-12T00:57:24Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and WLFI Clash Over Court Ruling",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-12T00:57:37Z"
-      },
-      "backtest": {
-        "btc_entry": 46706.6,
-        "btc_ret_24h": 3.01,
-        "btc_ret_7d": -2.87,
-        "trx_entry": 0.2687,
-        "trx_ret_24h": 1.41,
-        "trx_ret_7d": 4.76
-      }
-    },
-    {
-      "id": 12485,
-      "fingerprint": "b41616e03a4d494c18c0d295",
-      "title": "Justin Sun Scores Court Win as World Liberty Financial Ordered to Pay Legal Costs",
-      "content": "Justin Sun Scores Court Win as World Liberty Financial Ordered to Pay Legal Costs CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQldJeWd5OXVKYjJlZERVNl82Skdjc3EySmlUQWFuTVBwR25BN1pBNnVsUFh4TWxwVlgwNVRVZXF6eGFzOUI5WjdYX0dZWE9kQ3Etd1VMTTZQQTd6VlF6eUtGT2FnNjlySDduTmtYTmY3aE4zTDNZNlB6UHhKN3JKUThFei1wU0dpTkozbHFGMm5DMVZ2NkxWN1dpYU5xY25iUjdQQ2hwX0JZNGh3M2lJMUhCa0dnd3RJRlE?oc=5",
-      "source_name": "CoinCodex",
-      "source_type": "news",
-      "published_at": "2026-12-11T12:12:00Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-12T05:07:11Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "bullish",
-        "sentiment_score": 60,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun Scores Court Win as World Liberty Financial Ordered to Pay Legal Costs",
-        "market_hint": "偏多催化信号：聚焦 情绪主线，留意 WLFI 及波场/HTX 关联生态的联动弹性。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-12T05:07:20Z"
-      },
-      "backtest": {
-        "btc_entry": 46706.6,
-        "btc_ret_24h": 3.01,
-        "btc_ret_7d": -2.87,
-        "trx_entry": 0.2687,
-        "trx_ret_24h": 1.41,
-        "trx_ret_7d": 4.76
-      }
-    },
-    {
-      "id": 12130,
-      "fingerprint": "9c6e8f869f8aaded5f67b83c",
-      "title": "Justin Sun and World Liberty clash again as both sides disagree on court ruling",
-      "content": "Justin Sun and World Liberty clash again as both sides disagree on court ruling Cryptopolitan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNTV0S1FMbzBodkFMd3dKOVotdy1GV3lUWlh1d255WEdVYk1GU1dycjNDa2NSdTJUclMtYTctek5ZNWZhenpqc1JMM2JIYTktWmVSZWdfZXlMTVZfaWZuSVA5enk0R0Y1YjZOVld3NWZIOV9nd2hxRnhLMFVtb1k?oc=5",
-      "source_name": "Cryptopolitan",
-      "source_type": "news",
-      "published_at": "2026-12-11T11:01:33Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-12T00:57:24Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：Justin Sun and World Liberty clash again as both sides disagree on court ruling",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-12T00:57:37Z"
       },
       "backtest": {
         "btc_entry": 46706.6,
