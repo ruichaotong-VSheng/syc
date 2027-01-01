@@ -1,163 +1,162 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2027-01-01T11:56:58Z",
+    "generated_at": "2027-01-01T19:15:41Z",
     "engine": "rule",
-    "pulse_score": 57,
+    "pulse_score": 58,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 6,
-    "recent_7d_count": 38,
+    "recent_24h_count": 7,
+    "recent_7d_count": 40,
     "top_assets": [
       {
         "name": "TRX",
-        "count": 11
+        "count": 14
+      },
+      {
+        "name": "USDT",
+        "count": 5
       },
       {
         "name": "BTC",
-        "count": 6
+        "count": 5
       },
       {
         "name": "ETH",
-        "count": 6
+        "count": 5
       },
       {
         "name": "BNB",
-        "count": 5
+        "count": 4
       },
       {
         "name": "USDD",
         "count": 3
       },
       {
-        "name": "USDT",
-        "count": 3
-      },
-      {
-        "name": "HTX",
+        "name": "SUN",
         "count": 2
       },
       {
-        "name": "SOL",
+        "name": "HTX",
         "count": 2
       }
     ],
     "top_narratives": [
       {
-        "name": "AI/智能体",
-        "count": 13
+        "name": "DeFi/生态质押",
+        "count": 12
       },
       {
-        "name": "DeFi/生态质押",
+        "name": "AI/智能体",
+        "count": 12
+      },
+      {
+        "name": "稳定币/支付",
         "count": 11
       },
       {
         "name": "交易所/资金动向",
-        "count": 10
-      },
-      {
-        "name": "稳定币/支付",
-        "count": 10
+        "count": 9
       },
       {
         "name": "RWA/美股合规",
-        "count": 7
+        "count": 8
       },
       {
-        "name": "监管/法律博弈",
-        "count": 6
+        "name": "抗量子/底层安全",
+        "count": 5
       }
     ],
-    "headline_takeaway": "当前 SunPulse 情绪温度 57/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、BTC、ETH 及「AI/智能体、DeFi/生态质押」主线。",
+    "headline_takeaway": "当前 SunPulse 情绪温度 58/100（中性蓄势 / 观察主线），近期孙宇晨全网发声核心聚焦 TRX、USDT、BTC 及「DeFi/生态质押、AI/智能体」主线。",
     "bullish_signals": [
-      "[2026-12-31] The Third Question → 高调造势信号（情绪 74）：关注 BTC/TRX/USDD 短期脉冲热度，同时警惕情绪过热后的“利好兑现/反向指标”回撤风险。",
-      "[2026-12-31] 第三个问题 → 先行看多预判（情绪 66）：重点锚定 稳定币/支付 与 BTC/TRX，可结合成交量与资金费率验证是否形成板块共振。",
-      "[2026-12-31] PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz. → 偏多催化信号：聚焦 稳定币/支付，留意 ETH/USDD/USDT 及波场/HTX 关联生态的联动弹性。"
+      "[2027-01-01] TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , → 偏多催化信号：聚焦 RWA/美股合规，留意 TRX/SUN 及波场/HTX 关联生态的联动弹性。",
+      "[2027-01-01] Official from TRON: JustGas is live. Our first big launch of 2027 → 偏多催化信号：聚焦 稳定币/支付，留意 TRX/USDT 及波场/HTX 关联生态的联动弹性。",
+      "[2027-01-01] 【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！ 官方网址：http://justgas.io 在波场上转一笔 → 偏多催化信号：聚焦 稳定币/支付，留意 TRX/USDT 及波场/HTX 关联生态的联动弹性。"
     ],
     "risk_warnings": [
-      "[2026-12-29] 昨夜今晨重要资讯（12月28日-12月29日） → 防御/危机公关信号：涉及 BTC/ETH/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。",
-      "[2026-12-25] 2026 加密编年史：复盘定义 2026 的 20 条最具影响力的推文 → 防御/危机公关信号：涉及 BTC/ETH/TRX 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
+      "[2026-12-29] 昨夜今晨重要资讯（12月28日-12月29日） → 防御/危机公关信号：涉及 BTC/ETH/WLFI 及 稳定币/支付 争议，短期需防流动性波动与关联资产折价，等待实锤进展。"
     ],
     "contrarian_note": "【先行雷达视角】当前情绪处于理性区间，最值得关注的是他连续多次重复提及的新叙事或新资产，往往领先市场主流资金 1~4 周形成共识；建议结合 BTC 趋势与链上 TVL 交叉验证。",
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49486.5,
-        "change_24h_pct": -3.11,
+        "price_usd": 49033.8,
+        "change_24h_pct": -0.24,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T11:56:54Z"
+        "updated_at": "2027-01-01T19:15:37Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1614.15,
-        "change_24h_pct": -1.67,
+        "price_usd": 1611.91,
+        "change_24h_pct": 1.95,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T11:56:54Z"
+        "updated_at": "2027-01-01T19:15:38Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.3002e-06,
-        "change_24h_pct": -0.45,
+        "price_usd": 1.2993e-06,
+        "change_24h_pct": -0.35,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T11:56:55Z"
+        "updated_at": "2027-01-01T19:15:39Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2874,
-        "change_24h_pct": 0.2,
+        "price_usd": 0.2873,
+        "change_24h_pct": 0.17,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T11:56:55Z"
+        "updated_at": "2027-01-01T19:15:38Z"
       }
     ],
     "backtest": {
-      "generated_at": "2027-01-01T11:56:58Z",
+      "generated_at": "2027-01-01T19:15:41Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 227,
-      "matured_7d_count": 196,
-      "verdict": "已完成 227 条 24h 样本与 196 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 86.4%（均值 +1.89%），BTC 7d 胜率 63.6%（均值 +2.08%）； 「高调造势」组 24h TRX 均值 +0.22%（样本 4 条）。",
+      "matured_24h_count": 226,
+      "matured_7d_count": 192,
+      "verdict": "已完成 226 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 86.4%（均值 +1.89%），BTC 7d 胜率 63.6%（均值 +2.08%）； 「高调造势」组 24h TRX 均值 +0.21%（样本 5 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
           "description": "情绪为看多 (bullish) 或类型为市场预判的发言",
-          "sample_24h": 32,
+          "sample_24h": 33,
           "sample_7d": 22,
-          "trx_win_rate_24h": 62.5,
-          "trx_avg_ret_24h": 0.23,
+          "trx_win_rate_24h": 63.6,
+          "trx_avg_ret_24h": 0.22,
           "trx_win_rate_7d": 86.4,
           "trx_avg_ret_7d": 1.89,
-          "btc_win_rate_24h": 56.2,
-          "btc_avg_ret_24h": 0.41,
+          "btc_win_rate_24h": 54.5,
+          "btc_avg_ret_24h": 0.35,
           "btc_win_rate_7d": 63.6,
           "btc_avg_ret_7d": 2.08
         },
         {
           "label": "高调造势 / 亢奋极值",
           "description": "情绪为造势 (hype) 或情绪分 >= 70 的发言（检验是否过热回调）",
-          "sample_24h": 4,
+          "sample_24h": 5,
           "sample_7d": 1,
-          "trx_win_rate_24h": 50.0,
-          "trx_avg_ret_24h": 0.22,
+          "trx_win_rate_24h": 60.0,
+          "trx_avg_ret_24h": 0.21,
           "trx_win_rate_7d": 100.0,
           "trx_avg_ret_7d": 2.73,
-          "btc_win_rate_24h": 25.0,
-          "btc_avg_ret_24h": -1.2,
+          "btc_win_rate_24h": 20.0,
+          "btc_avg_ret_24h": -1.09,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -5.15
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 179,
-          "sample_7d": 162,
-          "trx_win_rate_24h": 57.0,
-          "trx_avg_ret_24h": -0.17,
-          "trx_win_rate_7d": 82.1,
-          "trx_avg_ret_7d": 1.04,
-          "btc_win_rate_24h": 58.1,
-          "btc_avg_ret_24h": -0.36,
-          "btc_win_rate_7d": 49.4,
-          "btc_avg_ret_7d": -0.52
+          "sample_24h": 176,
+          "sample_7d": 158,
+          "trx_win_rate_24h": 56.2,
+          "trx_avg_ret_24h": -0.18,
+          "trx_win_rate_7d": 84.2,
+          "trx_avg_ret_7d": 1.25,
+          "btc_win_rate_24h": 59.1,
+          "btc_avg_ret_24h": -0.35,
+          "btc_win_rate_7d": 50.6,
+          "btc_avg_ret_7d": -0.01
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -167,16 +166,186 @@
           "trx_win_rate_24h": 50.0,
           "trx_avg_ret_24h": 0.12,
           "trx_win_rate_7d": 90.9,
-          "trx_avg_ret_7d": 1.5,
+          "trx_avg_ret_7d": 1.49,
           "btc_win_rate_24h": 41.7,
           "btc_avg_ret_24h": -0.81,
-          "btc_win_rate_7d": 72.7,
-          "btc_avg_ret_7d": 1.42
+          "btc_win_rate_7d": 63.6,
+          "btc_avg_ret_7d": 1.35
         }
       ]
     }
   },
   "items": [
+    {
+      "id": 46321,
+      "fingerprint": "f7b5fde7e6dd90d46014bd8b",
+      "title": "TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , is now trading on https://SUN.io. One small step for Tron Inc., one giant leap for t...",
+      "content": "TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , is now trading on https://SUN.io. One small step for Tron Inc., one giant leap for the TRON blockchain. More tokenized U.S. stocks are on the way to https://SUN.io. Stay tuned.",
+      "url": "https://x.com/justinsuntron/status/2139000046301721075",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2027-01-01T14:05:26Z",
+      "language": "en",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2027-01-01T19:15:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 65,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRX",
+          "SUN"
+        ],
+        "narratives": [
+          "RWA/美股合规"
+        ],
+        "summary": "[宏观观点] 围绕 TRX、SUN（RWA/美股合规）：TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , is now trading on https:…",
+        "market_hint": "偏多催化信号：聚焦 RWA/美股合规，留意 TRX/SUN 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.85,
+        "analyzed_at": "2027-01-01T19:15:39Z"
+      },
+      "backtest": {
+        "btc_entry": 49043.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2873,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 46322,
+      "fingerprint": "976e521139f3c43c2ad9fc3f",
+      "title": "纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC 这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。 接下来...",
+      "content": "纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC 这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。 接下来，越来越多的美股代币化现货将陆续登陆 http://SUN.io，请大家多多关注。 合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi",
+      "url": "https://x.com/justinsuntron/status/2138999076456661439",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2027-01-01T14:01:35Z",
+      "language": "mixed",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2027-01-01T19:15:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "宏观观点",
+        "assets": [
+          "TRX",
+          "SUN"
+        ],
+        "narratives": [
+          "RWA/美股合规"
+        ],
+        "summary": "[宏观观点] 围绕 TRX、SUN（RWA/美股合规）：纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC 这是 Tron Inc. 的一小步，却是整个波场…",
+        "market_hint": "中性观察信号：信息聚焦 RWA/美股合规（TRX/SUN），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.78,
+        "analyzed_at": "2027-01-01T19:15:39Z"
+      },
+      "backtest": {
+        "btc_entry": 49043.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2873,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 46323,
+      "fingerprint": "ce57f51875b415b93ea87ff9",
+      "title": "Official from TRON: JustGas is live. Our first big launch of 2027 makes sending USDT on TRON a lot cheaper. Burning TRX costs about 6.5 TRX a transfer...",
+      "content": "Official from TRON: JustGas is live. Our first big launch of 2027 makes sending USDT on TRON a lot cheaper. Burning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3. That's 80% less. We just cut the energy price from 36 sun to 20. No staking, no waiting, and over 1.8 billion energy ready to go. Need gas? Just Gas. Official site: http://justgas.io",
+      "url": "https://x.com/justinsuntron/status/2138946839588327797",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2027-01-01T10:34:00Z",
+      "language": "en",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2027-01-01T19:15:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 60,
+        "speech_type": "生态发布",
+        "assets": [
+          "TRX",
+          "USDT"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "DeFi/生态质押"
+        ],
+        "summary": "[生态发布] 围绕 TRX、USDT（稳定币/支付 / DeFi/生态质押）：Official from TRON: JustGas is live. Our first big launch of 2027 makes sending USDT on TR…",
+        "market_hint": "偏多催化信号：聚焦 稳定币/支付，留意 TRX/USDT 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.78,
+        "analyzed_at": "2027-01-01T19:15:39Z"
+      },
+      "backtest": {
+        "btc_entry": 49104.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.287,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
+    {
+      "id": 46324,
+      "fingerprint": "88c64c4771a35513d8baee37",
+      "title": "【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！ 官方网址：http://justgas.io 在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只...",
+      "content": "【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！ 官方网址：http://justgas.io 在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！ 能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。 这是波场新年的第一项惠民服务。走过路过，不要错过。 转 USDT，先上 JustGas。",
+      "url": "https://x.com/justinsuntron/status/2138946327522214270",
+      "source_name": "X @justinsuntron (RSSHub)",
+      "source_type": "x",
+      "published_at": "2027-01-01T10:31:58Z",
+      "language": "mixed",
+      "author": "@justinsuntron",
+      "raw_meta": {
+        "adapter": "rsshub",
+        "instance": "https://rsshub.rssforever.com"
+      },
+      "collected_at": "2027-01-01T19:15:33Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "bullish",
+        "sentiment_score": 64,
+        "speech_type": "生态发布",
+        "assets": [
+          "TRX",
+          "USDT"
+        ],
+        "narratives": [
+          "稳定币/支付",
+          "DeFi/生态质押"
+        ],
+        "summary": "[生态发布] 围绕 TRX、USDT（稳定币/支付 / DeFi/生态质押）：【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！ 官方网址：http://justgas.io 在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在…",
+        "market_hint": "偏多催化信号：聚焦 稳定币/支付，留意 TRX/USDT 及波场/HTX 关联生态的联动弹性。",
+        "confidence": 0.78,
+        "analyzed_at": "2027-01-01T19:15:39Z"
+      },
+      "backtest": {
+        "btc_entry": 49104.5,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.287,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 45881,
       "fingerprint": "2bcb81270e364287ab7b9cd8",
@@ -207,10 +376,10 @@
         "analyzed_at": "2027-01-01T11:56:55Z"
       },
       "backtest": {
-        "btc_entry": 49484.5,
+        "btc_entry": 49468.2,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2874,
+        "trx_entry": 0.2873,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -245,10 +414,10 @@
         "analyzed_at": "2027-01-01T11:56:55Z"
       },
       "backtest": {
-        "btc_entry": 49484.5,
+        "btc_entry": 49468.2,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2874,
+        "trx_entry": 0.2873,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -322,10 +491,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.61,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.21,
         "trx_ret_7d": null
       }
     },
@@ -372,10 +541,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.61,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.21,
         "trx_ret_7d": null
       }
     },
@@ -420,10 +589,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": null,
+        "btc_ret_24h": -0.61,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": null,
+        "trx_ret_24h": 0.21,
         "trx_ret_7d": null
       }
     },
@@ -464,10 +633,10 @@
       },
       "backtest": {
         "btc_entry": 49652.8,
-        "btc_ret_24h": -0.34,
+        "btc_ret_24h": -1.1,
         "btc_ret_7d": null,
         "trx_entry": 0.2865,
-        "trx_ret_24h": 0.31,
+        "trx_ret_24h": 0.17,
         "trx_ret_7d": null
       }
     },
@@ -500,10 +669,10 @@
       },
       "backtest": {
         "btc_entry": 51066.8,
-        "btc_ret_24h": -3.1,
+        "btc_ret_24h": -3.13,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.17,
         "trx_ret_7d": null
       }
     },
@@ -538,10 +707,10 @@
       },
       "backtest": {
         "btc_entry": 51066.8,
-        "btc_ret_24h": -3.1,
+        "btc_ret_24h": -3.13,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.17,
         "trx_ret_7d": null
       }
     },
@@ -580,10 +749,10 @@
       },
       "backtest": {
         "btc_entry": 51066.8,
-        "btc_ret_24h": -3.1,
+        "btc_ret_24h": -3.13,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.17,
         "trx_ret_7d": null
       }
     },
@@ -617,10 +786,10 @@
       },
       "backtest": {
         "btc_entry": 51066.8,
-        "btc_ret_24h": -3.1,
+        "btc_ret_24h": -3.13,
         "btc_ret_7d": null,
         "trx_entry": 0.2868,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.17,
         "trx_ret_7d": null
       }
     },
@@ -1743,10 +1912,10 @@
       "backtest": {
         "btc_entry": 49462.9,
         "btc_ret_24h": -0.16,
-        "btc_ret_7d": 0.04,
+        "btc_ret_7d": -0.72,
         "trx_entry": 0.2859,
         "trx_ret_24h": 0.14,
-        "trx_ret_7d": 0.52
+        "trx_ret_7d": 0.38
       }
     },
     {
@@ -5938,158 +6107,6 @@
         "trx_entry": 0.2725,
         "trx_ret_24h": 1.58,
         "trx_ret_7d": 3.85
-      }
-    },
-    {
-      "id": 12640,
-      "fingerprint": "86f70ac9ca6dd5561bc0d7ee",
-      "title": "称孙宇晨的“存600万+充足睡眠才有意义”出圈，前女友曾颖长文评价其善举",
-      "content": "称孙宇晨的“存600万+充足睡眠才有意义”出圈，前女友曾颖长文评价其善举 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFc2Q0hYYnlSSjl6N0lZdFl4bTVlZW1QWkRid1g0RFBCRlY5d09BQjVXd3hTN2ZUbG04Z2JwY3gtMHV6U2g2MzJRVkkwaGlVMW1yWW1UV0JWc1F1UllONmNlb2M4OEFNbEhtc1pjUDcyb0hwS3VvUF9kRjBjRTVHcmVNTkVEQ0Y5d3E2NA?oc=5",
-      "source_name": "Sohu",
-      "source_type": "news",
-      "published_at": "2026-12-12T02:06:27Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-12T09:09:14Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 称孙宇晨的“存600万+充足睡眠才有意义”出圈，前女友曾颖长文评价其善举",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-12T09:09:27Z"
-      },
-      "backtest": {
-        "btc_entry": 47490.5,
-        "btc_ret_24h": 2.45,
-        "btc_ret_7d": -0.51,
-        "trx_entry": 0.27,
-        "trx_ret_24h": 2.0,
-        "trx_ret_7d": 4.81
-      }
-    },
-    {
-      "id": 27686,
-      "fingerprint": "b9ec3f08359cd0ee5a02fc06",
-      "title": "🧠 孙宇晨看空BTC：AI先于量子，破解私钥只需1年？ 孙宇晨提出... | 欧易",
-      "content": "🧠 孙宇晨看空BTC：AI先于量子，破解私钥只需1年？ 孙宇晨提出... | 欧易 OKX",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VT2tiSnpUeGg4T0lhWjZla21fUDJYVWdvNUZXWnJBdWJKbkw4TUxCWnJmX0VZQkNVWUlvZDdKWkZ1aHEzMFZEdWVhTFI5Uy04eUk4NkI5N2RVcGJJT2U3REpyTUU2ZFpQYnJn?oc=5",
-      "source_name": "OKX",
-      "source_type": "news",
-      "published_at": "2026-12-12T01:23:00Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 市场观点专题"
-      },
-      "collected_at": "2026-12-19T12:21:41Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [
-          "AI/智能体"
-        ],
-        "summary": "[市场动态] 围绕 加密市场整体（AI/智能体）：🧠 孙宇晨看空BTC：AI先于量子，破解私钥只需1年？ 孙宇晨提出... | 欧易",
-        "market_hint": "中性观察信号：信息聚焦 AI/智能体（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-19T12:21:52Z"
-      },
-      "backtest": {
-        "btc_entry": 47470.7,
-        "btc_ret_24h": 1.03,
-        "btc_ret_7d": -1.12,
-        "trx_entry": 0.2691,
-        "trx_ret_24h": 1.86,
-        "trx_ret_7d": 4.94
-      }
-    },
-    {
-      "id": 12148,
-      "fingerprint": "36791344dc9c1654949864a8",
-      "title": "Justin Sun and WLFI CEO Clash Over Court Ruling",
-      "content": "Justin Sun and WLFI CEO Clash Over Court Ruling CryptoNinjas",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSW5FenljSVNHUmI3U2Qzekx6MVpyTUhXSDZlVWR5TkZ2TDJkTDRJUDM4OGkzaFl6SnRVak1EZ1FpUkxaNjE5UHctNTlrR3M5WXBKYnBiYnN4WTlTRVdUYlZNWm54RzFkY3RzdVFvRFl0OWlod214aU5LZlFJOFZHZEpJYlcxaUstMHfSAY8BQVVfeXFMUEU5SFV0V09UTThVcjVCcXNMMWYzRi01M25CVGlzb3g5SF93dWVObXpoODNiNWJMUXBqMlB4ejVybF9hNndsWndWS2dzWkJ0SDN1VmZUT3BxMTdRTGtINUZUNXBGVVFrM1VYaHNOa3JsV0NpcmtOM0VaZnU2QTZZbmtRTEQ2Z0Z6cmZFRlNKS3c?oc=5",
-      "source_name": "CryptoNinjas",
-      "source_type": "news",
-      "published_at": "2026-12-11T16:02:42Z",
-      "language": "en",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News EN · Justin Sun Crypto"
-      },
-      "collected_at": "2026-12-12T00:57:24Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [
-          "WLFI"
-        ],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 WLFI（综合行业动态）：Justin Sun and WLFI CEO Clash Over Court Ruling",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（WLFI），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.7,
-        "analyzed_at": "2026-12-12T00:57:37Z"
-      },
-      "backtest": {
-        "btc_entry": 46648.7,
-        "btc_ret_24h": 2.43,
-        "btc_ret_7d": -1.86,
-        "trx_entry": 0.2688,
-        "trx_ret_24h": 1.41,
-        "trx_ret_7d": 4.84
-      }
-    },
-    {
-      "id": 11585,
-      "fingerprint": "30fdc30e5d9a31a1c7f2ee91",
-      "title": "谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存",
-      "content": "谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaFFucnBBTkFkUUR2c2RvdDhwMjNmQkw5di1QZEkySmJZZmpZbGVTMWFyT2dwVTBvNURoSXc0czczcElkSFpicVR0YmNtMEdMczdnX1p5VXR4X0pCMWRhN0lFcUlSdEVKNDMxVThCeTFvdlU?oc=5",
-      "source_name": "新浪网",
-      "source_type": "news",
-      "published_at": "2026-12-11T14:59:03Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-11T20:55:37Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 50,
-        "speech_type": "花边/非市场",
-        "assets": [],
-        "narratives": [
-          "花边/舆论噪音"
-        ],
-        "summary": "[花边/非市场] 谷爱凌孙宇晨同为安兰德信徒 赢与招黑并存",
-        "market_hint": "非直接市场基本面言论（八卦/舆论噪音），建议忽略，不纳入交易决策权重。",
-        "confidence": 0.8,
-        "analyzed_at": "2026-12-11T20:55:50Z"
-      },
-      "backtest": {
-        "btc_entry": 46648.7,
-        "btc_ret_24h": 2.43,
-        "btc_ret_7d": -1.86,
-        "trx_entry": 0.2688,
-        "trx_ret_24h": 1.41,
-        "trx_ret_7d": 4.84
       }
     }
   ]
