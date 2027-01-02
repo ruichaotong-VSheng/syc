@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "brief": {
-    "generated_at": "2027-01-01T19:15:41Z",
+    "generated_at": "2027-01-02T00:58:09Z",
     "engine": "rule",
     "pulse_score": 58,
     "pulse_regime": "中性蓄势 / 观察主线",
     "total_analyzed": 150,
-    "recent_24h_count": 7,
+    "recent_24h_count": 8,
     "recent_7d_count": 40,
     "top_assets": [
       {
@@ -81,40 +81,40 @@
     "market_quotes": [
       {
         "symbol": "BTC",
-        "price_usd": 49033.8,
-        "change_24h_pct": -0.24,
+        "price_usd": 46821.2,
+        "change_24h_pct": -4.83,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T19:15:37Z"
+        "updated_at": "2027-01-02T00:58:04Z"
       },
       {
         "symbol": "ETH",
-        "price_usd": 1611.91,
-        "change_24h_pct": 1.95,
+        "price_usd": 1534.1,
+        "change_24h_pct": -3.71,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T19:15:38Z"
+        "updated_at": "2027-01-02T00:58:05Z"
       },
       {
         "symbol": "HTX",
-        "price_usd": 1.2993e-06,
-        "change_24h_pct": -0.35,
+        "price_usd": 1.2922e-06,
+        "change_24h_pct": -1.14,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T19:15:39Z"
+        "updated_at": "2027-01-02T00:58:06Z"
       },
       {
         "symbol": "TRX",
-        "price_usd": 0.2873,
-        "change_24h_pct": 0.17,
+        "price_usd": 0.2848,
+        "change_24h_pct": -0.41,
         "source": "Gate.io",
-        "updated_at": "2027-01-01T19:15:38Z"
+        "updated_at": "2027-01-02T00:58:06Z"
       }
     ],
     "backtest": {
-      "generated_at": "2027-01-01T19:15:41Z",
+      "generated_at": "2027-01-02T00:58:09Z",
       "price_source": "Gate.io",
       "evaluated_count": 260,
-      "matured_24h_count": 226,
-      "matured_7d_count": 192,
-      "verdict": "已完成 226 条 24h 样本与 192 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 86.4%（均值 +1.89%），BTC 7d 胜率 63.6%（均值 +2.08%）； 「高调造势」组 24h TRX 均值 +0.21%（样本 5 条）。",
+      "matured_24h_count": 225,
+      "matured_7d_count": 191,
+      "verdict": "已完成 225 条 24h 样本与 191 条 7d 样本实盘回测： 「先行看多/预判」组发布后 7d TRX 上涨胜率 86.4%（均值 +1.89%），BTC 7d 胜率 63.6%（均值 +2.08%）； 「高调造势」组 24h TRX 均值 +0.20%（样本 5 条）。",
       "buckets": [
         {
           "label": "先行看多 / 预判信号",
@@ -126,7 +126,7 @@
           "trx_win_rate_7d": 86.4,
           "trx_avg_ret_7d": 1.89,
           "btc_win_rate_24h": 54.5,
-          "btc_avg_ret_24h": 0.35,
+          "btc_avg_ret_24h": 0.36,
           "btc_win_rate_7d": 63.6,
           "btc_avg_ret_7d": 2.08
         },
@@ -136,27 +136,27 @@
           "sample_24h": 5,
           "sample_7d": 1,
           "trx_win_rate_24h": 60.0,
-          "trx_avg_ret_24h": 0.21,
+          "trx_avg_ret_24h": 0.2,
           "trx_win_rate_7d": 100.0,
           "trx_avg_ret_7d": 2.73,
           "btc_win_rate_24h": 20.0,
-          "btc_avg_ret_24h": -1.09,
+          "btc_avg_ret_24h": -1.07,
           "btc_win_rate_7d": 0.0,
           "btc_avg_ret_7d": -5.15
         },
         {
           "label": "中性生态 / 常规动态",
           "description": "常规生态建设、合作与中性行业观点",
-          "sample_24h": 176,
-          "sample_7d": 158,
-          "trx_win_rate_24h": 56.2,
+          "sample_24h": 175,
+          "sample_7d": 157,
+          "trx_win_rate_24h": 56.6,
           "trx_avg_ret_24h": -0.18,
-          "trx_win_rate_7d": 84.2,
-          "trx_avg_ret_7d": 1.25,
-          "btc_win_rate_24h": 59.1,
-          "btc_avg_ret_24h": -0.35,
-          "btc_win_rate_7d": 50.6,
-          "btc_avg_ret_7d": -0.01
+          "trx_win_rate_7d": 84.7,
+          "trx_avg_ret_7d": 1.31,
+          "btc_win_rate_24h": 59.4,
+          "btc_avg_ret_24h": -0.31,
+          "btc_win_rate_7d": 51.0,
+          "btc_avg_ret_7d": 0.12
         },
         {
           "label": "争议辟谣 / 风险防御",
@@ -176,6 +176,42 @@
     }
   },
   "items": [
+    {
+      "id": 46392,
+      "fingerprint": "3d99b014d31af47c05c7a950",
+      "title": "孙宇晨：错过投资 Anthropic，本可持有约 13% 股权",
+      "content": "孙宇晨：错过投资 Anthropic，本可持有约 13% 股权 CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85c0ZlTHA4SXZYWVp1amRPaXdRZFZuTG9mUk9VVTVnZGZSVGlCMEZMeVM1T3pHVjJWS1Q5QXpZTldFRzFMeDJxZ0dWaEVZZGYxcTBBS2hCekp4LVpF?oc=5",
+      "source_name": "CryptoRank",
+      "source_type": "news",
+      "published_at": "2027-01-01T19:45:56Z",
+      "language": "mixed",
+      "author": "Justin Sun / 孙宇晨",
+      "raw_meta": {
+        "feed": "Google News 中文 · 孙宇晨最新动态"
+      },
+      "collected_at": "2027-01-02T00:57:56Z",
+      "analysis": {
+        "engine": "rule",
+        "sentiment_label": "neutral",
+        "sentiment_score": 52,
+        "speech_type": "市场动态",
+        "assets": [],
+        "narratives": [],
+        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨：错过投资 Anthropic，本可持有约 13% 股权",
+        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
+        "confidence": 0.62,
+        "analyzed_at": "2027-01-02T00:58:06Z"
+      },
+      "backtest": {
+        "btc_entry": 47383.3,
+        "btc_ret_24h": null,
+        "btc_ret_7d": null,
+        "trx_entry": 0.2851,
+        "trx_ret_24h": null,
+        "trx_ret_7d": null
+      }
+    },
     {
       "id": 46321,
       "fingerprint": "f7b5fde7e6dd90d46014bd8b",
@@ -210,10 +246,10 @@
         "analyzed_at": "2027-01-01T19:15:39Z"
       },
       "backtest": {
-        "btc_entry": 49043.3,
+        "btc_entry": 49096.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2873,
+        "trx_entry": 0.2871,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -252,10 +288,10 @@
         "analyzed_at": "2027-01-01T19:15:39Z"
       },
       "backtest": {
-        "btc_entry": 49043.3,
+        "btc_entry": 49096.3,
         "btc_ret_24h": null,
         "btc_ret_7d": null,
-        "trx_entry": 0.2873,
+        "trx_entry": 0.2871,
         "trx_ret_24h": null,
         "trx_ret_7d": null
       }
@@ -491,10 +527,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": -0.61,
+        "btc_ret_24h": -0.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.14,
         "trx_ret_7d": null
       }
     },
@@ -541,10 +577,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": -0.61,
+        "btc_ret_24h": -0.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.14,
         "trx_ret_7d": null
       }
     },
@@ -589,10 +625,10 @@
       },
       "backtest": {
         "btc_entry": 49343.1,
-        "btc_ret_24h": -0.61,
+        "btc_ret_24h": -0.5,
         "btc_ret_7d": null,
         "trx_entry": 0.2867,
-        "trx_ret_24h": 0.21,
+        "trx_ret_24h": 0.14,
         "trx_ret_7d": null
       }
     },
@@ -1861,10 +1897,10 @@
       "backtest": {
         "btc_entry": 49028.1,
         "btc_ret_24h": 0.54,
-        "btc_ret_7d": null,
+        "btc_ret_7d": -4.49,
         "trx_entry": 0.2859,
         "trx_ret_24h": 0.21,
-        "trx_ret_7d": null
+        "trx_ret_7d": -0.38
       }
     },
     {
@@ -6071,42 +6107,6 @@
         "trx_entry": 0.2726,
         "trx_ret_24h": 1.47,
         "trx_ret_7d": 3.96
-      }
-    },
-    {
-      "id": 13347,
-      "fingerprint": "b452353dc1c56aaa948e1a3d",
-      "title": "孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴",
-      "content": "孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴 希望之声国际广播电台",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fRUdpaU5DMDFyeG4tazR0MGplbnlBaXRZOHlMUFJCSjVGMU5WN3FhZk1qd1B4LVVpMTRXdzd1YUxtSHAzR0VLb2MwMnVIQ2NF?oc=5",
-      "source_name": "希望之声国际广播电台",
-      "source_type": "news",
-      "published_at": "2026-12-12T13:20:29Z",
-      "language": "zh",
-      "author": "Justin Sun / 孙宇晨",
-      "raw_meta": {
-        "feed": "Google News 中文 · 孙宇晨最新动态"
-      },
-      "collected_at": "2026-12-12T16:52:48Z",
-      "analysis": {
-        "engine": "rule",
-        "sentiment_label": "neutral",
-        "sentiment_score": 52,
-        "speech_type": "市场动态",
-        "assets": [],
-        "narratives": [],
-        "summary": "[市场动态] 围绕 加密市场整体（综合行业动态）：孙宇晨、杨紫琼接力解囊，捐款一路狂飙！逾4万人连署竟换不掉法官？梁杰财表弟四招撕开沉默，戳中美国华人最大死穴",
-        "market_hint": "中性观察信号：信息聚焦 情绪主线（TRX 与主流币），暂未出现极端情绪极值，建议持续跟踪后续表态密度。",
-        "confidence": 0.62,
-        "analyzed_at": "2026-12-12T16:53:01Z"
-      },
-      "backtest": {
-        "btc_entry": 48110.2,
-        "btc_ret_24h": -0.52,
-        "btc_ret_7d": -1.79,
-        "trx_entry": 0.2725,
-        "trx_ret_24h": 1.58,
-        "trx_ret_7d": 3.85
       }
     }
   ]
